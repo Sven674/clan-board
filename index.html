@@ -734,9 +734,139 @@ function benchCard(title, calc, unit, opt){
     Die Empfehlung ist ein Vorschlag, die Entscheidung trifft die Führung.</p></div>`;
 }
 
+// ---------- Aufteilung auf beide Clans vor der Liga (Sven, 29.11.2026) ----------
+// Freiwillige Wechsler haben Vorrang. Danach empfiehlt das Board Wechsel nach Stärke: Rathaus, dann Helden, dann Kriegssterne.
+// Gespeichert wird über den vorhandenen Weg "freiwillig" unter dem Clan, aus dem jemand wechseln will (Schlüssel liga:JJJJ-MM:wechsel).
+const WS = {
+  reserve: 5,       // Vorgabe Reserve je Clan (Liga November: 20 bzw. 22 Teilnehmer bei 15 Plätzen)
+  heldenDiff: 15,   // Tausch nur, wenn Rathaus höher oder bei gleichem Rathaus mindestens so viele Heldenstufen mehr
+  maxTausch: 5,     // höchstens so viele Tausch-Vorschläge
+};
+S.split = Object.assign({size0: 15, size1: 15, res0: WS.reserve, res1: WS.reserve},
+  (() => { try{ return JSON.parse(localStorage.getItem('clanboard-split') || '{}'); }catch(e){ return {}; } })());
+const saveSplit = () => { try{ localStorage.setItem('clanboard-split', JSON.stringify(S.split)); }catch(e){} };
+// Für welche Liga wird aufgeteilt? Hat die Liga dieses Monats schon begonnen (Saison im Verlauf = aktueller Monat),
+// geht es um den Folgemonat, sonst um den aktuellen. Ohne Ligadaten: ab dem 15. Folgemonat.
+const nextSeasonOf = s => { let [y, m] = s.split('-').map(Number); m++; if(m > 12){ m = 1; y++; } return y + '-' + String(m).padStart(2, '0'); };
+function splitSeason(){
+  const d = new Date(), cur = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+  const seen = S.data.clans.map(c => (c.cwl || {}).season).filter(Boolean).sort().pop();
+  if(seen) return seen >= cur ? nextSeasonOf(seen) : cur;
+  return d.getDate() >= 15 ? nextSeasonOf(cur) : cur;
+}
+const splitKey = () => 'liga:' + splitSeason() + ':wechsel';
+const heroSum = m => Object.values((m.profile || {}).heroes || {}).reduce((a, b) => a + (b || 0), 0);
+const byStrength = (a, b) => (b.th - a.th) || (b.hero - a.hero) || (b.stars - a.stars) || a.name.localeCompare(b.name, 'de');
+const clearlyStronger = (a, b) => a.th > b.th || (a.th === b.th && a.hero - b.hero >= WS.heldenDiff);
+
+function splitCalc(){
+  const key = splitKey(), cl = S.data.clans;
+  const vol = i => (((S.fd[cl[i].tag] || {}).freiwillig || {})[key] || []);
+  const all = cl.flatMap((c, i) => c.memberList.map(m => {
+    const v = vol(i).includes(m.tag);
+    return {tag: m.tag, name: m.name, from: i, to: v ? 1 - i : i, vol: v, why: v ? 'freiwillig' : '',
+            green: (m.profile || {}).warPreference === 'in', th: m.th || 0, hero: heroSum(m), stars: (m.profile || {}).warStars || 0};
+  }));
+  const size = [S.split.size0, S.split.size1], target = [size[0] + S.split.res0, size[1] + S.split.res1];
+  const pool = i => all.filter(p => p.green && p.to === i).sort(byStrength);
+  const fixed = p => p.vol || p.to !== p.from;   // Freiwillige und schon Verschobene nicht noch einmal bewegen
+  const n = i => pool(i).length;
+  // 1. Runter: Ü40 Pur hat mehr Grüne als Plätze + Reserve und Ü40 Pur 2 braucht Leute, oder Ü40 Pur 2 fehlen Spieler für die Aufstellung
+  while((n(0) > target[0] && n(1) < target[1]) || (n(1) < size[1] && n(0) > size[0])){
+    const p = pool(0).filter(p => !fixed(p)).pop(); if(!p) break;
+    p.why = n(1) < size[1] ? cl[1].name + ' fehlen Spieler für den Kriegstag' : cl[0].name + ' hat mehr Grüne als gebraucht, schwächster Grüner'; p.to = 1;
+  }
+  // 2. Hoch: Ü40 Pur fehlen Spieler, Ü40 Pur 2 hat genug
+  while((n(0) < target[0] && n(1) > target[1]) || (n(0) < size[0] && n(1) > size[1])){
+    const p = pool(1).filter(p => !fixed(p))[0]; if(!p) break;
+    p.why = n(0) < size[0] ? cl[0].name + ' fehlen Spieler für den Kriegstag' : cl[1].name + ' hat mehr Grüne als gebraucht, stärkster Grüner'; p.to = 0;
+  }
+  // 3. Optional: Tausch, wenn ein Grüner aus Ü40 Pur 2 deutlich stärker ist als der schwächste Grüne in Ü40 Pur
+  const ups = pool(1).filter(p => !fixed(p));
+  const downs = pool(0).filter(p => !fixed(p)).reverse();
+  const swaps = [];
+  for(let i = 0; i < Math.min(ups.length, downs.length, WS.maxTausch); i++){
+    if(clearlyStronger(ups[i], downs[i])) swaps.push([ups[i], downs[i]]); else break;
+  }
+  return {all, size, target, swaps, key,
+          now: [0, 1].map(i => all.filter(p => p.green && p.from === i).length), after: [n(0), n(1)]};
+}
+
+const stTxt = p => `RH${p.th} · Helden ${p.hero} · ${fmtN(p.stars)} ★`;
+
+function wechselForm(i){
+  const c = S.data.clans[i], key = splitKey(), form = 'wechsel' + c.tag;
+  S.forms[form] = () => ({tags: [...(((S.fd[c.tag] || {}).freiwillig || {})[key] || [])]});
+  S.saves[form] = () => { const d = S.edit[form];
+    postFd(form, {type: 'freiwillig', clan: c.tag, key, tags: d.tags}, () => applyVol(c.tag, key, d.tags)); };
+  const edit = S.edit[form];
+  const other = S.data.clans[1 - i].name;
+  if(!edit){
+    const k = (((S.fd[c.tag] || {}).freiwillig || {})[key] || []).length;
+    return msgHtml(form) + btn('edit', form, k ? `${esc(c.name)} → ${esc(other)}: ${k} eingetragen` : `Freiwillige ${esc(c.name)} → ${esc(other)} eintragen`, k ? 'okbtn' : 'ligabtn');
+  }
+  const names = [...c.memberList].sort((a, b) => a.name.localeCompare(b.name, 'de'));
+  return `<div style="margin-top:12px;border-top:1px solid var(--line);padding-top:10px">
+    <p class="muted">Wer aus ${esc(c.name)} will freiwillig nach ${esc(other)} wechseln?</p>
+    <div class="volgrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:2px 12px">
+    ${names.map(m => `<label><input type="checkbox" data-f="tags" data-form="${esc(form)}" data-t="${esc(m.tag)}" ${edit.tags.includes(m.tag) ? 'checked' : ''}> ${ampelHtml((m.profile || {}).warPreference)} ${esc(m.name)}</label>`).join('')}
+    </div>${msgHtml(form)}
+    <p class="saverow">${pinField(form)}${btn('save', form, 'Speichern', 'okbtn')} ${btn('cancel', form, 'Abbrechen')}${pinForget(form)}</p></div>`;
+}
+
+function splitCard(){
+  if(!S.data || S.data.clans.length < 2) return '';
+  // Während die Liga läuft, verschwindet der Bereich (Sven, 29.11.2026). Nach dem letzten Liga-Tag kommt er für den Folgemonat wieder.
+  if(S.data.clans.some(ligaRunning)) return '';
+  const r = splitCalc(), cl = S.data.clans;
+  const sel = (k, opts) => `<select class="bigsel" data-split="${k}">${opts.map(o => `<option value="${o}" ${S.split[k] === o ? 'selected' : ''}>${o}</option>`).join('')}</select>`;
+  const setRow = i => `<div style="padding:10px 14px;border-radius:10px;background:color-mix(in srgb,var(--liga) 9%,var(--card))">
+    <div style="font-size:18px;font-weight:700;margin-bottom:6px">${esc(cl[i].name)}</div>
+    <label style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0">Spieler pro Kriegstag ${sel('size' + i, [15, 30])}</label>
+    <label style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0">Ersatzspieler dazu ${sel('res' + i, [0,1,2,3,4,5,6,7,8,9,10])}</label>
+    <p style="margin:8px 0 0">Gebraucht: <b>${r.target[i]}</b> · Grüne jetzt: <b>${r.now[i]}</b> · nach den Wechseln: <b>${r.after[i]}</b>
+    ${r.after[i] < r.size[i] ? `<br><span class="err" style="font-weight:600">Es fehlen ${r.size[i] - r.after[i]} Spieler für einen vollen Kriegstag.</span>`
+      : r.after[i] < r.target[i] ? `<br><span class="muted">Kriegstag ist voll, es fehlen ${r.target[i] - r.after[i]} Ersatzspieler.</span>`
+      : r.after[i] > r.target[i] ? `<br><span class="muted">${r.after[i] - r.target[i]} Grüne mehr als gebraucht.</span>`
+      : '<br><span class="sieg" style="font-weight:600">Passt genau.</span>'}</p></div>`;
+  const moved = r.all.filter(p => p.to !== p.from);
+  const li = p => `<li style="display:block"><div style="font-size:17px"><b>${esc(p.name)}</b> ${ampelHtml(p.green ? 'in' : 'out')}
+      ${p.vol ? ` <span class="pill liga">nach ${esc(cl[p.to].name)}</span>` : ''}</div>
+      <div class="muted" style="font-size:14px">${stTxt(p)}</div>
+      ${p.vol ? '' : `<div class="muted" style="font-size:14px">Grund: ${esc(p.why)}</div>`}
+      ${!p.green ? '<div class="err" style="font-size:14px">Ampel steht auf Rot. Zählt erst mit, wenn der Spieler sie auf Grün stellt.</div>' : ''}</li>`;
+  const block = (title, list) => list.length ? `<h3 style="margin:14px 0 4px">${title}</h3><ul class="list">${list.map(li).join('')}</ul>` : '';
+  const down = moved.filter(p => p.from === 0), up = moved.filter(p => p.from === 1);
+  const sw = r.swaps.length ? `<h3 style="margin:14px 0 4px">Optional: Tausch für mehr Stärke in ${esc(cl[0].name)}</h3><ul class="list">${r.swaps.map(([u, d]) =>
+      `<li style="display:block;font-size:16px"><div><b>${esc(u.name)}</b> hoch nach ${esc(cl[0].name)}</div><div class="muted" style="font-size:14px">${stTxt(u)}</div><div style="margin-top:4px"><b>${esc(d.name)}</b> dafür runter nach ${esc(cl[1].name)}</div><div class="muted" style="font-size:14px">${stTxt(d)}</div></li>`).join('')}</ul>` : '';
+  const table = i => { const rows = r.all.filter(p => p.green && p.from === i).sort(byStrength);
+    return `<h3 style="margin:12px 0 4px">${esc(cl[i].name)}: ${rows.length} mit Ampel grün</h3>
+    <div class="table-wrap"><table><thead><tr><th>Spieler</th><th>RH</th><th>Helden</th><th>Kriegssterne</th><th>Empfehlung</th></tr></thead><tbody>
+    ${rows.map((p, k) => `<tr class="${p.to !== p.from ? 'openrow' : ''}"><td>${k + 1}. <span class="name">${esc(p.name)}</span>${p.vol ? ' <span class="pill liga">will wechseln</span>' : ''}</td>
+      <td>${p.th}</td><td>${p.hero}</td><td>${fmtN(p.stars)}</td><td>${p.to !== p.from ? 'wechselt nach ' + esc(cl[p.to].name) : 'bleibt'}</td></tr>`).join('')}
+    </tbody></table></div>`; };
+  const step = (no, title) => `<h3 style="margin:18px 0 6px;display:flex;align-items:center;gap:10px"><span style="display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--liga);color:#fff;font-size:16px">${no}</span>${title}</h3>`;
+  return `<div class="card"><h2>Aufteilung für die Liga im ${monthDE(splitSeason())}</h2>
+    <p class="muted" style="margin-top:-4px">Hier seht ihr, wer vor der Liga den Clan wechseln sollte. Einfach von oben nach unten durchgehen.</p>
+    ${step(1, 'Wer will freiwillig wechseln?')}
+    <p class="muted" style="margin:0 0 8px">Antippen, Namen anhaken, speichern. Freiwillige haben immer Vorrang.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">${S.edit['wechsel' + cl[1].tag] ? '' : wechselForm(0)} ${S.edit['wechsel' + cl[0].tag] ? '' : wechselForm(1)}</div>
+    ${step(2, 'Wie viele Spieler braucht jeder Clan?')}
+    <p class="muted" style="margin:0 0 8px">Steht schon richtig, wenn ihr wie im November 15 gegen 15 spielt. Nur ändern, wenn ihr anders anmeldet.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px">${setRow(0)}${setRow(1)}</div>
+    ${step(3, 'Empfehlung: Diese Spieler wechseln')}
+    ${block('Wechseln freiwillig', moved.filter(p => p.vol))}
+    ${block('Sollten runter nach ' + esc(cl[1].name), down.filter(p => !p.vol))}
+    ${block('Sollten hoch nach ' + esc(cl[0].name), up.filter(p => !p.vol))}
+    ${!moved.length ? '<p style="font-size:17px">Kein Wechsel nötig. Beide Clans haben genug Spieler mit grüner Ampel.</p>' : ''}
+    ${sw}
+    <details style="margin-top:14px"><summary>Alle mit grüner Ampel anzeigen, die Stärksten zuerst</summary>${table(0)}${table(1)}</details>
+    <p class="legend">So rechnet das Board: Es zählen nur Spieler mit grüner Ampel. Stärker ist, wer das höhere Rathaus hat, bei gleichem Rathaus die höheren Helden, danach mehr Kriegssterne. Runter wechseln die Schwächsten aus ${esc(cl[0].name)}, hoch die Stärksten aus ${esc(cl[1].name)}. Ein Tausch wird nur vorgeschlagen, wenn der Spieler aus ${esc(cl[1].name)} ein höheres Rathaus hat oder bei gleichem Rathaus mindestens ${WS.heldenDiff} Heldenstufen mehr. Schritt 2 merkt sich jedes Handy selbst, das wird nicht für alle gespeichert. Die Empfehlung ist ein Vorschlag, entscheiden tut die Führung.</p></div>`;
+}
+
 function cwlView(){
   const clans = S.clan==='alle' ? S.data.clans : [S.data.clans[S.clan]];
-  return clans.map(c => {
+  return splitCard() + clans.map(c => {
     const s = c.cwl;
     if(!s) return `<div class="card"><h2>Clankriegsliga ${esc(c.name)}</h2><span class="muted">Noch keine Ligasaison erfasst. Die Liga läuft jeweils in der ersten Woche des Monats.</span></div>`;
     // Ausgesetzt = in der Liga-Teilnehmerliste, aber an einem gelaufenen Tag nicht aufgestellt.
@@ -856,6 +986,8 @@ function fdEvents(app){
     const c = document.querySelector(`[data-pincount="${CSS.escape(p.dataset.pin)}"]`); if(c) c.innerHTML = pinCount(p.value); };
   app.onkeydown = e => { const p = e.target.closest('[data-pin]'); if(p && e.key === 'Enter'){ e.preventDefault(); S.saves[p.dataset.pin](); } };
   app.onchange = e => {
+    const sp = e.target.closest('[data-split]');
+    if(sp){ S.split[sp.dataset.split] = parseInt(sp.value, 10); saveSplit(); return render(); }
     const el = e.target.closest('[data-f]'); if(!el) return;
     const d = S.edit[el.dataset.form]; if(!d) return;
     const f = el.dataset.f;
