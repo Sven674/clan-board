@@ -796,13 +796,15 @@ const stTxt = p => `RH${p.th} · Helden ${p.hero} · ${fmtN(p.stars)} ★`;
 
 function wechselForm(i){
   const c = S.data.clans[i], key = splitKey(), form = 'wechsel' + c.tag;
-  S.forms[form] = () => ({tags: [...(((S.fd[c.tag] || {}).freiwillig || {})[key] || [])]});
+  // Nur wer noch in diesem Clan ist: Wer schon gewechselt oder den Clan verlassen hat, fällt aus der Liste (Sven, 29.11.2026)
+  const stored = () => ((((S.fd[c.tag] || {}).freiwillig || {})[key]) || []).filter(t => c.memberList.some(m => m.tag === t));
+  S.forms[form] = () => ({tags: stored()});
   S.saves[form] = () => { const d = S.edit[form];
     postFd(form, {type: 'freiwillig', clan: c.tag, key, tags: d.tags}, () => applyVol(c.tag, key, d.tags)); };
   const edit = S.edit[form];
   const other = S.data.clans[1 - i].name;
   if(!edit){
-    const k = (((S.fd[c.tag] || {}).freiwillig || {})[key] || []).length;
+    const k = stored().length;
     return msgHtml(form) + btn('edit', form, k ? `${esc(c.name)} → ${esc(other)}: ${k} eingetragen` : `Freiwillige ${esc(c.name)} → ${esc(other)} eintragen`, k ? 'okbtn' : 'ligabtn');
   }
   const names = [...c.memberList].sort((a, b) => a.name.localeCompare(b.name, 'de'));
