@@ -3,7 +3,7 @@
  "endTime": "20261129T185933.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-11-29T14:17:28Z",
+ "lastSeen": "2026-11-29T16:22:47Z",
  "members": [
   {
    "attacks": [
@@ -51,6 +51,12 @@
      "order": 4,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "attTh": 17,
+     "order": 19,
+     "pct": 76,
+     "stars": 2
     },
     {
      "attTh": 19,
@@ -153,6 +159,12 @@
      "order": 1,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "attTh": 17,
+     "order": 18,
+     "pct": 81,
+     "stars": 2
     },
     {
      "attTh": 19,
