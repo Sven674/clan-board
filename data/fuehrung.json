@@ -90,6 +90,11 @@
    "anzahl": null,
    "verzicht": [],
    "bonus": []
+  },
+  "freiwillig": {
+   "liga:2026-12:wechsel": [
+    "#2Q8GPVV0"
+   ]
   }
  }
 }
