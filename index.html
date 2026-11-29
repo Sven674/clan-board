@@ -826,11 +826,30 @@ function splitCard(){
     <div style="font-size:18px;font-weight:700;margin-bottom:6px">${esc(cl[i].name)}</div>
     <label style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0">Spieler pro Kriegstag ${sel('size' + i, [15, 30])}</label>
     <label style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0">Ersatzspieler dazu ${sel('res' + i, [0,1,2,3,4,5,6,7,8,9,10])}</label>
-    <p style="margin:8px 0 0">Gebraucht: <b>${r.target[i]}</b> · Grüne jetzt: <b>${r.now[i]}</b> · nach den Wechseln: <b>${r.after[i]}</b>
-    ${r.after[i] < r.size[i] ? `<br><span class="err" style="font-weight:600">Es fehlen ${r.size[i] - r.after[i]} Spieler für einen vollen Kriegstag.</span>`
-      : r.after[i] < r.target[i] ? `<br><span class="muted">Kriegstag ist voll, es fehlen ${r.target[i] - r.after[i]} Ersatzspieler.</span>`
-      : r.after[i] > r.target[i] ? `<br><span class="muted">${r.after[i] - r.target[i]} Grüne mehr als gebraucht.</span>`
-      : '<br><span class="sieg" style="font-weight:600">Passt genau.</span>'}</p></div>`;
+    ${rechenweg(i)}
+    <p style="margin:6px 0 0">${r.after[i] < r.size[i] ? `<span class="err" style="font-weight:600">Es fehlen ${r.size[i] - r.after[i]} Spieler für einen vollen Kriegstag.</span>`
+      : r.after[i] < r.target[i] ? `<span class="muted">Kriegstag ist voll, es fehlen ${r.target[i] - r.after[i]} Ersatzspieler.</span>`
+      : r.after[i] > r.target[i] ? `<span class="muted">${r.after[i] - r.target[i]} Grüne mehr als gebraucht.</span>`
+      : '<span class="sieg" style="font-weight:600">Passt genau.</span>'}</p></div>`;
+  // Rechenweg je Clan (Sven, 29.11.2026: ein Kollege kam mit 22 - 5 + 1 = 18 nicht auf die angezeigten 20)
+  function rechenweg(i){
+    const a = r.all, names = l => l.map(p => esc(p.name)).join(', ');
+    const volOut = a.filter(p => p.vol && p.green && p.from === i), volIn = a.filter(p => p.vol && p.green && p.to === i);
+    const recOut = a.filter(p => !p.vol && p.from === i && p.to !== i), recIn = a.filter(p => !p.vol && p.to === i && p.from !== i);
+    const rot = a.filter(p => p.vol && !p.green && p.from === i);
+    const line = (label, n, who, sign) => n ? `<tr><td>${label}${who ? `<br><span class="muted" style="font-size:13px">${who}</span>` : ''}</td><td style="text-align:right;white-space:nowrap;vertical-align:top"><b>${sign}${n}</b></td></tr>` : '';
+    const afterVol = r.now[i] - volOut.length + volIn.length;
+    return `<table style="width:100%;margin-top:8px;font-size:15px;font-variant-numeric:tabular-nums;border-collapse:collapse"><tbody>
+      <tr><td>Grüne jetzt im Clan</td><td style="text-align:right"><b>${r.now[i]}</b></td></tr>
+      ${line('Wechseln freiwillig weg', volOut.length, names(volOut), '−')}
+      ${line('Kommen freiwillig dazu', volIn.length, names(volIn), '+')}
+      ${(volOut.length || volIn.length) && (recOut.length || recIn.length) ? `<tr><td class="muted">Nach den Freiwilligen</td><td style="text-align:right" class="muted">${afterVol}</td></tr>` : ''}
+      ${line('Empfehlung: wechseln weg', recOut.length, names(recOut), '−')}
+      ${line('Empfehlung: kommen dazu', recIn.length, names(recIn), '+')}
+      <tr style="border-top:2px solid var(--line)"><td><b>Nach allen Wechseln</b> (gebraucht ${r.target[i]})</td><td style="text-align:right"><b>${r.after[i]}</b></td></tr>
+    </tbody></table>
+    ${rot.length ? `<p class="muted" style="font-size:13px;margin:4px 0 0">Will wechseln, Ampel aber rot und deshalb nicht bei den Grünen mitgezählt: ${names(rot)}</p>` : ''}`;
+  }
   const moved = r.all.filter(p => p.to !== p.from);
   const li = p => `<li style="display:block"><div style="font-size:17px"><b>${esc(p.name)}</b> ${ampelHtml(p.green ? 'in' : 'out')}
       ${p.vol ? ` <span class="pill liga">nach ${esc(cl[p.to].name)}</span>` : ''}</div>
