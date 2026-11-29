@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 241094,
+ "capitalTotalLoot": 247969,
  "defensiveReward": 0,
  "endTime": "20261130T070000.000Z",
  "members": [
@@ -32,9 +32,9 @@
    "tag": "#92RP8G9"
   },
   {
-   "attacks": 5,
+   "attacks": 6,
    "limit": 6,
-   "loot": 23365,
+   "loot": 30240,
    "name": "Azog",
    "tag": "#QQCCR8RC"
   },
@@ -99,5 +99,5 @@
  "raidsCompleted": 2,
  "startTime": "20261127T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 60
+ "totalAttacks": 61
 }
