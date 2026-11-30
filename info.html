@@ -481,6 +481,13 @@ async function load(){
 S.view = store.get('claninfo-view', 'basen');
 S.pending = store.get('claninfo-pending', []);
 render(); load(); setInterval(load, 2*60*1000);
+// Aufrufzähler (Sven, 30.11.2026): je Gerät höchstens einmal am Tag, Geräte der Führung (PIN gespeichert) zählen nicht
+(() => {
+  const heute = new Date().toLocaleDateString('sv-SE');
+  if(pinSaved() || store.get('claninfo-aufruf', '') === heute) return;
+  store.set('claninfo-aufruf', heute);
+  fetch(INFO_URL, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({type:'aufruf'})}).catch(() => {});
+})();
 </script>
 </body>
 </html>

@@ -7,10 +7,12 @@ Aufruf aus dem Workflow info.yml mit der Umgebungsvariable PAYLOAD (JSON), Arten
   goodie       {text, link, bis}      Goodie aus dem Supercell Store eintragen
   goodie_weg   {id}                   Goodie entfernen
   regeln       {text}                 Clanregeln ersetzen
+  aufruf       {}                     Zähler +1 für heute (Seite meldet je Gerät höchstens einmal am Tag)
 
 Aufbau data/info.json:
   regeln: Text, basen: [{id, th, video, kanal, nr, titel, neu, gespeichert: {Tag: Zeit}}],
-  vergeben: [Layout-IDs, die schon draußen waren], goodies: [{id, text, link, bis, neu}], nachgefuellt: Zeit
+  vergeben: [Layout-IDs, die schon draußen waren], goodies: [{id, text, link, bis, neu}], nachgefuellt: Zeit,
+  aufrufe: {JJJJ-MM-TT: Anzahl} (deutsche Zeit, die letzten 90 Tage)
 """
 import datetime
 import html as htmlmod
@@ -28,6 +30,7 @@ BOARD = os.path.join(ROOT, "data", "board.json")
 
 ZIEL = {19: 17, 18: 3}           # 20 Basen: 17 Rathaus 19, 3 Rathaus 18 (Sven, 30.11.)
 VOLL = 3                         # nach 3 Bestätigungen ist die Base raus
+AUFRUFE_MAX = 150                # Zähler der Infoseite: höchstens so viele je Tag (beide Clans zusammen ca. 100 Mitglieder)
 KEEP_VERGEBEN = 1000
 QUELLEN = {
     19: [("kanal", "https://www.youtube.com/@clashlover1/videos"),
@@ -202,6 +205,20 @@ def main():
         data["goodies"] = [g for g in data["goodies"] if g["id"] != gid]
     elif art == "regeln":
         data["regeln"] = text(p.get("text"), 5000)
+    elif art == "aufruf":
+        try:
+            from zoneinfo import ZoneInfo
+            tag = datetime.datetime.now(ZoneInfo("Europe/Berlin")).date()
+        except Exception:
+            tag = datetime.datetime.now(datetime.timezone.utc).date()
+        auf = data.setdefault("aufrufe", {})
+        if auf.get(tag.isoformat(), 0) >= AUFRUFE_MAX:
+            # Grenze erreicht (Missbrauchsschutz): nichts ändern, dann gibt es auch keinen Commit
+            print("Tagesgrenze der Aufrufe erreicht, nicht gezählt")
+            return
+        auf[tag.isoformat()] = auf.get(tag.isoformat(), 0) + 1
+        grenze = (tag - datetime.timedelta(days=90)).isoformat()
+        data["aufrufe"] = {k: v for k, v in sorted(auf.items()) if k > grenze}
     else:
         raise SystemExit("Unbekannte Art")
 

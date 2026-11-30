@@ -1,7 +1,8 @@
 // Infoseite für die Mitglieder (Sven, 30.11.2026).
 // GET  liefert data/info.json frisch aus dem Repo (ohne den 10-Minuten-Cache von GitHub Pages).
 // POST prüft die Angabe und stößt den Workflow info.yml an, der data/info.json schreibt.
-//      "gespeichert" (Mitglied hat eine Base übernommen) geht ohne PIN, alles andere nur mit der PIN der Führung.
+//      "gespeichert" (Mitglied hat eine Base übernommen) und "aufruf" (Zähler, ein Gerät einmal am Tag)
+//      gehen ohne PIN, alles andere nur mit der PIN der Führung.
 
 const crypto = require("crypto");
 
@@ -11,7 +12,10 @@ const TAG = /^#[0289PYLQGRJCUV]{3,12}$/;
 const LAYOUT = /^TH(1[0-9]|2[0-9]):[A-Z]{1,4}:[A-Za-z0-9_-]{10,80}$/;
 const GID = /^g[0-9a-f]{8}$/;
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
-const GOODIE_HOSTS = ["store.supercell.com", "supercell.com", "www.supercell.com", "link.clashofclans.com"];
+const AUFRUFE_MAX = 150;         // gleiche Grenze wie AUFRUFE_MAX in scripts/info.py
+const AUFRUF_ABSTAND = 5000;     // ms zwischen zwei Zähl-Läufen je Instanz
+let letzterAufruf = 0;
+const GOODIE_HOSTS =["store.supercell.com", "supercell.com", "www.supercell.com", "link.clashofclans.com"];
 
 function pinOk(given) {
   const want = process.env.BONUS_PIN || "";
@@ -34,6 +38,7 @@ function clean(b) {
     case "gespeichert":
       return LAYOUT.test(b.base || "") && TAG.test(b.tag || "") ? { type: b.type, base: b.base, tag: b.tag } : null;
     case "nachfuellen":
+    case "aufruf":
       return { type: b.type };
     case "base_weg":
       return LAYOUT.test(b.base || "") ? { type: b.type, base: b.base } : null;
@@ -74,7 +79,20 @@ module.exports = async (req, res) => {
   const b = req.body || {};
   const c = clean(b);
   if (!c) return res.status(400).json({ error: "Ungültige Angaben" });
-  if (c.type !== "gespeichert") {
+  // Zähler (Missbrauchsschutz vor dem Workflow-Start): nur von der eigenen Seite, höchstens ein Lauf
+  // alle 5 Sekunden je Instanz, und keiner mehr, wenn die Tagesgrenze erreicht ist (zusätzlich in scripts/info.py)
+  if (c.type === "aufruf") {
+    if (!ORIGINS.includes(origin)) return res.status(403).json({ error: "Nur von der Infoseite" });
+    if (Date.now() - letzterAufruf < AUFRUF_ABSTAND) return res.status(429).json({ error: "Zu viele Aufrufe" });
+    letzterAufruf = Date.now();
+    const r = await fetch(`https://api.github.com/repos/${REPO}/contents/data/info.json?ref=main`,
+                          { headers: Object.assign({ Accept: "application/vnd.github.raw+json" }, gh) });
+    if (!r.ok) return res.status(502).json({ error: "Laden fehlgeschlagen (" + r.status + ")" });
+    const heute = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Berlin" });
+    const n = (((await r.json()) || {}).aufrufe || {})[heute] || 0;
+    if (n >= AUFRUFE_MAX) return res.status(429).json({ error: "Tagesgrenze erreicht" });
+  }
+  if (c.type !== "gespeichert" && c.type !== "aufruf") {
     if (!process.env.BONUS_PIN) return res.status(503).json({ error: "PIN ist noch nicht eingerichtet" });
     if (!pinOk(b.pin)) {
       await new Promise((r) => setTimeout(r, 1500));
