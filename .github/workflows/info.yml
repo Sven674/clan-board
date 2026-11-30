@@ -1,0 +1,48 @@
+name: Infoseite speichern
+
+on:
+  workflow_dispatch:
+    inputs:
+      payload:
+        description: "Angaben als JSON (kommt von api/info)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+# Bewusst ohne concurrency-Gruppe: GitHub würde dort wartende Läufe verwerfen.
+# Gleichzeitige Läufe lösen Zusammenstöße unten selbst (neu holen, Angabe neu anwenden).
+
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Datei schreiben
+        env:
+          PAYLOAD: ${{ inputs.payload }}
+        run: python3 scripts/info.py
+      - name: Speichern
+        env:
+          PAYLOAD: ${{ inputs.payload }}
+        run: |
+          git config user.name "clan-board-bot"
+          git config user.email "clan-board-bot@users.noreply.github.com"
+          git add data/info.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Infoseite aktualisiert"
+          # Bei Zusammenstoß: neuen Stand holen und die Angabe darauf neu anwenden
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            sleep $((i * 3))
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 scripts/info.py
+            git add data/info.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Infoseite aktualisiert"
+          done
+          exit 1
