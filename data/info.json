@@ -205,7 +205,15 @@
   }
  ],
  "vergeben": [],
- "goodies": [],
+ "goodies": [
+  {
+   "id": "g4ddc3660",
+   "text": "Black-Friday-Quest Geschenke bis 9 Uhr",
+   "link": "https://store.supercell.com/clashofclans",
+   "bis": "2026-12-01",
+   "neu": "2026-11-30T16:11:15Z"
+  }
+ ],
  "nachgefuellt": "2026-11-30T10:01:17Z",
  "aufrufe": {
   "2026-11-30": 1
