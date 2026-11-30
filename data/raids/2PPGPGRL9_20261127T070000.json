@@ -1,6 +1,6 @@
 {
  "capitalTotalLoot": 401229,
- "defensiveReward": 0,
+ "defensiveReward": 259,
  "endTime": "20261130T070000.000Z",
  "members": [
   {
@@ -137,9 +137,9 @@
    "tag": "#28CJUY0G9"
   }
  ],
- "offensiveReward": 0,
+ "offensiveReward": 185,
  "raidsCompleted": 3,
  "startTime": "20261127T070000.000Z",
- "state": "ongoing",
+ "state": "ended",
  "totalAttacks": 98
 }
