@@ -4,7 +4,7 @@ Aufruf aus dem Workflow info.yml mit der Umgebungsvariable PAYLOAD (JSON), Arten
   gespeichert  {base, tag}            Mitglied hat die Base im Spiel gespeichert (ohne PIN)
   nachfuellen  {}                     freie Plätze mit neuen Basen von YouTube auffüllen
   base_weg     {base}                 Base von Hand entfernen (z. B. Link kaputt)
-  goodie       {text, link, bis}      Goodie aus dem Supercell Store eintragen
+  goodie       {text, link, bis}      Goodie aus dem Supercell Store eintragen (oder unbekannt: true statt bis, dann 30 Tage)
   goodie_weg   {id}                   Goodie entfernen
   regeln       {text}                 Clanregeln ersetzen
   aufruf       {}                     Zähler +1 für heute (Seite meldet je Gerät höchstens einmal am Tag)
@@ -193,11 +193,20 @@ def main():
         u = urllib.parse.urlparse(link)
         if u.scheme != "https" or u.hostname not in GOODIE_HOSTS or len(link) > 300:
             raise SystemExit("Link muss zum Supercell Store führen")
-        bis = p.get("bis") or ""
-        if not DAY.match(bis):
-            raise SystemExit("Ungültiges Datum")
-        data["goodies"].append({"id": "g" + secrets.token_hex(4), "text": text(p.get("text"), 120),
-                                "link": link, "bis": bis, "neu": now()})
+        unbekannt = p.get("unbekannt") is True
+        if unbekannt:
+            # Ablauf unbekannt (seit 01.12.2026): bleibt stehen, bis die Führung es entfernt,
+            # höchstens 30 Tage, damit keine toten Codes ewig herumstehen
+            bis = (datetime.date.today() + datetime.timedelta(days=30)).isoformat()
+        else:
+            bis = p.get("bis") or ""
+            if not DAY.match(bis):
+                raise SystemExit("Ungültiges Datum")
+        g = {"id": "g" + secrets.token_hex(4), "text": text(p.get("text"), 120),
+             "link": link, "bis": bis, "neu": now()}
+        if unbekannt:
+            g["unbekannt"] = True
+        data["goodies"].append(g)
     elif art == "goodie_weg":
         gid = p.get("id") or ""
         if not GID.match(gid):

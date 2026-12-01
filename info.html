@@ -313,10 +313,11 @@ const regelnView = () => `<div class="card regeln">${S.info.regeln ? regelnHtml(
 
 // ---------- Goodies ----------
 const aktiv = g => g.bis >= new Date().toISOString().slice(0,10);
+const bisText = g => g.unbekannt ? 'Ablauf unbekannt' : 'gilt bis ' + dateDE(g.bis + 'T12:00:00Z');
 function goodiesView(){
   const l = (S.info.goodies || []).filter(aktiv);
   return `<div class="card"><b>Gratis im Supercell Store:</b> Abholen musst du selbst, mit deiner Supercell ID im Store anmelden.</div>`
-    + (l.length ? l.map(g => `<div class="card goodie"><div><b>${esc(g.text)}</b><div class="muted" style="font-size:13px">gilt bis ${dateDE(g.bis + 'T12:00:00Z')}</div></div>
+    + (l.length ? l.map(g => `<div class="card goodie"><div><b>${esc(g.text)}</b><div class="muted" style="font-size:13px">${bisText(g)}</div></div>
         <a class="bigbtn" href="${esc(g.link)}" target="_blank" rel="noopener">Zum Store</a></div>`).join('')
        : '<div class="card muted">Gerade nichts eingetragen.</div>');
 }
@@ -401,8 +402,9 @@ function fuehrungView(){
     <div class="formrow"><label for="gt">Was gibt es?</label><input class="feld" id="gt" maxlength="120" placeholder="z. B. Gratis-Machttrank"></div>
     <div class="formrow"><label for="gl">Link in den Store</label><input class="feld" id="gl" maxlength="300" placeholder="https://store.supercell.com/..." value="https://store.supercell.com/clashofclans"></div>
     <div class="formrow"><label for="gb">Gilt bis</label><input class="feld" id="gb" type="date" value="${inZwei}" style="max-width:220px"></div>
+    <div class="formrow"><label style="display:flex;gap:8px;align-items:center;cursor:pointer"><input type="checkbox" id="gu"> Ablauf unbekannt (bleibt stehen, bis es entfernt wird, höchstens 30 Tage)</label></div>
     <button class="reload act bonusbtn" data-act="goodie">Goodie eintragen</button>${msgHtml('goodie')}
-    ${goodies.length ? `<ul class="list" style="margin-top:10px">${goodies.map(g => `<li><span>${esc(g.text)} · bis ${dateDE(g.bis + 'T12:00:00Z')}</span><button class="reload klein" data-act="goodieweg" data-id="${esc(g.id)}">entfernen</button></li>`).join('')}</ul>` : ''}
+    ${goodies.length ? `<ul class="list" style="margin-top:10px">${goodies.map(g => `<li><span>${esc(g.text)} · ${g.unbekannt ? 'Ablauf unbekannt, spätestens weg am ' + dateDE(g.bis + 'T12:00:00Z') : 'bis ' + dateDE(g.bis + 'T12:00:00Z')}</span><button class="reload klein" data-act="goodieweg" data-id="${esc(g.id)}">entfernen</button></li>`).join('')}</ul>` : ''}
     ${msgHtml('goodieweg')}</div>
   <div class="card"><h2>Regeln bearbeiten</h2>
     <p class="muted" style="font-size:14px">Überschrift mit **Sternchen** drumherum, Regeln mit „- “ am Zeilenanfang.</p>
@@ -450,8 +452,10 @@ document.getElementById('app').addEventListener('click', async e => {
   if(act === 'goodieweg') return post('goodieweg', {type:'goodie_weg', id:b.dataset.id, pin}, 'Goodie wird entfernt, in 1–2 Minuten weg.');
   if(act === 'goodie'){
     const text = document.getElementById('gt').value.trim(), link = document.getElementById('gl').value.trim(), bis = document.getElementById('gb').value;
-    if(!text || !link || !bis){ S.msg.goodie = {err:true, text:'Bitte alle drei Felder ausfüllen.'}; return render(); }
-    if(await post('goodie', {type:'goodie', text, link, bis, pin}, 'Eingetragen, in 1–2 Minuten für alle sichtbar.')) document.getElementById('gt').value = '';
+    const unbekannt = document.getElementById('gu').checked;
+    if(!text || !link || (!bis && !unbekannt)){ S.msg.goodie = {err:true, text:'Bitte Text, Link und Datum ausfüllen oder „Ablauf unbekannt“ ankreuzen.'}; return render(); }
+    const daten = unbekannt ? {type:'goodie', text, link, unbekannt:true, pin} : {type:'goodie', text, link, bis, pin};
+    if(await post('goodie', daten, 'Eingetragen, in 1–2 Minuten für alle sichtbar.')){ document.getElementById('gt').value = ''; document.getElementById('gu').checked = false; }
     return;
   }
   if(act === 'regeln') return post('regeln', {type:'regeln', text: document.getElementById('rt').value, pin}, 'Gespeichert, in 1–2 Minuten für alle sichtbar.');

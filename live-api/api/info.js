@@ -43,8 +43,11 @@ function clean(b) {
     case "base_weg":
       return LAYOUT.test(b.base || "") ? { type: b.type, base: b.base } : null;
     case "goodie": {
-      const c = { type: b.type, text: txt(b.text, 120), link: goodieLink(b.link), bis: DAY.test(b.bis || "") ? b.bis : null };
-      return c.text && c.link && c.bis ? c : null;
+      // Ablauf unbekannt (seit 01.12.2026): kein Datum, das Skript setzt 30 Tage als Sicherheitsgrenze
+      const unbekannt = b.unbekannt === true;
+      const c = { type: b.type, text: txt(b.text, 120), link: goodieLink(b.link), bis: !unbekannt && DAY.test(b.bis || "") ? b.bis : null };
+      if (unbekannt) c.unbekannt = true;
+      return c.text && c.link && (c.bis || unbekannt) ? c : null;
     }
     case "goodie_weg":
       return GID.test(b.id || "") ? { type: b.type, id: b.id } : null;
