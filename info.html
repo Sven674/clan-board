@@ -313,12 +313,14 @@ const regelnView = () => `<div class="card regeln">${S.info.regeln ? regelnHtml(
 
 // ---------- Goodies ----------
 const aktiv = g => g.bis >= new Date().toISOString().slice(0,10);
+// Spiel-Gutschein (link.clashofclans.com) öffnet das Spiel, Store-Link den Store (Sven, 01.12.2026)
+const imSpiel = g => { try{ return new URL(g.link).hostname === 'link.clashofclans.com'; }catch(e){ return false; } };
 const bisText = g => g.unbekannt ? 'Ablauf unbekannt' : 'gilt bis ' + dateDE(g.bis + 'T12:00:00Z');
 function goodiesView(){
   const l = (S.info.goodies || []).filter(aktiv);
-  return `<div class="card"><b>Gratis im Supercell Store:</b> Abholen musst du selbst, mit deiner Supercell ID im Store anmelden.</div>`
+  return `<div class="card"><b>Gratis-Geschenke:</b> Abholen musst du selbst. „Im Spiel abholen“ öffnet Clash of Clans direkt, dort bestätigen. „Zum Store“ öffnet den Supercell Store, dort mit deiner Supercell ID anmelden.</div>`
     + (l.length ? l.map(g => `<div class="card goodie"><div><b>${esc(g.text)}</b><div class="muted" style="font-size:13px">${bisText(g)}</div></div>
-        <a class="bigbtn" href="${esc(g.link)}" target="_blank" rel="noopener">Zum Store</a></div>`).join('')
+        <a class="bigbtn" href="${esc(g.link)}" target="_blank" rel="noopener">${imSpiel(g) ? 'Im Spiel abholen' : 'Zum Store'}</a></div>`).join('')
        : '<div class="card muted">Gerade nichts eingetragen.</div>');
 }
 
@@ -400,7 +402,7 @@ function fuehrungView(){
     </details></div>
   <div class="card"><h2>Goodie eintragen</h2>
     <div class="formrow"><label for="gt">Was gibt es?</label><input class="feld" id="gt" maxlength="120" placeholder="z. B. Gratis-Machttrank"></div>
-    <div class="formrow"><label for="gl">Link in den Store</label><input class="feld" id="gl" maxlength="300" placeholder="https://store.supercell.com/..." value="https://store.supercell.com/clashofclans"></div>
+    <div class="formrow"><label for="gl">Link (Store oder Spiel-Gutschein)</label><input class="feld" id="gl" maxlength="300" placeholder="https://store.supercell.com/..." value="https://store.supercell.com/clashofclans"></div>
     <div class="formrow"><label for="gb">Gilt bis</label><input class="feld" id="gb" type="date" value="${inZwei}" style="max-width:220px"></div>
     <div class="formrow"><label style="display:flex;gap:8px;align-items:center;cursor:pointer"><input type="checkbox" id="gu"> Ablauf unbekannt (bleibt stehen, bis es entfernt wird, höchstens 30 Tage)</label></div>
     <button class="reload act bonusbtn" data-act="goodie">Goodie eintragen</button>${msgHtml('goodie')}
