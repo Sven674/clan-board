@@ -1,0 +1,146 @@
+{
+ "attacksPerMember": 1,
+ "endTime": "20261203T193850.000Z",
+ "final": false,
+ "kind": "cwl",
+ "lastSeen": "2026-12-01T20:01:46Z",
+ "members": [
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "theBASTIan",
+   "pos": 10,
+   "tag": "#92L228UR",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "--SVEN--674--",
+   "pos": 4,
+   "tag": "#200PCP8QQ",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "=RS=",
+   "pos": 14,
+   "tag": "#GLPVGVR9",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Chrisdoc",
+   "pos": 3,
+   "tag": "#9GR80Q9P",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "OlMcGoldi",
+   "pos": 15,
+   "tag": "#YR0Y90G",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "pflegephall",
+   "pos": 2,
+   "tag": "#LQLVPQ00",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "AGENT 00H",
+   "pos": 5,
+   "tag": "#80V9Q998",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Ertanbabo",
+   "pos": 1,
+   "tag": "#PRRJY9G9",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Beach",
+   "pos": 6,
+   "tag": "#8LVUJRQP",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Legend Papa",
+   "pos": 13,
+   "tag": "#9RCY8U0VQ",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Filiusberlinius",
+   "pos": 17,
+   "tag": "#2UCJYGU0",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "grautvornixe",
+   "pos": 18,
+   "tag": "#PRRQ29JP",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Sir COColores",
+   "pos": 7,
+   "tag": "#YVCLP0RJ",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Captain Future",
+   "pos": 12,
+   "tag": "#8PGGGL2U8",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "hulk",
+   "pos": 8,
+   "tag": "#GRJU2J92",
+   "th": 19
+  }
+ ],
+ "opponent": {
+  "badge": "https://api-assets.clashofclans.com/badges/70/QcIFJYD94vWQTMlWyb95sPzNzmdoG51oavtSBLpMlJc.png",
+  "name": "Epic Demons",
+  "pct": 0.0,
+  "stars": 0,
+  "tag": "#2Q88Y8C8P"
+ },
+ "preparationStartTime": "20261201T194125.000Z",
+ "startTime": "20261202T193850.000Z",
+ "state": "preparation",
+ "teamSize": 15,
+ "us": {
+  "attacks": 0,
+  "pct": 0.0,
+  "stars": 0
+ },
+ "warTag": "#8G9CYRCRG"
+}
