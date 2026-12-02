@@ -174,7 +174,7 @@ textarea.feld{min-height:280px}
     <img class="coc-logo" src="img/coc-logo.webp" alt="Clash of Clans">
     <div class="titel">
       <h1>Ü40 Pur <span style="white-space:nowrap">Clan-Info</span></h1>
-      <div class="claim">Basen, Regeln und Stats für Ü40 Pur &amp; Ü40 Pur 2</div>
+      <div class="claim">Basen, Leitfaden und Stats für Ü40 Pur &amp; Ü40 Pur 2</div>
     </div>
   </div>
 </div>
@@ -188,7 +188,7 @@ textarea.feld{min-height:280px}
 <script>
 const INFO_URL = 'https://clan-board-live.vercel.app/api/info';
 const VOLL = 3;
-const VIEWS = [['basen','Basen'],['regeln','Regeln'],['goodies','Goodies'],['stats','Stats'],['fuehrung','Führung']];
+const VIEWS = [['basen','Basen'],['regeln','Leitfaden fürs Clanleben'],['goodies','Goodies'],['stats','Stats'],['fuehrung','Führung']];
 const S = {view:'basen', info:null, board:null, clan:0, sort:{key:'name',dir:1}, q:'', msg:{}, mine:{}, pending:[]};
 const ROLE = {leader:'Anführer', coLeader:'Vize', admin:'Ältester', member:''};
 const esc = s => String(s??'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -264,8 +264,9 @@ function basenView(){
     return `<h2 style="margin-top:18px">${label} <span class="muted" style="font-weight:400">(${l.length})</span></h2>
       ${l.length ? `<div class="basegrid">${l.map(baseCard).join('')}</div>` : '<p class="muted">Gerade keine Basen da, die Führung füllt nach.</p>'}`;
   };
-  return werBistDu() + `<div class="card"><b>So geht's:</b> „Base im Spiel öffnen“ antippen, die Base im Spiel als Kriegsbasis speichern, dann hier „Hab ich gespeichert“ drücken.
-    Nach ${VOLL} Mitgliedern ist eine Base vergeben und verschwindet, damit nicht der halbe Clan dieselbe hat. Vorher ansehen geht über „Video ansehen“.</div>`
+  return werBistDu() + `<div class="card"><b>Woher die Basen kommen:</b> Die Führung holt sie aus aktuellen YouTube-Videos von Base-Bauern (Rathaus 19 vom Kanal Clash Lovers, Rathaus 18 aus den neuesten Videos mit Kriegsbasis-Links). Jede Base hat einen Link, der sie direkt im Spiel öffnet.</div>
+    <div class="card"><b>Wie das Erneuern läuft:</b> Haben ${VOLL} Mitglieder eine Base gespeichert, ist sie vergeben und verschwindet hier, damit nicht der halbe Clan dieselbe hat. Neue Basen kommen nicht von allein: Die Führung füllt die freien Plätze von Hand nach, bis wieder 17 Basen Rathaus 19 und 3 Basen Rathaus 18 da sind. Eine vergebene Base kommt nie wieder. Ist gerade nichts Passendes für dich da, schau später noch mal rein.</div>
+    <div class="card"><b>So geht's:</b> „Base im Spiel öffnen“ antippen, die Base im Spiel als Kriegsbasis speichern, dann hier „Hab ich gespeichert“ drücken. Vorher ansehen geht über „Video ansehen“.</div>`
     + sec(19, 'Rathaus 19') + sec(18, 'Rathaus 18');
 }
 
@@ -309,7 +310,7 @@ function regelnHtml(t){
   if(list) out.push('</ul>');
   return out.join('');
 }
-const regelnView = () => `<div class="card regeln">${S.info.regeln ? regelnHtml(S.info.regeln) : '<p class="muted">Noch keine Regeln eingetragen.</p>'}</div>`;
+const regelnView = () => `<div class="card regeln">${S.info.regeln ? regelnHtml(S.info.regeln) : '<p class="muted">Noch kein Leitfaden eingetragen.</p>'}</div>`;
 
 // ---------- Goodies ----------
 const aktiv = g => g.bis >= new Date().toISOString().slice(0,10);
@@ -408,10 +409,10 @@ function fuehrungView(){
     <button class="reload act bonusbtn" data-act="goodie">Goodie eintragen</button>${msgHtml('goodie')}
     ${goodies.length ? `<ul class="list" style="margin-top:10px">${goodies.map(g => `<li><span>${esc(g.text)} · ${g.unbekannt ? 'Ablauf unbekannt, spätestens weg am ' + dateDE(g.bis + 'T12:00:00Z') : 'bis ' + dateDE(g.bis + 'T12:00:00Z')}</span><button class="reload klein" data-act="goodieweg" data-id="${esc(g.id)}">entfernen</button></li>`).join('')}</ul>` : ''}
     ${msgHtml('goodieweg')}</div>
-  <div class="card"><h2>Regeln bearbeiten</h2>
-    <p class="muted" style="font-size:14px">Überschrift mit **Sternchen** drumherum, Regeln mit „- “ am Zeilenanfang.</p>
+  <div class="card"><h2>Leitfaden fürs Clanleben bearbeiten</h2>
+    <p class="muted" style="font-size:14px">Überschrift mit **Sternchen** drumherum, Punkte mit „- “ am Zeilenanfang.</p>
     <textarea class="feld" id="rt" maxlength="5000">${esc(S.info.regeln || '')}</textarea>
-    <button class="reload act ligabtn" data-act="regeln">Regeln speichern</button>${msgHtml('regeln')}</div>`;
+    <button class="reload act ligabtn" data-act="regeln">Leitfaden speichern</button>${msgHtml('regeln')}</div>`;
 }
 
 // ---------- Rahmen ----------
