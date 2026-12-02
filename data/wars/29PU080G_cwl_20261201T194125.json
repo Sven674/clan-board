@@ -3,7 +3,7 @@
  "endTime": "20261203T193850.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-01T23:02:18Z",
+ "lastSeen": "2026-12-02T11:53:37Z",
  "members": [
   {
    "attacks": [],
@@ -27,14 +27,6 @@
    "name": "=RS=",
    "pos": 14,
    "tag": "#GLPVGVR9",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "Chrisdoc",
-   "pos": 3,
-   "tag": "#9GR80Q9P",
    "th": 19
   },
   {
@@ -75,6 +67,14 @@
    "name": "Beach",
    "pos": 6,
    "tag": "#8LVUJRQP",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Ricky",
+   "pos": 9,
+   "tag": "#LRYLYPG8",
    "th": 19
   },
   {
