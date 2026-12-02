@@ -3,7 +3,7 @@
  "endTime": "20261203T193850.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-02T15:02:24Z",
+ "lastSeen": "2026-12-02T15:34:23Z",
  "members": [
   {
    "attacks": [],
@@ -24,6 +24,14 @@
   {
    "attacks": [],
    "defenses": [],
+   "name": "--SVEN--674--",
+   "pos": 4,
+   "tag": "#200PCP8QQ",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
    "name": "=RS=",
    "pos": 14,
    "tag": "#GLPVGVR9",
@@ -32,9 +40,9 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "Chrisdoc",
-   "pos": 3,
-   "tag": "#9GR80Q9P",
+   "name": "Uzii",
+   "pos": 16,
+   "tag": "#2Q8GPVV0",
    "th": 19
   },
   {
@@ -56,25 +64,9 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "EumelTV",
-   "pos": 19,
-   "tag": "#J2QLL8GY",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
    "name": "AGENT 00H",
    "pos": 5,
    "tag": "#80V9Q998",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "Ertanbabo",
-   "pos": 1,
-   "tag": "#PRRJY9G9",
    "th": 19
   },
   {
@@ -96,6 +88,14 @@
   {
    "attacks": [],
    "defenses": [],
+   "name": "Filiusberlinius",
+   "pos": 17,
+   "tag": "#2UCJYGU0",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
    "name": "grautvornixe",
    "pos": 18,
    "tag": "#PRRQ29JP",
@@ -112,9 +112,9 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "Captain Future",
-   "pos": 12,
-   "tag": "#8PGGGL2U8",
+   "name": "hulk",
+   "pos": 8,
+   "tag": "#GRJU2J92",
    "th": 19
   },
   {
