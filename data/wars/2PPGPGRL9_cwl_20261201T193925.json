@@ -3,7 +3,7 @@
  "endTime": "20261203T193922.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-02T19:35:08Z",
+ "lastSeen": "2026-12-02T20:28:05Z",
  "members": [
   {
    "attacks": [],
@@ -30,7 +30,15 @@
    "th": 17
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 18,
+     "order": 1,
+     "pct": 77,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Schlumpfmausi",
    "pos": 10,
@@ -46,7 +54,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 4,
+     "pct": 57,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "der. Cool.",
    "pos": 3,
@@ -94,7 +110,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 19,
+     "defTh": 16,
+     "order": 3,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "supersplint",
    "pos": 22,
@@ -118,7 +142,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 26,
+     "defTh": 14,
+     "order": 2,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "LEGENDE",
    "pos": 23,
@@ -135,12 +167,12 @@
  },
  "preparationStartTime": "20261201T193925.000Z",
  "startTime": "20261202T193922.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 4,
+  "pct": 22.266666666666666,
+  "stars": 10
  },
  "warTag": "#8RCGLGUCC"
 }

@@ -3,10 +3,18 @@
  "endTime": "20261203T193850.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-02T19:35:08Z",
+ "lastSeen": "2026-12-02T20:28:05Z",
  "members": [
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 1,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "theBASTIan",
    "pos": 10,
@@ -78,7 +86,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 3,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Legend Papa",
    "pos": 13,
@@ -94,7 +110,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 2,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "grautvornixe",
    "pos": 18,
@@ -102,7 +126,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 4,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Sir COColores",
    "pos": 7,
@@ -123,7 +155,7 @@
    "name": "Sue",
    "pos": 21,
    "tag": "#UR0Y8JU0",
-   "th": 18
+   "th": 19
   }
  ],
  "opponent": {
@@ -135,12 +167,12 @@
  },
  "preparationStartTime": "20261201T194125.000Z",
  "startTime": "20261202T193850.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 4,
+  "pct": 26.666666666666668,
+  "stars": 12
  },
  "warTag": "#8G9CYRCRG"
 }
