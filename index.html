@@ -588,8 +588,11 @@ function benchCalc(rounds, roster, teamSize, vol, ban, fair, skip, carry){
       if(!pflicht) why.push({t: satWhy});
       group = missed ? -1 : pflicht ? 0 : 1;   // Vergesser ganz vorn (Sven, 07.11.)
     }
+    // Ü40 Pur 2: Hinweis bei über 24 Std. ohne Profiländerung, nur Anzeige, ändert die Reihenfolge nicht (Kerstin, 02.12.2026)
+    const inact = fair ? inactiveH(p.tag) : 0;
+    if(inact) why.push({t: inactTxt(inact), bad: true});
     const att = l && l.att.length ? l.att : null, def = l && l.def ? l.def : null;
-    return {tag: p.tag, name: p.name, played, sat, lastSat, pflicht, group, down, open: openToday(rounds, p.tag), why,
+    return {tag: p.tag, name: p.name, played, sat, lastSat, pflicht, group, down, open: openToday(rounds, p.tag), why, inact,
             lastAtt: att, lastDef: def, lastSatTxt: sat ? satLabel(lastSat) : 'nie',
             attS: att ? att.reduce((a,x)=>a+x[0],0) : 9, attP: att ? att.reduce((a,x)=>a+x[1],0) : 999,
             defS: !fair && def ? def[0] : 0, defP: !fair && def ? def[1] : 0,
@@ -622,6 +625,13 @@ const leaders = clanTag => {
   const abc = (a,b) => a.name.localeCompare(b.name, 'de');
   return [...all.filter(m => m.clan === clanTag).sort(abc), ...all.filter(m => m.clan !== clanTag).sort(abc)];
 };
+// Stunden seit der letzten Profiländerung, nur wenn mindestens 24 (sonst 0). Kein echter Online-Status, die API liefert keinen.
+const inactiveH = tag => {
+  for(const c of S.data.clans){ const m = c.memberList.find(x => x.tag === tag);
+    if(m){ const d = m.lastActive && parseT(m.lastActive); if(!d) return 0; const h = (Date.now() - d) / 36e5; return h >= 24 ? h : 0; } }
+  return 0;
+};
+const inactTxt = h => 'seit ' + (h < 48 ? Math.floor(h) + ' Std.' : Math.floor(h / 24) + ' Tagen') + ' nicht aktiv';
 const nameOf = tag => { for(const c of S.data.clans){ const m = c.memberList.find(x => x.tag === tag); if(m) return m.name; } return tag; };
 const volCount = opt => (((S.fd[opt.clan] || {}).freiwillig || {})[opt.key] || []).length;
 const doneOf = opt => ((S.fd[opt.clan] || {}).erledigt || {})[opt.key] || null;
@@ -723,6 +733,7 @@ function benchCard(title, calc, unit, opt){
     ${calc.prevNote ? `<p class="muted" style="font-size:14px">${calc.prevNote}</p>` : ''}
     ${list}
     ${over > 0 && !fertig ? `<p class="err" style="font-size:14px">Es müssten ${sit.length} aussetzen, frei sind aber nur ${calc.bench} Plätze. Die Führung muss entscheiden, wer trotzdem spielt.</p>` : ''}
+    ${calc.fair && calc.rows.some(r => r.inact && (fertig ? r.inTarget === true : !r.sit)) ? `<p class="err" style="font-size:14px">Spielt${fertig ? '' : ' laut Vorschlag'}, war aber seit über 24 Std. nicht aktiv: ${calc.rows.filter(r => r.inact && (fertig ? r.inTarget === true : !r.sit)).map(r => '<b>' + esc(r.name) + '</b> (' + inactTxt(r.inact) + ')').join(', ')}</p>` : ''}
     ${freed.length && !fertig ? `<p class="muted" style="font-size:14px">Darf spielen, weil jemand freiwillig aussetzt: ${freed.map(r => '<b>' + esc(r.name) + '</b>').join(', ')}</p>` : ''}
     ${calc.target && calc.bench && !clash.length && !fertig ? `<p class="sieg" style="font-size:14px;font-weight:600">Alle Empfehlungen für ${unit} ${calc.nextNo} sind umgesetzt.</p>` : ''}
     ${clash.length ? `<p class="err" style="font-size:14px">${clash.length} der Empfohlenen ${clash.length===1?'ist':'sind'} im Spiel schon für ${unit} ${calc.nextNo} aufgestellt.</p>` : ''}
@@ -730,7 +741,7 @@ function benchCard(title, calc, unit, opt){
     <div class="table-wrap" style="margin-top:8px"><table><thead><tr><th>Spieler</th><th>Angriff aktueller ${unit}</th><th>Verteidigung aktueller ${unit}</th><th>Gespielt</th><th>Ausgesetzt</th><th>Zuletzt ausgesetzt</th>${calc.target?'<th>Aufgestellt</th>':''}</tr></thead><tbody>${table}</tbody></table></div></details>
     ${opt ? benchActions(opt, calc.rows) : ''}
     ${calc.rows.some(r => r.pflicht && !r.sit) ? `<p class="muted" style="font-size:14px">Pflicht, aber kein Aussetz-Platz mehr frei, spielt deshalb: ${calc.rows.filter(r => r.pflicht && !r.sit).map(r => '<b>' + esc(r.name) + '</b>').join(', ')}</p>` : ''}
-    <p class="legend">${unit === 'Tag' ? 'Liga: Wer einen Angriff vergisst, ist für den Rest der Woche raus. Wer am letzten Liga-Tag vergisst, setzt am ersten Tag der nächsten Liga aus. Am ersten Liga-Tag zählt der letzte Tag der Vorwoche. ' : ''}${calc.fair
+    <p class="legend">${unit === 'Tag' ? 'Liga: Wer einen Angriff vergisst, ist für den Rest der Woche raus. Wer am letzten Liga-Tag vergisst, setzt am ersten Tag der nächsten Liga aus. Am ersten Liga-Tag zählt der letzte Tag der Vorwoche. ' : ''}${calc.fair ? '„Nicht aktiv“ heißt: seit über 24 Std. keine Änderung am Spielerprofil (Spenden, Siege, Upgrades). Das ist kein Online-Status, wer mehrere Dörfer hat, kann trotzdem dabei sein. Der Hinweis ändert die Reihenfolge nicht. ' : ''}${calc.fair
       ? `Hier wird nur gerecht gewechselt, Angriff und Verteidigung zählen nicht. Reihenfolge: ${unit === 'Tag' ? 'zuerst Gesperrte (Angriff vergessen), dann Freiwillige' : 'zuerst Freiwillige'}, dann wer seltener ausgesetzt hat, bei Gleichstand wessen Aussetzen am längsten her ist. Wer am aktuellen ${unit} ausgesetzt hat, spielt als Nächstes.`
       : `Reihenfolge: zuerst wer einen Angriff vergessen hat, dann Freiwillige, dann Pflicht-Aussetzer (Angriff am aktuellen ${unit} mit ${W.pflichtBis} Sternen oder weniger, gilt auch, wenn jemand schon ausgesetzt hat; zuerst wer ein kleineres Rathaus angegriffen hat, dann wer weniger Sterne, dann wer weniger Prozent geholt hat), dann wer seltener ausgesetzt hat. Bei Gleichstand setzt aus, wer am aktuellen ${unit} mehr Sterne auf der eigenen Basis kassiert hat (stärkste gegnerische Attacke), danach wessen Aussetzen am längsten her ist. Wer noch nicht angegriffen hat, wird genauso einsortiert. Wer am aktuellen ${unit} ausgesetzt hat, spielt als Nächstes.`}
     Die Empfehlung ist ein Vorschlag, die Entscheidung trifft die Führung.</p></div>`;
