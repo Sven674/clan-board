@@ -3,7 +3,7 @@
  "endTime": "20261203T193850.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T10:13:49Z",
+ "lastSeen": "2026-12-03T11:45:35Z",
  "members": [
   {
    "attacks": [
@@ -217,7 +217,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 22,
+     "pct": 65,
+     "stars": 2
+    }
+   ],
    "name": "grautvornixe",
    "pos": 18,
    "tag": "#PRRQ29JP",
@@ -270,7 +277,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 29,
+     "defTh": 19,
+     "order": 21,
+     "pct": 97,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Sue",
    "pos": 21,
@@ -281,8 +296,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/QcIFJYD94vWQTMlWyb95sPzNzmdoG51oavtSBLpMlJc.png",
   "name": "Epic Demons",
-  "pct": 50.93333333333333,
-  "stars": 22,
+  "pct": 55.266666666666666,
+  "stars": 24,
   "tag": "#2Q88Y8C8P"
  },
  "preparationStartTime": "20261201T194125.000Z",
@@ -290,9 +305,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 12,
-  "pct": 74.86666666666666,
-  "stars": 32
+  "attacks": 13,
+  "pct": 81.33333333333333,
+  "stars": 34
  },
  "warTag": "#8G9CYRCRG"
 }

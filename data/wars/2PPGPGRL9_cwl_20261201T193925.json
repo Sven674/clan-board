@@ -3,7 +3,7 @@
  "endTime": "20261203T193922.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T10:13:49Z",
+ "lastSeen": "2026-12-03T11:45:35Z",
  "members": [
   {
    "attacks": [
@@ -193,7 +193,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 18,
+     "order": 22,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Elussa",
    "pos": 13,
@@ -298,9 +306,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 13,
-  "pct": 71.66666666666667,
-  "stars": 30
+  "attacks": 14,
+  "pct": 78.33333333333333,
+  "stars": 33
  },
  "warTag": "#8RCGLGUCC"
 }
