@@ -3,7 +3,7 @@
  "endTime": "20261203T193850.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T11:45:35Z",
+ "lastSeen": "2026-12-03T16:57:43Z",
  "members": [
   {
    "attacks": [
@@ -15,7 +15,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 26,
+     "pct": 97,
+     "stars": 2
+    }
+   ],
    "name": "theBASTIan",
    "pos": 10,
    "tag": "#92L228UR",
@@ -47,7 +54,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 27,
+     "pct": 76,
+     "stars": 2
+    }
+   ],
    "name": "--SVEN--674--",
    "pos": 4,
    "tag": "#200PCP8QQ",
@@ -100,8 +114,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 24,
+     "pct": 90,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 25,
+     "pct": 70,
+     "stars": 1
+    }
+   ],
    "name": "OlMcGoldi",
    "pos": 15,
    "tag": "#YR0Y90G",
@@ -154,7 +183,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 28,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -286,7 +323,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 23,
+     "pct": 85,
+     "stars": 2
+    }
+   ],
    "name": "Sue",
    "pos": 21,
    "tag": "#UR0Y8JU0",
@@ -296,8 +340,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/QcIFJYD94vWQTMlWyb95sPzNzmdoG51oavtSBLpMlJc.png",
   "name": "Epic Demons",
-  "pct": 55.266666666666666,
-  "stars": 24,
+  "pct": 77.13333333333334,
+  "stars": 31,
   "tag": "#2Q88Y8C8P"
  },
  "preparationStartTime": "20261201T194125.000Z",
@@ -305,9 +349,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 13,
-  "pct": 81.33333333333333,
-  "stars": 34
+  "attacks": 15,
+  "pct": 94.0,
+  "stars": 39
  },
  "warTag": "#8G9CYRCRG"
 }

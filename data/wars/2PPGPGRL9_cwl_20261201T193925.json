@@ -3,7 +3,7 @@
  "endTime": "20261203T193922.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T11:45:35Z",
+ "lastSeen": "2026-12-03T16:57:43Z",
  "members": [
   {
    "attacks": [
@@ -77,7 +77,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 25,
+     "pct": 52,
+     "stars": 2
+    }
+   ],
    "name": "Schlumpfmausi",
    "pos": 10,
    "tag": "#LG09VQ8J",
@@ -93,7 +100,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 26,
+     "pct": 74,
+     "stars": 2
+    }
+   ],
    "name": "TaLuDa",
    "pos": 12,
    "tag": "#22UU2J8Y8",
@@ -146,7 +160,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 17,
+     "defTh": 16,
+     "order": 23,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 16,
@@ -170,7 +192,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 27,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Gaspode",
    "pos": 17,
    "tag": "#2QRJRJY0V",
@@ -186,7 +215,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 28,
+     "pct": 63,
+     "stars": 1
+    }
+   ],
    "name": "Heisenberg",
    "pos": 9,
    "tag": "#29JR2282",
@@ -202,7 +238,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 24,
+     "pct": 47,
+     "stars": 1
+    }
+   ],
    "name": "Elussa",
    "pos": 13,
    "tag": "#J9CLGUR0",
@@ -297,8 +340,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/ZgArQJMqv1b2K_N5slvwD61ITARo46hZq6UO6nbdUCo.png",
   "name": "Eclipse",
-  "pct": 49.8,
-  "stars": 20,
+  "pct": 72.2,
+  "stars": 29,
   "tag": "#2LPYRJLYY"
  },
  "preparationStartTime": "20261201T193925.000Z",
@@ -306,9 +349,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 14,
-  "pct": 78.33333333333333,
-  "stars": 33
+  "attacks": 15,
+  "pct": 85.0,
+  "stars": 36
  },
  "warTag": "#8RCGLGUCC"
 }
