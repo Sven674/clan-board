@@ -1,9 +1,9 @@
 {
  "attacksPerMember": 1,
  "endTime": "20261203T193850.000Z",
- "final": false,
+ "final": true,
  "kind": "cwl",
- "lastSeen": "2026-12-03T17:30:01Z",
+ "lastSeen": "2026-12-03T19:55:30Z",
  "members": [
   {
    "attacks": [
@@ -38,7 +38,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 29,
+     "pct": 68,
+     "stars": 2
+    }
+   ],
    "name": "meister Greindl",
    "pos": 11,
    "tag": "#C9QPLP02",
@@ -340,13 +347,13 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/QcIFJYD94vWQTMlWyb95sPzNzmdoG51oavtSBLpMlJc.png",
   "name": "Epic Demons",
-  "pct": 77.13333333333334,
-  "stars": 31,
+  "pct": 81.66666666666667,
+  "stars": 33,
   "tag": "#2Q88Y8C8P"
  },
  "preparationStartTime": "20261201T194125.000Z",
  "startTime": "20261202T193850.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "us": {
   "attacks": 15,

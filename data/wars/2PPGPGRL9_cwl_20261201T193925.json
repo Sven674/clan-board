@@ -1,9 +1,9 @@
 {
  "attacksPerMember": 1,
  "endTime": "20261203T193922.000Z",
- "final": false,
+ "final": true,
  "kind": "cwl",
- "lastSeen": "2026-12-03T17:30:01Z",
+ "lastSeen": "2026-12-03T19:55:30Z",
  "members": [
   {
    "attacks": [
@@ -38,7 +38,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 30,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Vinci",
    "pos": 4,
    "tag": "#VYQY8VG8",
@@ -261,7 +268,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 16,
+     "order": 29,
+     "pct": 65,
+     "stars": 2
+    }
+   ],
    "name": "supersplint",
    "pos": 22,
    "tag": "#L9QQRVGP",
@@ -340,13 +354,13 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/ZgArQJMqv1b2K_N5slvwD61ITARo46hZq6UO6nbdUCo.png",
   "name": "Eclipse",
-  "pct": 72.2,
-  "stars": 29,
+  "pct": 83.2,
+  "stars": 34,
   "tag": "#2LPYRJLYY"
  },
  "preparationStartTime": "20261201T193925.000Z",
  "startTime": "20261202T193922.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "us": {
   "attacks": 15,

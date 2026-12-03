@@ -1,0 +1,146 @@
+{
+ "attacksPerMember": 1,
+ "endTime": "20261205T194211.000Z",
+ "final": false,
+ "kind": "cwl",
+ "lastSeen": "2026-12-03T19:55:30Z",
+ "members": [
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "HaraldKehl",
+   "pos": 14,
+   "tag": "#QJG9CR0Q",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "mimi",
+   "pos": 11,
+   "tag": "#2YLVQRY9",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "eisbär101",
+   "pos": 6,
+   "tag": "#9PVJVRYP",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "NobbyNobbs",
+   "pos": 21,
+   "tag": "#L08LQ8YJL",
+   "th": 17
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Odin",
+   "pos": 5,
+   "tag": "#92RP8G9",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Gaspode",
+   "pos": 17,
+   "tag": "#2QRJRJY0V",
+   "th": 18
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Heisenberg",
+   "pos": 9,
+   "tag": "#29JR2282",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Sven",
+   "pos": 16,
+   "tag": "#J0UYJ09P",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Elussa",
+   "pos": 13,
+   "tag": "#J9CLGUR0",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "LL ⭐️minimaus⭐️",
+   "pos": 24,
+   "tag": "#208R29C92",
+   "th": 16
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Simone",
+   "pos": 8,
+   "tag": "#UGYG0PY9",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "LEGENDE",
+   "pos": 23,
+   "tag": "#P8Q89LYQ9",
+   "th": 16
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Zucker",
+   "pos": 15,
+   "tag": "#2CY2GL9J",
+   "th": 18
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "mini1000000",
+   "pos": 2,
+   "tag": "#LQ0YCGLL2",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Mone",
+   "pos": 18,
+   "tag": "#L09Y0G0G9",
+   "th": 18
+  }
+ ],
+ "opponent": {
+  "badge": "https://api-assets.clashofclans.com/badges/70/o1rDeJBzFW4lWcj5s_xZDgkg8iuCqUX0beLeB_Mm7Qw.png",
+  "name": "Vinta_Quatre",
+  "pct": 0.0,
+  "stars": 0,
+  "tag": "#82LUL9YQ"
+ },
+ "preparationStartTime": "20261203T194213.000Z",
+ "startTime": "20261204T194211.000Z",
+ "state": "preparation",
+ "teamSize": 15,
+ "us": {
+  "attacks": 0,
+  "pct": 0.0,
+  "stars": 0
+ },
+ "warTag": "#8RCUQL9QQ"
+}

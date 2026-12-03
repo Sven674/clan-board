@@ -3,7 +3,7 @@
  "endTime": "20261204T193929.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T17:30:01Z",
+ "lastSeen": "2026-12-03T19:55:30Z",
  "members": [
   {
    "attacks": [],
@@ -71,14 +71,29 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 2,
+     "pct": 90,
+     "stars": 2
+    }
+   ],
    "name": "Elussa",
    "pos": 13,
    "tag": "#J9CLGUR0",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 1,
+     "pct": 64,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "LL ⭐️minimaus⭐️",
    "pos": 24,
@@ -94,7 +109,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 19,
+     "order": 3,
+     "pct": 57,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "LEGENDE",
    "pos": 23,
@@ -129,18 +152,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Qh91UTvPnTRsXHudeib_qYXV9r_B8vYjWX0bI4sCfSI.png",
   "name": "Vogtland",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 6.0,
+  "stars": 2,
   "tag": "#8UJLP02"
  },
  "preparationStartTime": "20261202T193932.000Z",
  "startTime": "20261203T193929.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 2,
+  "pct": 8.066666666666666,
+  "stars": 4
  },
  "warTag": "#8RCJ9YUPY"
 }

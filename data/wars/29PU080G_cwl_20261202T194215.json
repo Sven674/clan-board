@@ -3,7 +3,7 @@
  "endTime": "20261204T194212.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T17:30:01Z",
+ "lastSeen": "2026-12-03T19:55:30Z",
  "members": [
   {
    "attacks": [],
@@ -30,7 +30,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 2,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Chrisdoc",
    "pos": 4,
@@ -55,7 +63,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 1,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Beach",
    "pos": 6,
    "tag": "#8LVUJRQP",
@@ -129,18 +144,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/o1rDeJBzFW4lWcj5s_xZDgkg8iuCqUX0beLeB_Mm7Qw.png",
   "name": "أهل العراق",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 6.666666666666667,
+  "stars": 3,
   "tag": "#228YLP82V"
  },
  "preparationStartTime": "20261202T194215.000Z",
  "startTime": "20261203T194212.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 1,
+  "pct": 6.666666666666667,
+  "stars": 3
  },
  "warTag": "#8G9V8LGQG"
 }
