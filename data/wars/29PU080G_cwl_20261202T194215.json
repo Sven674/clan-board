@@ -3,7 +3,7 @@
  "endTime": "20261204T194212.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T16:57:43Z",
+ "lastSeen": "2026-12-03T17:30:01Z",
  "members": [
   {
    "attacks": [],
@@ -24,22 +24,6 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "--SVEN--674--",
-   "pos": 3,
-   "tag": "#200PCP8QQ",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "=RS=",
-   "pos": 14,
-   "tag": "#GLPVGVR9",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
    "name": "Uzii",
    "pos": 16,
    "tag": "#2Q8GPVV0",
@@ -48,25 +32,33 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "OlMcGoldi",
-   "pos": 15,
-   "tag": "#YR0Y90G",
+   "name": "Chrisdoc",
+   "pos": 4,
+   "tag": "#9GR80Q9P",
    "th": 19
   },
   {
    "attacks": [],
    "defenses": [],
-   "name": "pflegephall",
-   "pos": 1,
-   "tag": "#LQLVPQ00",
+   "name": "EumelTV",
+   "pos": 19,
+   "tag": "#J2QLL8GY",
    "th": 19
   },
   {
    "attacks": [],
    "defenses": [],
-   "name": "AGENT 00H",
-   "pos": 5,
-   "tag": "#80V9Q998",
+   "name": "Ertanbabo",
+   "pos": 2,
+   "tag": "#PRRJY9G9",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Beach",
+   "pos": 6,
+   "tag": "#8LVUJRQP",
    "th": 19
   },
   {
@@ -112,17 +104,25 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "hulk",
-   "pos": 8,
-   "tag": "#GRJU2J92",
+   "name": "Nemesis",
+   "pos": 20,
+   "tag": "#22C0YRV9C",
    "th": 19
   },
   {
    "attacks": [],
    "defenses": [],
-   "name": "Sue",
-   "pos": 21,
-   "tag": "#UR0Y8JU0",
+   "name": "Captain Future",
+   "pos": 12,
+   "tag": "#8PGGGL2U8",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "hulk",
+   "pos": 8,
+   "tag": "#GRJU2J92",
    "th": 19
   }
  ],
