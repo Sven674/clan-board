@@ -3,10 +3,18 @@
  "endTime": "20261204T194212.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T19:55:30Z",
+ "lastSeen": "2026-12-03T21:54:45Z",
  "members": [
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 6,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "theBASTIan",
    "pos": 10,
@@ -14,16 +22,46 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 20,
+     "pct": 93,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 19,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "meister Greindl",
    "pos": 11,
    "tag": "#C9QPLP02",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 12,
+     "defTh": 19,
+     "order": 5,
+     "pct": 95,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 15,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Uzii",
    "pos": 16,
    "tag": "#2Q8GPVV0",
@@ -39,30 +77,75 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 12,
+     "pct": 86,
+     "stars": 2
+    }
+   ],
    "name": "Chrisdoc",
    "pos": 4,
    "tag": "#9GR80Q9P",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 15,
+     "defTh": 18,
+     "order": 17,
+     "pct": 53,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 13,
+     "pct": 85,
+     "stars": 2
+    }
+   ],
    "name": "EumelTV",
    "pos": 19,
    "tag": "#J2QLL8GY",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 16,
+     "defTh": 18,
+     "order": 3,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 11,
+     "pct": 74,
+     "stars": 2
+    }
+   ],
    "name": "Ertanbabo",
    "pos": 2,
    "tag": "#PRRJY9G9",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 7,
+     "pct": 59,
+     "stars": 1
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -78,7 +161,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 8,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Ricky",
    "pos": 9,
    "tag": "#LRYLYPG8",
@@ -94,7 +184,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 14,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Filiusberlinius",
    "pos": 17,
    "tag": "#2UCJYGU0",
@@ -102,14 +199,29 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 18,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "grautvornixe",
    "pos": 18,
    "tag": "#PRRQ29JP",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 6,
+     "defTh": 19,
+     "order": 4,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Sir COColores",
    "pos": 7,
@@ -117,8 +229,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 17,
+     "defTh": 18,
+     "order": 10,
+     "pct": 70,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 16,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Nemesis",
    "pos": 20,
    "tag": "#22C0YRV9C",
@@ -126,7 +253,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 9,
+     "pct": 93,
+     "stars": 2
+    }
+   ],
    "name": "Captain Future",
    "pos": 12,
    "tag": "#8PGGGL2U8",
@@ -144,8 +278,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/o1rDeJBzFW4lWcj5s_xZDgkg8iuCqUX0beLeB_Mm7Qw.png",
   "name": "أهل العراق",
-  "pct": 6.666666666666667,
-  "stars": 3,
+  "pct": 69.2,
+  "stars": 29,
   "tag": "#228YLP82V"
  },
  "preparationStartTime": "20261202T194215.000Z",
@@ -153,9 +287,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 1,
-  "pct": 6.666666666666667,
-  "stars": 3
+  "attacks": 9,
+  "pct": 51.333333333333336,
+  "stars": 21
  },
  "warTag": "#8G9V8LGQG"
 }

@@ -3,7 +3,7 @@
  "endTime": "20261204T193929.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T19:55:30Z",
+ "lastSeen": "2026-12-03T21:54:45Z",
  "members": [
   {
    "attacks": [],
@@ -38,7 +38,15 @@
    "th": 17
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 4,
+     "pct": 83,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Odin",
    "pos": 4,
@@ -47,7 +55,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 7,
+     "pct": 72,
+     "stars": 2
+    }
+   ],
    "name": "Gaspode",
    "pos": 17,
    "tag": "#2QRJRJY0V",
@@ -62,7 +77,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 19,
+     "defTh": 19,
+     "order": 6,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Sven",
    "pos": 16,
@@ -126,7 +149,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 5,
+     "pct": 92,
+     "stars": 2
+    }
+   ],
    "name": "Zucker",
    "pos": 15,
    "tag": "#2CY2GL9J",
@@ -152,8 +182,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Qh91UTvPnTRsXHudeib_qYXV9r_B8vYjWX0bI4sCfSI.png",
   "name": "Vogtland",
-  "pct": 6.0,
-  "stars": 2,
+  "pct": 16.933333333333334,
+  "stars": 6,
   "tag": "#8UJLP02"
  },
  "preparationStartTime": "20261202T193932.000Z",
@@ -161,9 +191,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 2,
-  "pct": 8.066666666666666,
-  "stars": 4
+  "attacks": 4,
+  "pct": 20.266666666666666,
+  "stars": 9
  },
  "warTag": "#8RCJ9YUPY"
 }
