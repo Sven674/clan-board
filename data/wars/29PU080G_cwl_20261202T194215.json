@@ -3,7 +3,7 @@
  "endTime": "20261204T194212.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T21:54:45Z",
+ "lastSeen": "2026-12-03T23:25:02Z",
  "members": [
   {
    "attacks": [
@@ -222,7 +222,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 21,
+     "pct": 99,
+     "stars": 2
+    }
+   ],
    "name": "Sir COColores",
    "pos": 7,
    "tag": "#YVCLP0RJ",
@@ -278,8 +285,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/o1rDeJBzFW4lWcj5s_xZDgkg8iuCqUX0beLeB_Mm7Qw.png",
   "name": "أهل العراق",
-  "pct": 69.2,
-  "stars": 29,
+  "pct": 75.8,
+  "stars": 31,
   "tag": "#228YLP82V"
  },
  "preparationStartTime": "20261202T194215.000Z",

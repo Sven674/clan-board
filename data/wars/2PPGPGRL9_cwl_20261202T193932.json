@@ -3,7 +3,7 @@
  "endTime": "20261204T193929.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T21:54:45Z",
+ "lastSeen": "2026-12-03T23:25:02Z",
  "members": [
   {
    "attacks": [],
@@ -30,7 +30,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 9,
+     "pct": 79,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "NobbyNobbs",
    "pos": 21,
@@ -86,7 +94,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 8,
+     "pct": 76,
+     "stars": 2
+    }
+   ],
    "name": "Sven",
    "pos": 16,
    "tag": "#J0UYJ09P",
@@ -182,8 +197,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Qh91UTvPnTRsXHudeib_qYXV9r_B8vYjWX0bI4sCfSI.png",
   "name": "Vogtland",
-  "pct": 16.933333333333334,
-  "stars": 6,
+  "pct": 22.0,
+  "stars": 8,
   "tag": "#8UJLP02"
  },
  "preparationStartTime": "20261202T193932.000Z",
@@ -191,9 +206,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 4,
-  "pct": 20.266666666666666,
-  "stars": 9
+  "attacks": 5,
+  "pct": 25.533333333333335,
+  "stars": 11
  },
  "warTag": "#8RCJ9YUPY"
 }
