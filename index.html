@@ -292,7 +292,7 @@ function warDuel(c, w){
       ${prep ? tile(until(w.start).replace('noch ', ''), 'bis Kriegsbeginn') + tile(w.teamSize + ' gegen ' + w.teamSize, 'Aufstellung')
              + tile(w.teamSize * w.apm, 'Angriffe ausstehend')
              : tile(w.us.pct.toFixed(1).replace('.', ',') + ' % <small>: ' + w.opponent.pct.toFixed(1).replace('.', ',') + ' %</small>', 'Zerstörung')
-             + tile(made + ' <small>/ ' + w.teamSize * w.apm + '</small>', 'Angriffe gemacht' + (oppMade == null ? '' : ' · Gegner ' + oppMade))
+             + tile(made + ' <small>/ ' + w.teamSize * w.apm + '</small>', 'Angriffe gemacht' + (oppMade == null ? '' : ' · Gegner ' + oppMade + ' von ' + w.teamSize * w.apm))
              + tile(`<span class="${w.teamSize * w.apm - made ? 'niederlage' : 'sieg'}">${w.teamSize * w.apm - made}</span>`, 'Angriffe ausstehend')
              + tile(w.state === 'inWar' ? until(w.end).replace('noch ', '') : 'beendet', w.state === 'inWar' ? 'bis Kriegsende' : dateDE(w.end))}
     </div>
