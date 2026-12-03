@@ -277,8 +277,11 @@ function warDuel(c, w){
   const total = w.us.stars + w.opponent.stars, share = total ? Math.round(100 * w.us.stars / total) : 50;
   const prep = w.state === 'preparation';
   const made = w.us.attacks != null ? w.us.attacks : (w.members || []).reduce((a, m) => a + m.attacks.length, 0);
+  // Angriffe des Gegners (Sven, 03.12.2026): Summe der Verteidigungen unserer Spieler, also jeder Angriff des Gegners auf uns
+  const withDef = (w.members || []).filter(m => Array.isArray(m.defenses));
+  const oppMade = withDef.length ? withDef.reduce((a, m) => a + m.defenses.length, 0) : null;
   const tile = (v, t) => `<div class="tile"><b>${v}</b><span>${t}</span></div>`;
-  const open = (w.members || []).filter(m => m.attacks.length < w.apm).sort((a, b) => a.pos - b.pos);
+  const open =(w.members || []).filter(m => m.attacks.length < w.apm).sort((a, b) => a.pos - b.pos);
   return `<div class="duel">
       <div class="side">${c.badge ? `<img src="${esc(c.badge)}" alt="">` : ''}<div class="nm">${esc(c.name)}</div></div>
       <div class="dscore"><span class="${lead}">${w.us.stars}</span> : ${w.opponent.stars}</div>
@@ -289,7 +292,7 @@ function warDuel(c, w){
       ${prep ? tile(until(w.start).replace('noch ', ''), 'bis Kriegsbeginn') + tile(w.teamSize + ' gegen ' + w.teamSize, 'Aufstellung')
              + tile(w.teamSize * w.apm, 'Angriffe ausstehend')
              : tile(w.us.pct.toFixed(1).replace('.', ',') + ' % <small>: ' + w.opponent.pct.toFixed(1).replace('.', ',') + ' %</small>', 'Zerstörung')
-             + tile(made + ' <small>/ ' + w.teamSize * w.apm + '</small>', 'Angriffe gemacht')
+             + tile(made + ' <small>/ ' + w.teamSize * w.apm + '</small>', 'Angriffe gemacht' + (oppMade == null ? '' : ' · Gegner ' + oppMade))
              + tile(`<span class="${w.teamSize * w.apm - made ? 'niederlage' : 'sieg'}">${w.teamSize * w.apm - made}</span>`, 'Angriffe ausstehend')
              + tile(w.state === 'inWar' ? until(w.end).replace('noch ', '') : 'beendet', w.state === 'inWar' ? 'bis Kriegsende' : dateDE(w.end))}
     </div>
