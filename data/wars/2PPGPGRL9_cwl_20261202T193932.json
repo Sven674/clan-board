@@ -3,7 +3,7 @@
  "endTime": "20261204T193929.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-04T15:13:57Z",
+ "lastSeen": "2026-12-04T17:07:57Z",
  "members": [
   {
    "attacks": [
@@ -107,7 +107,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 29,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Odin",
    "pos": 4,
    "tag": "#92RP8G9",
@@ -146,7 +153,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 28,
+     "pct": 77,
+     "stars": 2
+    }
+   ],
    "name": "Heisenberg",
    "pos": 9,
    "tag": "#29JR2282",
@@ -333,8 +347,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Qh91UTvPnTRsXHudeib_qYXV9r_B8vYjWX0bI4sCfSI.png",
   "name": "Vogtland",
-  "pct": 67.4,
-  "stars": 24,
+  "pct": 79.2,
+  "stars": 29,
   "tag": "#8UJLP02"
  },
  "preparationStartTime": "20261202T193932.000Z",
