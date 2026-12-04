@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 53301,
+ "capitalTotalLoot": 78292,
  "defensiveReward": 0,
  "endTime": "20261207T070000.000Z",
  "members": [
@@ -11,9 +11,9 @@
    "tag": "#292UQJ2LJ"
   },
   {
-   "attacks": 4,
+   "attacks": 6,
    "limit": 6,
-   "loot": 20572,
+   "loot": 28580,
    "name": "TaLuDa",
    "tag": "#22UU2J8Y8"
   },
@@ -23,6 +23,13 @@
    "loot": 10275,
    "name": "Azog",
    "tag": "#QQCCR8RC"
+  },
+  {
+   "attacks": 5,
+   "limit": 6,
+   "loot": 16983,
+   "name": "Apollo",
+   "tag": "#90UQ0JQR0"
   },
   {
    "attacks": 2,
@@ -36,5 +43,5 @@
  "raidsCompleted": 0,
  "startTime": "20261204T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 10
+ "totalAttacks": 17
 }

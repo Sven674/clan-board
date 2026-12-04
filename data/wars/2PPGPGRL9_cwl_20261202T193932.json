@@ -3,10 +3,18 @@
  "endTime": "20261204T193929.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-04T13:39:37Z",
+ "lastSeen": "2026-12-04T15:13:57Z",
  "members": [
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 11,
+     "defTh": 19,
+     "order": 27,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -334,9 +342,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 14,
-  "pct": 73.73333333333333,
-  "stars": 31
+  "attacks": 15,
+  "pct": 80.4,
+  "stars": 34
  },
  "warTag": "#8RCJ9YUPY"
 }
