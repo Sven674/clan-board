@@ -3,7 +3,7 @@
  "endTime": "20261204T193929.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T23:25:02Z",
+ "lastSeen": "2026-12-04T10:13:24Z",
  "members": [
   {
    "attacks": [],
@@ -14,8 +14,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 6,
+     "defTh": 19,
+     "order": 16,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 11,
+     "pct": 60,
+     "stars": 2
+    }
+   ],
    "name": "mimi",
    "pos": 11,
    "tag": "#2YLVQRY9",
@@ -23,7 +38,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 15,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "eisbär101",
    "pos": 6,
    "tag": "#9PVJVRYP",
@@ -39,7 +61,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 22,
+     "pct": 86,
+     "stars": 1
+    }
+   ],
    "name": "NobbyNobbs",
    "pos": 21,
    "tag": "#L08LQ8YJL",
@@ -62,7 +91,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 15,
+     "defTh": 19,
+     "order": 10,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -139,8 +176,23 @@
    "th": 16
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 19,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 14,
+     "pct": 79,
+     "stars": 1
+    }
+   ],
    "name": "Simone",
    "pos": 8,
    "tag": "#UGYG0PY9",
@@ -156,14 +208,29 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 12,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "LEGENDE",
    "pos": 23,
    "tag": "#P8Q89LYQ9",
    "th": 16
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 21,
+     "pct": 81,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -178,16 +245,46 @@
    "th": 18
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 17,
+     "pct": 83,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 18,
+     "pct": 77,
+     "stars": 1
+    }
+   ],
    "name": "mini1000000",
    "pos": 2,
    "tag": "#LQ0YCGLL2",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 20,
+     "pct": 74,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 13,
+     "pct": 79,
+     "stars": 2
+    }
+   ],
    "name": "Mone",
    "pos": 18,
    "tag": "#L09Y0G0G9",
@@ -197,8 +294,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Qh91UTvPnTRsXHudeib_qYXV9r_B8vYjWX0bI4sCfSI.png",
   "name": "Vogtland",
-  "pct": 22.0,
-  "stars": 8,
+  "pct": 60.733333333333334,
+  "stars": 21,
   "tag": "#8UJLP02"
  },
  "preparationStartTime": "20261202T193932.000Z",
@@ -206,9 +303,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 5,
-  "pct": 25.533333333333335,
-  "stars": 11
+  "attacks": 11,
+  "pct": 61.4,
+  "stars": 26
  },
  "warTag": "#8RCJ9YUPY"
 }

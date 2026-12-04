@@ -3,7 +3,7 @@
  "endTime": "20261204T194212.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-03T23:25:02Z",
+ "lastSeen": "2026-12-04T10:13:24Z",
  "members": [
   {
    "attacks": [
@@ -15,7 +15,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 25,
+     "pct": 93,
+     "stars": 2
+    }
+   ],
    "name": "theBASTIan",
    "pos": 10,
    "tag": "#92L228UR",
@@ -183,7 +190,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 24,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -259,7 +274,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 23,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -274,8 +297,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 22,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 26,
+     "pct": 98,
+     "stars": 2
+    }
+   ],
    "name": "hulk",
    "pos": 8,
    "tag": "#GRJU2J92",
@@ -285,8 +323,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/o1rDeJBzFW4lWcj5s_xZDgkg8iuCqUX0beLeB_Mm7Qw.png",
   "name": "أهل العراق",
-  "pct": 75.8,
-  "stars": 31,
+  "pct": 88.53333333333333,
+  "stars": 35,
   "tag": "#228YLP82V"
  },
  "preparationStartTime": "20261202T194215.000Z",
@@ -294,9 +332,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 9,
-  "pct": 51.333333333333336,
-  "stars": 21
+  "attacks": 12,
+  "pct": 71.33333333333333,
+  "stars": 30
  },
  "warTag": "#8G9V8LGQG"
 }
