@@ -3,7 +3,7 @@
  "endTime": "20261204T194212.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-04T10:13:24Z",
+ "lastSeen": "2026-12-04T13:39:37Z",
  "members": [
   {
    "attacks": [
@@ -183,7 +183,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 27,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Legend Papa",
    "pos": 13,
    "tag": "#9RCY8U0VQ",
@@ -323,8 +330,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/o1rDeJBzFW4lWcj5s_xZDgkg8iuCqUX0beLeB_Mm7Qw.png",
   "name": "أهل العراق",
-  "pct": 88.53333333333333,
-  "stars": 35,
+  "pct": 95.2,
+  "stars": 38,
   "tag": "#228YLP82V"
  },
  "preparationStartTime": "20261202T194215.000Z",

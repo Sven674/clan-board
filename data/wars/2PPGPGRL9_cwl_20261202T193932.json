@@ -3,11 +3,18 @@
  "endTime": "20261204T193929.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-04T10:13:24Z",
+ "lastSeen": "2026-12-04T13:39:37Z",
  "members": [
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 23,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "HaraldKehl",
    "pos": 14,
    "tag": "#QJG9CR0Q",
@@ -37,7 +44,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 24,
+     "pct": 55,
+     "stars": 1
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -114,7 +129,15 @@
    "th": 18
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 26,
+     "pct": 52,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Heisenberg",
    "pos": 9,
@@ -145,7 +168,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 25,
+     "pct": 78,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -294,8 +325,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Qh91UTvPnTRsXHudeib_qYXV9r_B8vYjWX0bI4sCfSI.png",
   "name": "Vogtland",
-  "pct": 60.733333333333334,
-  "stars": 21,
+  "pct": 67.4,
+  "stars": 24,
   "tag": "#8UJLP02"
  },
  "preparationStartTime": "20261202T193932.000Z",
@@ -303,9 +334,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 11,
-  "pct": 61.4,
-  "stars": 26
+  "attacks": 14,
+  "pct": 73.73333333333333,
+  "stars": 31
  },
  "warTag": "#8RCJ9YUPY"
 }
