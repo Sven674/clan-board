@@ -3,7 +3,7 @@
  "endTime": "20261205T194347.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-04T18:12:46Z",
+ "lastSeen": "2026-12-04T19:01:05Z",
  "members": [
   {
    "attacks": [],
@@ -16,17 +16,17 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "meister Greindl",
-   "pos": 11,
-   "tag": "#C9QPLP02",
+   "name": "--SVEN--674--",
+   "pos": 3,
+   "tag": "#200PCP8QQ",
    "th": 19
   },
   {
    "attacks": [],
    "defenses": [],
-   "name": "Uzii",
-   "pos": 16,
-   "tag": "#2Q8GPVV0",
+   "name": "=RS=",
+   "pos": 14,
+   "tag": "#GLPVGVR9",
    "th": 19
   },
   {
@@ -40,9 +40,25 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "EumelTV",
-   "pos": 19,
-   "tag": "#J2QLL8GY",
+   "name": "OlMcGoldi",
+   "pos": 15,
+   "tag": "#YR0Y90G",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "pflegephall",
+   "pos": 1,
+   "tag": "#LQLVPQ00",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "AGENT 00H",
+   "pos": 5,
+   "tag": "#80V9Q998",
    "th": 19
   },
   {
@@ -51,14 +67,6 @@
    "name": "Ertanbabo",
    "pos": 2,
    "tag": "#PRRJY9G9",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "Beach",
-   "pos": 6,
-   "tag": "#8LVUJRQP",
    "th": 19
   },
   {
@@ -88,25 +96,9 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "grautvornixe",
-   "pos": 18,
-   "tag": "#PRRQ29JP",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
    "name": "Sir COColores",
    "pos": 7,
    "tag": "#YVCLP0RJ",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "Nemesis",
-   "pos": 20,
-   "tag": "#22C0YRV9C",
    "th": 19
   },
   {
@@ -123,6 +115,14 @@
    "name": "hulk",
    "pos": 9,
    "tag": "#GRJU2J92",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Sue",
+   "pos": 21,
+   "tag": "#UR0Y8JU0",
    "th": 19
   }
  ],
