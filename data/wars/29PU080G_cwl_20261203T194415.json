@@ -3,7 +3,7 @@
  "endTime": "20261205T194347.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-04T19:24:28Z",
+ "lastSeen": "2026-12-04T20:39:26Z",
  "members": [
   {
    "attacks": [],
@@ -135,7 +135,7 @@
  },
  "preparationStartTime": "20261203T194415.000Z",
  "startTime": "20261204T194347.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "us": {
   "attacks": 0,

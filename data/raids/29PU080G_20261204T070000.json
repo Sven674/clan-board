@@ -25,6 +25,13 @@
    "tag": "#200PCP8QQ"
   },
   {
+   "attacks": 0,
+   "limit": 5,
+   "loot": 0,
+   "name": "EumelTV",
+   "tag": "#J2QLL8GY"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 22220,

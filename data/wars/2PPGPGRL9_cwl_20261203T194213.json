@@ -3,7 +3,7 @@
  "endTime": "20261205T194211.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-04T19:24:28Z",
+ "lastSeen": "2026-12-04T20:39:26Z",
  "members": [
   {
    "attacks": [],
@@ -15,7 +15,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 1,
+     "pct": 73,
+     "stars": 1
+    }
+   ],
    "name": "mimi",
    "pos": 11,
    "tag": "#2YLVQRY9",
@@ -38,7 +45,15 @@
    "th": 17
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 6,
+     "defTh": 19,
+     "order": 3,
+     "pct": 87,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Schlumpfmausi",
    "pos": 10,
@@ -86,7 +101,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 20,
+     "defTh": 15,
+     "order": 2,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "LL ⭐️minimaus⭐️",
    "pos": 24,
@@ -129,18 +152,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/o1rDeJBzFW4lWcj5s_xZDgkg8iuCqUX0beLeB_Mm7Qw.png",
   "name": "Vinta_Quatre",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 4.866666666666666,
+  "stars": 1,
   "tag": "#82LUL9YQ"
  },
  "preparationStartTime": "20261203T194213.000Z",
  "startTime": "20261204T194211.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 2,
+  "pct": 12.466666666666667,
+  "stars": 5
  },
  "warTag": "#8RCUQL9QQ"
 }
