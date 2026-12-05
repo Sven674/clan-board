@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 163818,
+ "capitalTotalLoot": 177024,
  "defensiveReward": 0,
  "endTime": "20261207T070000.000Z",
  "members": [
@@ -11,9 +11,9 @@
    "tag": "#292UQJ2LJ"
   },
   {
-   "attacks": 3,
+   "attacks": 6,
    "limit": 6,
-   "loot": 17140,
+   "loot": 30346,
    "name": "mimi",
    "tag": "#2YLVQRY9"
   },
@@ -71,5 +71,5 @@
  "raidsCompleted": 3,
  "startTime": "20261204T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 37
+ "totalAttacks": 40
 }
