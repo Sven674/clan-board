@@ -3,7 +3,7 @@
  "endTime": "20261205T194211.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T18:16:02Z",
+ "lastSeen": "2026-12-05T18:55:11Z",
  "members": [
   {
    "attacks": [
@@ -247,7 +247,14 @@
      "stars": 1
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 27,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "1000000",
    "pos": 1,
    "tag": "#V029UQCU",
@@ -326,8 +333,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/o1rDeJBzFW4lWcj5s_xZDgkg8iuCqUX0beLeB_Mm7Qw.png",
   "name": "Vinta_Quatre",
-  "pct": 57.666666666666664,
-  "stars": 21,
+  "pct": 64.33333333333333,
+  "stars": 24,
   "tag": "#82LUL9YQ"
  },
  "preparationStartTime": "20261203T194213.000Z",
