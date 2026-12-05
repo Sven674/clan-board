@@ -3,10 +3,18 @@
  "endTime": "20261205T194347.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-04T20:39:26Z",
+ "lastSeen": "2026-12-05T02:01:41Z",
  "members": [
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 2,
+     "pct": 98,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "theBASTIan",
    "pos": 10,
@@ -22,7 +30,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 6,
+     "defTh": 19,
+     "order": 5,
+     "pct": 77,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "=RS=",
    "pos": 14,
@@ -30,7 +46,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 4,
+     "pct": 79,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Chrisdoc",
    "pos": 4,
@@ -62,7 +86,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 18,
+     "order": 3,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Ertanbabo",
    "pos": 2,
@@ -78,7 +110,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 12,
+     "defTh": 19,
+     "order": 1,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Legend Papa",
    "pos": 13,
@@ -103,7 +143,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 6,
+     "pct": 58,
+     "stars": 1
+    }
+   ],
    "name": "Captain Future",
    "pos": 12,
    "tag": "#8PGGGL2U8",
@@ -129,8 +176,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/899Ed6fQoicso693kruKR-56k5OgWxXuCa-dqHNZMrg.png",
   "name": "GREAT CHITWAN",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 3.8666666666666667,
+  "stars": 1,
   "tag": "#2LRPQPV8R"
  },
  "preparationStartTime": "20261203T194415.000Z",
@@ -138,9 +185,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 5,
+  "pct": 30.266666666666666,
+  "stars": 12
  },
  "warTag": "#8GP2LJPC0"
 }

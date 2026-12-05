@@ -3,7 +3,7 @@
  "endTime": "20261205T194211.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-04T20:39:26Z",
+ "lastSeen": "2026-12-05T02:01:41Z",
  "members": [
   {
    "attacks": [],
@@ -37,7 +37,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 17,
+     "defTh": 16,
+     "order": 10,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "NobbyNobbs",
    "pos": 21,
@@ -70,14 +78,29 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 8,
+     "pct": 82,
+     "stars": 2
+    }
+   ],
    "name": "der. Cool.",
    "pos": 3,
    "tag": "#QCJY9QPC",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 9,
+     "pct": 84,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "☠️Happy Day ☠️",
    "pos": 7,
@@ -85,7 +108,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 18,
+     "order": 6,
+     "pct": 94,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Alex12",
    "pos": 20,
@@ -93,8 +124,23 @@
    "th": 17
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 11,
+     "defTh": 18,
+     "order": 7,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 5,
+     "pct": 81,
+     "stars": 1
+    }
+   ],
    "name": "Sven",
    "pos": 16,
    "tag": "#J0UYJ09P",
@@ -134,7 +180,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 4,
+     "pct": 87,
+     "stars": 2
+    }
+   ],
    "name": "mini1000000",
    "pos": 2,
    "tag": "#LQ0YCGLL2",
@@ -152,8 +205,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/o1rDeJBzFW4lWcj5s_xZDgkg8iuCqUX0beLeB_Mm7Qw.png",
   "name": "Vinta_Quatre",
-  "pct": 4.866666666666666,
-  "stars": 1,
+  "pct": 21.533333333333335,
+  "stars": 6,
   "tag": "#82LUL9YQ"
  },
  "preparationStartTime": "20261203T194213.000Z",
@@ -161,9 +214,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 2,
-  "pct": 12.466666666666667,
-  "stars": 5
+  "attacks": 6,
+  "pct": 37.666666666666664,
+  "stars": 15
  },
  "warTag": "#8RCUQL9QQ"
 }
