@@ -3,7 +3,7 @@
  "endTime": "20261205T194347.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T02:01:41Z",
+ "lastSeen": "2026-12-05T07:11:58Z",
  "members": [
   {
    "attacks": [
@@ -23,7 +23,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 10,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "--SVEN--674--",
    "pos": 3,
    "tag": "#200PCP8QQ",
@@ -63,7 +70,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 9,
+     "pct": 89,
+     "stars": 2
+    }
+   ],
    "name": "OlMcGoldi",
    "pos": 15,
    "tag": "#YR0Y90G",
@@ -71,7 +85,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 8,
+     "pct": 81,
+     "stars": 2
+    }
+   ],
    "name": "pflegephall",
    "pos": 1,
    "tag": "#LQLVPQ00",
@@ -158,7 +179,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 7,
+     "pct": 84,
+     "stars": 2
+    }
+   ],
    "name": "hulk",
    "pos": 9,
    "tag": "#GRJU2J92",
@@ -176,8 +204,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/899Ed6fQoicso693kruKR-56k5OgWxXuCa-dqHNZMrg.png",
   "name": "GREAT CHITWAN",
-  "pct": 3.8666666666666667,
-  "stars": 1,
+  "pct": 27.466666666666665,
+  "stars": 10,
   "tag": "#2LRPQPV8R"
  },
  "preparationStartTime": "20261203T194415.000Z",
