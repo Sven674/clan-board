@@ -3,7 +3,7 @@
  "endTime": "20261206T195334.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T20:50:43Z",
+ "lastSeen": "2026-12-05T21:35:32Z",
  "members": [
   {
    "attacks": [],
@@ -86,7 +86,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 2,
+     "pct": 56,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "LL ⭐️minimaus⭐️",
    "pos": 24,
@@ -145,9 +153,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 1,
+  "pct": 3.7333333333333334,
+  "stars": 2
  },
  "warTag": "#8RU0JGYR9"
 }
