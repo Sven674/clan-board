@@ -3,39 +3,23 @@
  "endTime": "20261207T201449.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T21:35:32Z",
+ "lastSeen": "2026-12-05T22:46:47Z",
  "members": [
   {
    "attacks": [],
    "defenses": [],
-   "name": "HaraldKehl",
-   "pos": 14,
-   "tag": "#QJG9CR0Q",
-   "th": 19
+   "name": "Zool",
+   "pos": 19,
+   "tag": "#292UQJ2LJ",
+   "th": 18
   },
   {
    "attacks": [],
    "defenses": [],
-   "name": "mimi",
-   "pos": 11,
-   "tag": "#2YLVQRY9",
+   "name": "eisbär101",
+   "pos": 6,
+   "tag": "#9PVJVRYP",
    "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "Vinci",
-   "pos": 5,
-   "tag": "#VYQY8VG8",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "NobbyNobbs",
-   "pos": 21,
-   "tag": "#L08LQ8YJL",
-   "th": 17
   },
   {
    "attacks": [],
@@ -43,6 +27,14 @@
    "name": "Schlumpfmausi",
    "pos": 10,
    "tag": "#LG09VQ8J",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Odin",
+   "pos": 3,
+   "tag": "#92RP8G9",
    "th": 19
   },
   {
@@ -80,18 +72,26 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "Sven",
-   "pos": 16,
-   "tag": "#J0UYJ09P",
+   "name": "Gaspode",
+   "pos": 17,
+   "tag": "#2QRJRJY0V",
+   "th": 18
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Heisenberg",
+   "pos": 9,
+   "tag": "#29JR2282",
    "th": 19
   },
   {
    "attacks": [],
    "defenses": [],
-   "name": "LL ⭐️minimaus⭐️",
-   "pos": 24,
-   "tag": "#208R29C92",
-   "th": 16
+   "name": "Elussa",
+   "pos": 13,
+   "tag": "#J9CLGUR0",
+   "th": 19
   },
   {
    "attacks": [],
@@ -104,25 +104,25 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "Zucker",
-   "pos": 15,
-   "tag": "#2CY2GL9J",
-   "th": 18
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "mini1000000",
-   "pos": 2,
-   "tag": "#LQ0YCGLL2",
+   "name": "Simone",
+   "pos": 8,
+   "tag": "#UGYG0PY9",
    "th": 19
   },
   {
    "attacks": [],
    "defenses": [],
-   "name": "Mone",
-   "pos": 18,
-   "tag": "#L09Y0G0G9",
+   "name": "LEGENDE",
+   "pos": 23,
+   "tag": "#P8Q89LYQ9",
+   "th": 16
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Zucker",
+   "pos": 15,
+   "tag": "#2CY2GL9J",
    "th": 18
   }
  ],

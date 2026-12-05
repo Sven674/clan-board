@@ -3,7 +3,7 @@
  "endTime": "20261206T194539.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T21:35:32Z",
+ "lastSeen": "2026-12-05T22:46:47Z",
  "members": [
   {
    "attacks": [],
@@ -14,7 +14,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 6,
+     "defTh": 19,
+     "order": 12,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "meister Greindl",
    "pos": 11,
@@ -38,7 +46,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 19,
+     "order": 10,
+     "pct": 92,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -54,7 +70,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 13,
+     "pct": 96,
+     "stars": 2
+    }
+   ],
    "name": "pflegephall",
    "pos": 2,
    "tag": "#LQLVPQ00",
@@ -109,14 +132,29 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 9,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Legend Papa",
    "pos": 14,
    "tag": "#9RCY8U0VQ",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 11,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -155,7 +193,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 7,
+     "pct": 84,
+     "stars": 2
+    }
+   ],
    "name": "Captain Future",
    "pos": 12,
    "tag": "#8PGGGL2U8",
@@ -163,7 +208,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 8,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "hulk",
    "pos": 9,
    "tag": "#GRJU2J92",
@@ -173,8 +225,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/tU0036BHnB_mE-Twrhv-GstcHrOU5Bxut09vIrPz26Y.png",
   "name": "Belgique",
-  "pct": 25.6,
-  "stars": 10,
+  "pct": 50.93333333333333,
+  "stars": 20,
   "tag": "#L2Y8CUP"
  },
  "preparationStartTime": "20261204T194541.000Z",
@@ -182,9 +234,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 2,
-  "pct": 8.666666666666666,
-  "stars": 4
+  "attacks": 5,
+  "pct": 28.133333333333333,
+  "stars": 12
  },
  "warTag": "#8GP9RGYL8"
 }
