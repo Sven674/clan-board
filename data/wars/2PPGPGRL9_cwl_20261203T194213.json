@@ -3,10 +3,18 @@
  "endTime": "20261205T194211.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T10:32:05Z",
+ "lastSeen": "2026-12-05T11:04:13Z",
  "members": [
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 18,
+     "order": 22,
+     "pct": 58,
+     "stars": 1
+    }
+   ],
    "defenses": [],
    "name": "HaraldKehl",
    "pos": 14,
@@ -298,9 +306,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 13,
-  "pct": 74.26666666666667,
-  "stars": 30
+  "attacks": 14,
+  "pct": 78.13333333333334,
+  "stars": 31
  },
  "warTag": "#8RCUQL9QQ"
 }
