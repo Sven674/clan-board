@@ -3,7 +3,7 @@
  "endTime": "20261205T194347.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T15:29:48Z",
+ "lastSeen": "2026-12-05T16:58:14Z",
  "members": [
   {
    "attacks": [
@@ -200,7 +200,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 26,
+     "pct": 83,
+     "stars": 2
+    }
+   ],
    "name": "Legend Papa",
    "pos": 13,
    "tag": "#9RCY8U0VQ",
@@ -317,8 +324,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/899Ed6fQoicso693kruKR-56k5OgWxXuCa-dqHNZMrg.png",
   "name": "GREAT CHITWAN",
-  "pct": 70.46666666666667,
-  "stars": 28,
+  "pct": 76.0,
+  "stars": 30,
   "tag": "#2LRPQPV8R"
  },
  "preparationStartTime": "20261203T194415.000Z",
