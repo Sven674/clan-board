@@ -3,7 +3,7 @@
  "endTime": "20261206T194539.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T16:58:14Z",
+ "lastSeen": "2026-12-05T17:30:14Z",
  "members": [
   {
    "attacks": [],
@@ -11,6 +11,14 @@
    "name": "theBASTIan",
    "pos": 10,
    "tag": "#92L228UR",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "meister Greindl",
+   "pos": 11,
+   "tag": "#C9QPLP02",
    "th": 19
   },
   {
@@ -24,17 +32,9 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "=RS=",
-   "pos": 13,
-   "tag": "#GLPVGVR9",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "Chrisdoc",
-   "pos": 5,
-   "tag": "#9GR80Q9P",
+   "name": "Uzii",
+   "pos": 16,
+   "tag": "#2Q8GPVV0",
    "th": 19
   },
   {
@@ -56,6 +56,14 @@
   {
    "attacks": [],
    "defenses": [],
+   "name": "EumelTV",
+   "pos": 19,
+   "tag": "#J2QLL8GY",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
    "name": "AGENT 00H",
    "pos": 3,
    "tag": "#80V9Q998",
@@ -72,9 +80,9 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "Ricky",
-   "pos": 8,
-   "tag": "#LRYLYPG8",
+   "name": "Beach",
+   "pos": 6,
+   "tag": "#8LVUJRQP",
    "th": 19
   },
   {
@@ -88,14 +96,6 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "Filiusberlinius",
-   "pos": 17,
-   "tag": "#2UCJYGU0",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
    "name": "Sir COColores",
    "pos": 7,
    "tag": "#YVCLP0RJ",
@@ -104,9 +104,9 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "Captain Future",
-   "pos": 12,
-   "tag": "#8PGGGL2U8",
+   "name": "Nemesis",
+   "pos": 20,
+   "tag": "#22C0YRV9C",
    "th": 19
   },
   {
