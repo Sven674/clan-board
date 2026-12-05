@@ -3,7 +3,7 @@
  "endTime": "20261205T194347.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T07:11:58Z",
+ "lastSeen": "2026-12-05T10:02:03Z",
  "members": [
   {
    "attacks": [
@@ -22,7 +22,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 15,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -62,7 +70,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 18,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Chrisdoc",
    "pos": 4,
    "tag": "#9GR80Q9P",
@@ -84,7 +99,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 13,
+     "pct": 92,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -99,7 +122,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 17,
+     "pct": 88,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "AGENT 00H",
    "pos": 5,
@@ -123,7 +154,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 12,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Ricky",
    "pos": 8,
@@ -155,15 +194,38 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 14,
+     "pct": 95,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 16,
+     "pct": 95,
+     "stars": 2
+    }
+   ],
    "name": "Sir COColores",
    "pos": 7,
    "tag": "#YVCLP0RJ",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 19,
+     "order": 11,
+     "pct": 79,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -204,8 +266,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/899Ed6fQoicso693kruKR-56k5OgWxXuCa-dqHNZMrg.png",
   "name": "GREAT CHITWAN",
-  "pct": 27.466666666666665,
-  "stars": 10,
+  "pct": 40.46666666666667,
+  "stars": 15,
   "tag": "#2LRPQPV8R"
  },
  "preparationStartTime": "20261203T194415.000Z",
@@ -213,9 +275,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 5,
-  "pct": 30.266666666666666,
-  "stars": 12
+  "attacks": 11,
+  "pct": 67.2,
+  "stars": 26
  },
  "warTag": "#8GP2LJPC0"
 }
