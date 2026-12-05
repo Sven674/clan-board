@@ -3,7 +3,7 @@
  "endTime": "20261206T195334.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T19:30:41Z",
+ "lastSeen": "2026-12-05T20:50:43Z",
  "members": [
   {
    "attacks": [],
@@ -111,7 +111,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 1,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "mini1000000",
    "pos": 2,
    "tag": "#LQ0YCGLL2",
@@ -129,13 +136,13 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/BtkKgDAoI-xZb9g0_gtlzyKaTZz1ETNWnaeJzvtfU8E.png",
   "name": "BEŞİKTAŞ",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 6.666666666666667,
+  "stars": 3,
   "tag": "#UC0LP09U"
  },
  "preparationStartTime": "20261204T195337.000Z",
  "startTime": "20261205T195334.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "us": {
   "attacks": 0,

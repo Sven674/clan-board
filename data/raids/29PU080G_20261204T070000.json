@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 353417,
+ "capitalTotalLoot": 395312,
  "defensiveReward": 0,
  "endTime": "20261207T070000.000Z",
  "members": [
@@ -46,9 +46,9 @@
    "tag": "#LQLVPQ00"
   },
   {
-   "attacks": 5,
+   "attacks": 6,
    "limit": 6,
-   "loot": 18015,
+   "loot": 23719,
    "name": "EumelTV",
    "tag": "#J2QLL8GY"
   },
@@ -72,6 +72,13 @@
    "loot": 22668,
    "name": "Beach",
    "tag": "#8LVUJRQP"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 36191,
+   "name": "Ricky",
+   "tag": "#LRYLYPG8"
   },
   {
    "attacks": 6,
@@ -120,5 +127,5 @@
  "raidsCompleted": 3,
  "startTime": "20261204T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 85
+ "totalAttacks": 92
 }

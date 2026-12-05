@@ -1,0 +1,146 @@
+{
+ "attacksPerMember": 1,
+ "endTime": "20261207T201449.000Z",
+ "final": false,
+ "kind": "cwl",
+ "lastSeen": "2026-12-05T20:50:43Z",
+ "members": [
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "HaraldKehl",
+   "pos": 14,
+   "tag": "#QJG9CR0Q",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "mimi",
+   "pos": 11,
+   "tag": "#2YLVQRY9",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Vinci",
+   "pos": 5,
+   "tag": "#VYQY8VG8",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "NobbyNobbs",
+   "pos": 21,
+   "tag": "#L08LQ8YJL",
+   "th": 17
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Schlumpfmausi",
+   "pos": 10,
+   "tag": "#LG09VQ8J",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "TaLuDa",
+   "pos": 12,
+   "tag": "#22UU2J8Y8",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "der. Cool.",
+   "pos": 4,
+   "tag": "#QCJY9QPC",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "☠️Happy Day ☠️",
+   "pos": 7,
+   "tag": "#Y80LGCUPJ",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Alex12",
+   "pos": 20,
+   "tag": "#9GPR28YG",
+   "th": 17
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Sven",
+   "pos": 16,
+   "tag": "#J0UYJ09P",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "LL ⭐️minimaus⭐️",
+   "pos": 24,
+   "tag": "#208R29C92",
+   "th": 16
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "1000000",
+   "pos": 1,
+   "tag": "#V029UQCU",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Zucker",
+   "pos": 15,
+   "tag": "#2CY2GL9J",
+   "th": 18
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "mini1000000",
+   "pos": 2,
+   "tag": "#LQ0YCGLL2",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Mone",
+   "pos": 18,
+   "tag": "#L09Y0G0G9",
+   "th": 18
+  }
+ ],
+ "opponent": {
+  "badge": "https://api-assets.clashofclans.com/badges/70/6RxsrZADbE2kcw3sfBdh4wcERskzO99UxttNxDPRB3E.png",
+  "name": "Phoenix",
+  "pct": 0.0,
+  "stars": 0,
+  "tag": "#2Q2Q02VJ0"
+ },
+ "preparationStartTime": "20261205T201450.000Z",
+ "startTime": "20261206T201449.000Z",
+ "state": "preparation",
+ "teamSize": 15,
+ "us": {
+  "attacks": 0,
+  "pct": 0.0,
+  "stars": 0
+ },
+ "warTag": "#8RU90G90R"
+}
