@@ -3,7 +3,7 @@
  "endTime": "20261205T194347.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T11:04:13Z",
+ "lastSeen": "2026-12-05T15:29:48Z",
  "members": [
   {
    "attacks": [
@@ -131,7 +131,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 22,
+     "pct": 71,
+     "stars": 2
+    }
+   ],
    "name": "AGENT 00H",
    "pos": 5,
    "tag": "#80V9Q998",
@@ -147,7 +154,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 24,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Ertanbabo",
    "pos": 2,
    "tag": "#PRRJY9G9",
@@ -163,7 +177,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 21,
+     "pct": 79,
+     "stars": 2
+    }
+   ],
    "name": "Ricky",
    "pos": 8,
    "tag": "#LRYLYPG8",
@@ -186,8 +207,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 15,
+     "defTh": 18,
+     "order": 20,
+     "pct": 68,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 23,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Filiusberlinius",
    "pos": 17,
    "tag": "#2UCJYGU0",
@@ -264,7 +300,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 25,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Sue",
    "pos": 21,
    "tag": "#UR0Y8JU0",
@@ -274,8 +317,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/899Ed6fQoicso693kruKR-56k5OgWxXuCa-dqHNZMrg.png",
   "name": "GREAT CHITWAN",
-  "pct": 40.46666666666667,
-  "stars": 15,
+  "pct": 70.46666666666667,
+  "stars": 28,
   "tag": "#2LRPQPV8R"
  },
  "preparationStartTime": "20261203T194415.000Z",
@@ -283,9 +326,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 12,
-  "pct": 73.86666666666666,
-  "stars": 29
+  "attacks": 13,
+  "pct": 78.4,
+  "stars": 31
  },
  "warTag": "#8GP2LJPC0"
 }

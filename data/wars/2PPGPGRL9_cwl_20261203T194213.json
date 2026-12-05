@@ -3,7 +3,7 @@
  "endTime": "20261205T194211.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T11:04:13Z",
+ "lastSeen": "2026-12-05T15:29:48Z",
  "members": [
   {
    "attacks": [
@@ -54,7 +54,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 24,
+     "pct": 78,
+     "stars": 2
+    }
+   ],
    "name": "Vinci",
    "pos": 4,
    "tag": "#VYQY8VG8",
@@ -70,7 +77,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 16,
+     "order": 25,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "NobbyNobbs",
    "pos": 21,
    "tag": "#L08LQ8YJL",
@@ -109,7 +123,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 26,
+     "pct": 41,
+     "stars": 0
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -287,7 +309,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 23,
+     "pct": 41,
+     "stars": 1
+    }
+   ],
    "name": "Mone",
    "pos": 18,
    "tag": "#L09Y0G0G9",
@@ -297,8 +326,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/o1rDeJBzFW4lWcj5s_xZDgkg8iuCqUX0beLeB_Mm7Qw.png",
   "name": "Vinta_Quatre",
-  "pct": 43.06666666666667,
-  "stars": 15,
+  "pct": 57.666666666666664,
+  "stars": 21,
   "tag": "#82LUL9YQ"
  },
  "preparationStartTime": "20261203T194213.000Z",
@@ -306,8 +335,8 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 14,
-  "pct": 78.13333333333334,
+  "attacks": 15,
+  "pct": 80.86666666666666,
   "stars": 31
  },
  "warTag": "#8RCUQL9QQ"
