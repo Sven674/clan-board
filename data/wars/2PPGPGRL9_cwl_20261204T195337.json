@@ -3,7 +3,7 @@
  "endTime": "20261206T195334.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-05T22:46:47Z",
+ "lastSeen": "2026-12-06T00:54:18Z",
  "members": [
   {
    "attacks": [],
@@ -30,7 +30,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 16,
+     "defTh": 18,
+     "order": 4,
+     "pct": 84,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "NobbyNobbs",
    "pos": 21,
@@ -161,9 +169,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 2,
-  "pct": 9.733333333333333,
-  "stars": 4
+  "attacks": 3,
+  "pct": 15.333333333333334,
+  "stars": 6
  },
  "warTag": "#8RU0JGYR9"
 }
