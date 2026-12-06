@@ -3,7 +3,7 @@
  "endTime": "20261206T194539.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T09:52:30Z",
+ "lastSeen": "2026-12-06T11:38:21Z",
  "members": [
   {
    "attacks": [],
@@ -137,7 +137,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 23,
+     "pct": 79,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "AGENT 00H",
    "pos": 3,
@@ -268,7 +276,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 22,
+     "pct": 98,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -295,9 +311,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 10,
-  "pct": 58.266666666666666,
-  "stars": 25
+  "attacks": 12,
+  "pct": 70.06666666666666,
+  "stars": 29
  },
  "warTag": "#8GP9RGYL8"
 }
