@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 467355,
+ "capitalTotalLoot": 477216,
  "defensiveReward": 0,
  "endTime": "20261207T070000.000Z",
  "members": [
@@ -39,9 +39,9 @@
    "tag": "#L08LQ8YJL"
   },
   {
-   "attacks": 4,
+   "attacks": 6,
    "limit": 6,
-   "loot": 21395,
+   "loot": 31256,
    "name": "Schlumpfmausi",
    "tag": "#LG09VQ8J"
   },
@@ -155,5 +155,5 @@
  "raidsCompleted": 6,
  "startTime": "20261204T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 114
+ "totalAttacks": 116
 }

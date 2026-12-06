@@ -3,7 +3,7 @@
  "endTime": "20261206T194539.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T11:38:21Z",
+ "lastSeen": "2026-12-06T12:09:31Z",
  "members": [
   {
    "attacks": [],
@@ -146,7 +146,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 24,
+     "pct": 74,
+     "stars": 2
+    }
+   ],
    "name": "AGENT 00H",
    "pos": 3,
    "tag": "#80V9Q998",
@@ -302,8 +309,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/tU0036BHnB_mE-Twrhv-GstcHrOU5Bxut09vIrPz26Y.png",
   "name": "Belgique",
-  "pct": 69.33333333333333,
-  "stars": 28,
+  "pct": 74.26666666666667,
+  "stars": 30,
   "tag": "#L2Y8CUP"
  },
  "preparationStartTime": "20261204T194541.000Z",
