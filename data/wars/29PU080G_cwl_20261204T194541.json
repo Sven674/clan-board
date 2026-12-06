@@ -3,7 +3,7 @@
  "endTime": "20261206T194539.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T08:45:25Z",
+ "lastSeen": "2026-12-06T09:52:30Z",
  "members": [
   {
    "attacks": [],
@@ -37,7 +37,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 21,
+     "pct": 91,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "--SVEN--674--",
    "pos": 4,
@@ -46,7 +54,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 20,
+     "pct": 76,
+     "stars": 2
+    }
+   ],
    "name": "Uzii",
    "pos": 16,
    "tag": "#2Q8GPVV0",
@@ -271,8 +286,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/tU0036BHnB_mE-Twrhv-GstcHrOU5Bxut09vIrPz26Y.png",
   "name": "Belgique",
-  "pct": 64.26666666666667,
-  "stars": 26,
+  "pct": 69.33333333333333,
+  "stars": 28,
   "tag": "#L2Y8CUP"
  },
  "preparationStartTime": "20261204T194541.000Z",
@@ -280,9 +295,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 9,
-  "pct": 52.2,
-  "stars": 23
+  "attacks": 10,
+  "pct": 58.266666666666666,
+  "stars": 25
  },
  "warTag": "#8GP9RGYL8"
 }

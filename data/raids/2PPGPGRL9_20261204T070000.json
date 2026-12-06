@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 356068,
+ "capitalTotalLoot": 404395,
  "defensiveReward": 0,
  "endTime": "20261207T070000.000Z",
  "members": [
@@ -30,6 +30,13 @@
    "loot": 22477,
    "name": "Vinci",
    "tag": "#VYQY8VG8"
+  },
+  {
+   "attacks": 4,
+   "limit": 6,
+   "loot": 13478,
+   "name": "NobbyNobbs",
+   "tag": "#L08LQ8YJL"
   },
   {
    "attacks": 1,
@@ -76,6 +83,13 @@
   {
    "attacks": 6,
    "limit": 6,
+   "loot": 23374,
+   "name": "Gaspode",
+   "tag": "#2QRJRJY0V"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
    "loot": 20913,
    "name": "Apollo",
    "tag": "#90UQ0JQR0"
@@ -109,6 +123,13 @@
    "tag": "#P8Q89LYQ9"
   },
   {
+   "attacks": 3,
+   "limit": 6,
+   "loot": 11475,
+   "name": "mini1000000",
+   "tag": "#LQ0YCGLL2"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 29136,
@@ -117,8 +138,8 @@
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 5,
+ "raidsCompleted": 6,
  "startTime": "20261204T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 86
+ "totalAttacks": 99
 }

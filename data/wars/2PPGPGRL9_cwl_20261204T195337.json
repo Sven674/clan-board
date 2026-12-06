@@ -3,7 +3,7 @@
  "endTime": "20261206T195334.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T08:45:25Z",
+ "lastSeen": "2026-12-06T09:52:30Z",
  "members": [
   {
    "attacks": [],
@@ -14,7 +14,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 10,
+     "pct": 76,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "mimi",
    "pos": 11,
@@ -95,7 +103,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 9,
+     "pct": 68,
+     "stars": 2
+    }
+   ],
    "name": "☠️Happy Day ☠️",
    "pos": 7,
    "tag": "#Y80LGCUPJ",
@@ -110,7 +125,15 @@
    "th": 17
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 18,
+     "order": 8,
+     "pct": 73,
+     "stars": 1
+    }
+   ],
    "defenses": [],
    "name": "Sven",
    "pos": 16,
@@ -134,7 +157,15 @@
    "th": 16
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 13,
+     "pct": 39,
+     "stars": 1
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -150,14 +181,29 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 14,
+     "pct": 70,
+     "stars": 2
+    }
+   ],
    "name": "Zucker",
    "pos": 15,
    "tag": "#2CY2GL9J",
    "th": 18
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 12,
+     "pct": 72,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -172,7 +218,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 12,
+     "defTh": 18,
+     "order": 11,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Mone",
    "pos": 18,
@@ -183,8 +237,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/BtkKgDAoI-xZb9g0_gtlzyKaTZz1ETNWnaeJzvtfU8E.png",
   "name": "BEŞİKTAŞ",
-  "pct": 11.466666666666667,
-  "stars": 5,
+  "pct": 20.666666666666668,
+  "stars": 9,
   "tag": "#UC0LP09U"
  },
  "preparationStartTime": "20261204T195337.000Z",
@@ -192,9 +246,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 5,
-  "pct": 26.333333333333332,
-  "stars": 11
+  "attacks": 10,
+  "pct": 50.333333333333336,
+  "stars": 20
  },
  "warTag": "#8RU0JGYR9"
 }
