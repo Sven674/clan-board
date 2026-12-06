@@ -144,6 +144,13 @@
    "tag": "#P8Q89LYQ9"
   },
   {
+   "attacks": 0,
+   "limit": 5,
+   "loot": 0,
+   "name": "Zucker",
+   "tag": "#2CY2GL9J"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 23205,
