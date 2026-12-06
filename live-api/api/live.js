@@ -98,8 +98,10 @@ async function clanLive(clanTag) {
 
 // Absicherung, falls GitHubs Zeitplan ausfällt: ist der letzte Datenabruf älter als
 // 30 Minuten und läuft gerade keiner, wird er beim Seitenaufruf angestoßen.
+// Knopf "Aktualisieren" (?frisch=1, Sven 06.12.2026): schon ab 3 Minuten, damit Änderungen im Spiel
+// (Aufstellung, Spieler getauscht) gleich im Verlauf landen. GitHub lässt den Zeitplan oft stundenlang ausfallen.
 const REPO = "Sven674/clan-board";
-async function kickUpdate() {
+async function kickUpdate(minAlter) {
   const tok = process.env.GH_DISPATCH_TOKEN;
   if (!tok) return "kein Token";
   const h = { Authorization: "Bearer " + tok, Accept: "application/vnd.github+json",
@@ -107,7 +109,8 @@ async function kickUpdate() {
   const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/update.yml/runs?per_page=1`, { headers: h });
   if (!r.ok) return "Abfrage " + r.status;
   const run = ((await r.json()).workflow_runs || [])[0];
-  if (run && (run.status !== "completed" || Date.now() - Date.parse(run.created_at) < 30 * 60 * 1000)) return "aktuell";
+  if (run && run.status !== "completed") return "läuft";
+  if (run && Date.now() - Date.parse(run.created_at) < minAlter) return "aktuell";
   const d = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/update.yml/dispatches`, {
     method: "POST", headers: h, body: JSON.stringify({ ref: "main" }),
   });
@@ -122,7 +125,7 @@ module.exports = async (req, res) => {
   try {
     const [clans, update] = await Promise.all([
       Promise.all(CLANS.map(clanLive)),
-      kickUpdate().catch(() => "Fehler"),
+      kickUpdate(req.query && req.query.frisch ? 3 * 60 * 1000 : 30 * 60 * 1000).catch(() => "Fehler"),
     ]);
     res.setHeader("Cache-Control", "public, s-maxage=60, stale-while-revalidate=30");
     res.status(200).json({ generated: new Date().toISOString(), update, clans });
