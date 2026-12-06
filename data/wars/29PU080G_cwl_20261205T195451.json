@@ -3,7 +3,7 @@
  "endTime": "20261207T195448.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T13:45:26Z",
+ "lastSeen": "2026-12-06T15:06:48Z",
  "members": [
   {
    "attacks": [],
@@ -32,6 +32,14 @@
   {
    "attacks": [],
    "defenses": [],
+   "name": "=RS=",
+   "pos": 13,
+   "tag": "#GLPVGVR9",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
    "name": "Uzii",
    "pos": 16,
    "tag": "#2Q8GPVV0",
@@ -40,33 +48,17 @@
   {
    "attacks": [],
    "defenses": [],
+   "name": "Chrisdoc",
+   "pos": 3,
+   "tag": "#9GR80Q9P",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
    "name": "OlMcGoldi",
    "pos": 15,
    "tag": "#YR0Y90G",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "pflegephall",
-   "pos": 2,
-   "tag": "#LQLVPQ00",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "EumelTV",
-   "pos": 19,
-   "tag": "#J2QLL8GY",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "AGENT 00H",
-   "pos": 5,
-   "tag": "#80V9Q998",
    "th": 19
   },
   {
@@ -96,17 +88,25 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "Sir COColores",
-   "pos": 7,
-   "tag": "#YVCLP0RJ",
+   "name": "Filiusberlinius",
+   "pos": 17,
+   "tag": "#2UCJYGU0",
    "th": 19
   },
   {
    "attacks": [],
    "defenses": [],
-   "name": "Nemesis",
-   "pos": 20,
-   "tag": "#22C0YRV9C",
+   "name": "grautvornixe",
+   "pos": 18,
+   "tag": "#PRRQ29JP",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Sir COColores",
+   "pos": 7,
+   "tag": "#YVCLP0RJ",
    "th": 19
   },
   {
