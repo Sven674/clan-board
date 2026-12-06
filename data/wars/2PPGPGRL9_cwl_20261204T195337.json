@@ -3,7 +3,7 @@
  "endTime": "20261206T195334.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T12:09:31Z",
+ "lastSeen": "2026-12-06T12:39:34Z",
  "members": [
   {
    "attacks": [],
@@ -109,7 +109,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 21,
+     "pct": 88,
+     "stars": 2
+    }
+   ],
    "name": "der. Cool.",
    "pos": 3,
    "tag": "#QCJY9QPC",
@@ -279,8 +286,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/BtkKgDAoI-xZb9g0_gtlzyKaTZz1ETNWnaeJzvtfU8E.png",
   "name": "BEŞİKTAŞ",
-  "pct": 56.6,
-  "stars": 23,
+  "pct": 62.46666666666667,
+  "stars": 25,
   "tag": "#UC0LP09U"
  },
  "preparationStartTime": "20261204T195337.000Z",

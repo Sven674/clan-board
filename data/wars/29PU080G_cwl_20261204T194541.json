@@ -3,10 +3,18 @@
  "endTime": "20261206T194539.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T12:09:31Z",
+ "lastSeen": "2026-12-06T12:39:34Z",
  "members": [
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 25,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "theBASTIan",
    "pos": 10,
@@ -318,9 +326,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 12,
-  "pct": 70.06666666666666,
-  "stars": 29
+  "attacks": 13,
+  "pct": 76.73333333333333,
+  "stars": 32
  },
  "warTag": "#8GP9RGYL8"
 }
