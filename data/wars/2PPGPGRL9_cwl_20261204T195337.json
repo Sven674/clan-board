@@ -3,7 +3,7 @@
  "endTime": "20261206T195334.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T16:21:10Z",
+ "lastSeen": "2026-12-06T17:47:36Z",
  "members": [
   {
    "attacks": [
@@ -54,7 +54,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 28,
+     "pct": 63,
+     "stars": 2
+    }
+   ],
    "name": "Vinci",
    "pos": 5,
    "tag": "#VYQY8VG8",
@@ -70,7 +77,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 27,
+     "pct": 75,
+     "stars": 2
+    }
+   ],
    "name": "NobbyNobbs",
    "pos": 21,
    "tag": "#L08LQ8YJL",
@@ -109,14 +123,29 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 29,
+     "pct": 54,
+     "stars": 2
+    }
+   ],
    "name": "TaLuDa",
    "pos": 12,
    "tag": "#22UU2J8Y8",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 26,
+     "pct": 46,
+     "stars": 1
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -318,8 +347,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/BtkKgDAoI-xZb9g0_gtlzyKaTZz1ETNWnaeJzvtfU8E.png",
   "name": "BEŞİKTAŞ",
-  "pct": 62.46666666666667,
-  "stars": 25,
+  "pct": 75.26666666666667,
+  "stars": 31,
   "tag": "#UC0LP09U"
  },
  "preparationStartTime": "20261204T195337.000Z",
@@ -327,9 +356,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 14,
-  "pct": 73.33333333333333,
-  "stars": 29
+  "attacks": 15,
+  "pct": 76.4,
+  "stars": 30
  },
  "warTag": "#8RU0JGYR9"
 }

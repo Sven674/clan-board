@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 483186,
+ "capitalTotalLoot": 525237,
  "defensiveReward": 0,
  "endTime": "20261207T070000.000Z",
  "members": [
@@ -27,7 +27,14 @@
   {
    "attacks": 5,
    "limit": 6,
-   "loot": 22477,
+   "loot": 17241,
+   "name": "eisbär101",
+   "tag": "#9PVJVRYP"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 28361,
    "name": "Vinci",
    "tag": "#VYQY8VG8"
   },
@@ -146,14 +153,21 @@
   {
    "attacks": 6,
    "limit": 6,
+   "loot": 18926,
+   "name": "kleiner Eisbär1",
+   "tag": "#L80QCR9UJ"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
    "loot": 29136,
    "name": "Lonestar",
    "tag": "#28CJUY0G9"
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 6,
+ "raidsCompleted": 7,
  "startTime": "20261204T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 117
+ "totalAttacks": 129
 }
