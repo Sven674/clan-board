@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 544896,
+ "capitalTotalLoot": 577278,
  "defensiveReward": 0,
  "endTime": "20261207T070000.000Z",
  "members": [
@@ -144,9 +144,9 @@
    "tag": "#P8Q89LYQ9"
   },
   {
-   "attacks": 0,
-   "limit": 5,
-   "loot": 0,
+   "attacks": 6,
+   "limit": 6,
+   "loot": 32382,
    "name": "Zucker",
    "tag": "#2CY2GL9J"
   },
@@ -176,5 +176,5 @@
  "raidsCompleted": 8,
  "startTime": "20261204T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 133
+ "totalAttacks": 139
 }

@@ -1,9 +1,9 @@
 {
  "attacksPerMember": 1,
  "endTime": "20261206T194539.000Z",
- "final": false,
+ "final": true,
  "kind": "cwl",
- "lastSeen": "2026-12-06T19:33:12Z",
+ "lastSeen": "2026-12-06T20:17:53Z",
  "members": [
   {
    "attacks": [
@@ -298,7 +298,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 29,
+     "pct": 98,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -345,12 +353,12 @@
  },
  "preparationStartTime": "20261204T194541.000Z",
  "startTime": "20261205T194539.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "us": {
-  "attacks": 14,
-  "pct": 83.4,
-  "stars": 35
+  "attacks": 15,
+  "pct": 89.93333333333334,
+  "stars": 37
  },
  "warTag": "#8GP9RGYL8"
 }

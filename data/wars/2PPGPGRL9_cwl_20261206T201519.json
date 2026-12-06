@@ -1,0 +1,146 @@
+{
+ "attacksPerMember": 1,
+ "endTime": "20261208T201517.000Z",
+ "final": false,
+ "kind": "cwl",
+ "lastSeen": "2026-12-06T20:17:53Z",
+ "members": [
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Zool",
+   "pos": 19,
+   "tag": "#292UQJ2LJ",
+   "th": 18
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "eisbär101",
+   "pos": 6,
+   "tag": "#9PVJVRYP",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Schlumpfmausi",
+   "pos": 9,
+   "tag": "#LG09VQ8J",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Odin",
+   "pos": 4,
+   "tag": "#92RP8G9",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "TaLuDa",
+   "pos": 12,
+   "tag": "#22UU2J8Y8",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "der. Cool.",
+   "pos": 3,
+   "tag": "#QCJY9QPC",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "☠️Happy Day ☠️",
+   "pos": 7,
+   "tag": "#Y80LGCUPJ",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Alex12",
+   "pos": 20,
+   "tag": "#9GPR28YG",
+   "th": 17
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Gaspode",
+   "pos": 17,
+   "tag": "#2QRJRJY0V",
+   "th": 18
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Heisenberg",
+   "pos": 10,
+   "tag": "#29JR2282",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Elussa",
+   "pos": 13,
+   "tag": "#J9CLGUR0",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "1000000",
+   "pos": 1,
+   "tag": "#V029UQCU",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Simone",
+   "pos": 8,
+   "tag": "#UGYG0PY9",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "LEGENDE",
+   "pos": 23,
+   "tag": "#P8Q89LYQ9",
+   "th": 16
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Zucker",
+   "pos": 15,
+   "tag": "#2CY2GL9J",
+   "th": 18
+  }
+ ],
+ "opponent": {
+  "badge": "https://api-assets.clashofclans.com/badges/70/mV8nol4HuX8hIfHkGRTXMy0fxz_hOdnAvEFuwDAqVjQ.png",
+  "name": "NovaClanFr",
+  "pct": 0.0,
+  "stars": 0,
+  "tag": "#22QR0J8R9"
+ },
+ "preparationStartTime": "20261206T201519.000Z",
+ "startTime": "20261207T201517.000Z",
+ "state": "preparation",
+ "teamSize": 15,
+ "us": {
+  "attacks": 0,
+  "pct": 0.0,
+  "stars": 0
+ },
+ "warTag": "#8RUY9P0PV"
+}

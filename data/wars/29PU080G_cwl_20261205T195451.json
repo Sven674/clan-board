@@ -3,7 +3,7 @@
  "endTime": "20261207T195448.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T19:33:12Z",
+ "lastSeen": "2026-12-06T20:17:53Z",
  "members": [
   {
    "attacks": [],
@@ -46,7 +46,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 4,
+     "pct": 93,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Chrisdoc",
    "pos": 3,
@@ -59,14 +67,6 @@
    "name": "OlMcGoldi",
    "pos": 15,
    "tag": "#YR0Y90G",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "AGENT 00H",
-   "pos": 5,
-   "tag": "#80V9Q998",
    "th": 19
   },
   {
@@ -87,7 +87,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 2,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Legend Papa",
    "pos": 14,
    "tag": "#9RCY8U0VQ",
@@ -119,7 +126,29 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 1,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "name": "Captain Future",
+   "pos": 12,
+   "tag": "#8PGGGL2U8",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 3,
+     "pct": 53,
+     "stars": 1
+    }
+   ],
    "name": "hulk",
    "pos": 9,
    "tag": "#GRJU2J92",
@@ -129,18 +158,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Oty7-VwCDi410pusbAumKqYgsVovq_LUTYHVVcVYc9k.png",
   "name": "MEZOPOTAMYA",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 16.866666666666667,
+  "stars": 7,
   "tag": "#LGYJQYQY"
  },
  "preparationStartTime": "20261205T195451.000Z",
  "startTime": "20261206T195448.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 1,
+  "pct": 6.2,
+  "stars": 2
  },
  "warTag": "#8GPYVYYR0"
 }

@@ -1,9 +1,9 @@
 {
  "attacksPerMember": 1,
  "endTime": "20261206T195334.000Z",
- "final": false,
+ "final": true,
  "kind": "cwl",
- "lastSeen": "2026-12-06T19:33:12Z",
+ "lastSeen": "2026-12-06T20:17:53Z",
  "members": [
   {
    "attacks": [
@@ -15,7 +15,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 30,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "HaraldKehl",
    "pos": 14,
    "tag": "#QJG9CR0Q",
@@ -347,13 +354,13 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/BtkKgDAoI-xZb9g0_gtlzyKaTZz1ETNWnaeJzvtfU8E.png",
   "name": "BEŞİKTAŞ",
-  "pct": 75.26666666666667,
-  "stars": 31,
+  "pct": 81.93333333333334,
+  "stars": 34,
   "tag": "#UC0LP09U"
  },
  "preparationStartTime": "20261204T195337.000Z",
  "startTime": "20261205T195334.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "us": {
   "attacks": 15,

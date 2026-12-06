@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 453675,
+ "capitalTotalLoot": 469064,
  "defensiveReward": 0,
  "endTime": "20261207T070000.000Z",
  "members": [
@@ -116,9 +116,9 @@
    "tag": "#22C0YRV9C"
   },
   {
-   "attacks": 3,
+   "attacks": 6,
    "limit": 6,
-   "loot": 11862,
+   "loot": 27251,
    "name": "Captain Future",
    "tag": "#8PGGGL2U8"
   },
@@ -141,5 +141,5 @@
  "raidsCompleted": 6,
  "startTime": "20261204T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 107
+ "totalAttacks": 110
 }
