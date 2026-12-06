@@ -3,7 +3,7 @@
  "endTime": "20261206T194539.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T00:54:18Z",
+ "lastSeen": "2026-12-06T07:56:12Z",
  "members": [
   {
    "attacks": [],
@@ -108,7 +108,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 11,
+     "defTh": 19,
+     "order": 16,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -123,7 +131,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 14,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Beach",
    "pos": 6,
@@ -131,7 +147,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 12,
+     "defTh": 19,
+     "order": 15,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -234,9 +258,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 5,
-  "pct": 28.133333333333333,
-  "stars": 12
+  "attacks": 8,
+  "pct": 48.13333333333333,
+  "stars": 21
  },
  "warTag": "#8GP9RGYL8"
 }
