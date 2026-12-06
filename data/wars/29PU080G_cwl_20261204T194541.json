@@ -3,7 +3,7 @@
  "endTime": "20261206T194539.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T07:56:12Z",
+ "lastSeen": "2026-12-06T08:45:25Z",
  "members": [
   {
    "attacks": [],
@@ -23,7 +23,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 19,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "meister Greindl",
    "pos": 11,
    "tag": "#C9QPLP02",
@@ -69,7 +76,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 15,
+     "defTh": 19,
+     "order": 18,
+     "pct": 61,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -93,7 +108,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 17,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "EumelTV",
    "pos": 19,
    "tag": "#J2QLL8GY",
@@ -249,8 +271,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/tU0036BHnB_mE-Twrhv-GstcHrOU5Bxut09vIrPz26Y.png",
   "name": "Belgique",
-  "pct": 50.93333333333333,
-  "stars": 20,
+  "pct": 64.26666666666667,
+  "stars": 26,
   "tag": "#L2Y8CUP"
  },
  "preparationStartTime": "20261204T194541.000Z",
@@ -258,9 +280,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 8,
-  "pct": 48.13333333333333,
-  "stars": 21
+  "attacks": 9,
+  "pct": 52.2,
+  "stars": 23
  },
  "warTag": "#8GP9RGYL8"
 }
