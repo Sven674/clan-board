@@ -1,12 +1,12 @@
 {
- "capitalTotalLoot": 577278,
+ "capitalTotalLoot": 585263,
  "defensiveReward": 0,
  "endTime": "20261207T070000.000Z",
  "members": [
   {
-   "attacks": 3,
+   "attacks": 4,
    "limit": 6,
-   "loot": 17733,
+   "loot": 25718,
    "name": "Zool",
    "tag": "#292UQJ2LJ"
   },
@@ -176,5 +176,5 @@
  "raidsCompleted": 8,
  "startTime": "20261204T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 139
+ "totalAttacks": 140
 }

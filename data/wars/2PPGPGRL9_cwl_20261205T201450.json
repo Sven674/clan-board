@@ -3,11 +3,26 @@
  "endTime": "20261207T201449.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T20:27:48Z",
+ "lastSeen": "2026-12-07T00:05:51Z",
  "members": [
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 17,
+     "order": 8,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 5,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Zool",
    "pos": 19,
    "tag": "#292UQJ2LJ",
@@ -30,7 +45,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 18,
+     "order": 6,
+     "pct": 89,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Odin",
    "pos": 3,
@@ -55,7 +78,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 2,
+     "pct": 69,
+     "stars": 2
+    }
+   ],
    "name": "☠️Happy Day ☠️",
    "pos": 7,
    "tag": "#Y80LGCUPJ",
@@ -63,7 +93,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 7,
+     "pct": 78,
+     "stars": 2
+    }
+   ],
    "name": "Alex12",
    "pos": 20,
    "tag": "#9GPR28YG",
@@ -86,7 +123,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 11,
+     "defTh": 17,
+     "order": 9,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Elussa",
    "pos": 13,
@@ -103,14 +148,29 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 1,
+     "pct": 87,
+     "stars": 1
+    }
+   ],
    "name": "Simone",
    "pos": 8,
    "tag": "#UGYG0PY9",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 18,
+     "defTh": 14,
+     "order": 4,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "LEGENDE",
    "pos": 23,
@@ -118,7 +178,15 @@
    "th": 16
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 17,
+     "order": 3,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Zucker",
    "pos": 15,
@@ -129,8 +197,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/6RxsrZADbE2kcw3sfBdh4wcERskzO99UxttNxDPRB3E.png",
   "name": "Phoenix",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 22.266666666666666,
+  "stars": 8,
   "tag": "#2Q2Q02VJ0"
  },
  "preparationStartTime": "20261205T201450.000Z",
@@ -138,9 +206,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 5,
+  "pct": 32.6,
+  "stars": 14
  },
  "warTag": "#8RU90G90R"
 }

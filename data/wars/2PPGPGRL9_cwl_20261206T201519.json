@@ -3,7 +3,7 @@
  "endTime": "20261208T201517.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-06T20:27:48Z",
+ "lastSeen": "2026-12-07T00:05:51Z",
  "members": [
   {
    "attacks": [],
@@ -12,6 +12,14 @@
    "pos": 19,
    "tag": "#292UQJ2LJ",
    "th": 18
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "HaraldKehl",
+   "pos": 14,
+   "tag": "#QJG9CR0Q",
+   "th": 19
   },
   {
    "attacks": [],
@@ -100,14 +108,6 @@
    "pos": 22,
    "tag": "#L9QQRVGP",
    "th": 17
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "Simone",
-   "pos": 8,
-   "tag": "#UGYG0PY9",
-   "th": 19
   },
   {
    "attacks": [],
