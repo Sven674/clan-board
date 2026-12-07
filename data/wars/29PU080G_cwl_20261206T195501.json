@@ -3,7 +3,7 @@
  "endTime": "20261208T195454.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T17:46:49Z",
+ "lastSeen": "2026-12-07T20:15:40Z",
  "members": [
   {
    "attacks": [],
@@ -19,22 +19,6 @@
    "name": "meister Greindl",
    "pos": 11,
    "tag": "#C9QPLP02",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "--SVEN--674--",
-   "pos": 4,
-   "tag": "#200PCP8QQ",
-   "th": 19
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "=RS=",
-   "pos": 14,
-   "tag": "#GLPVGVR9",
    "th": 19
   },
   {
@@ -64,21 +48,37 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "Ertanbabo",
-   "pos": 1,
-   "tag": "#PRRJY9G9",
+   "name": "pflegephall",
+   "pos": 2,
+   "tag": "#LQLVPQ00",
    "th": 19
   },
   {
    "attacks": [],
    "defenses": [],
-   "name": "Beach",
-   "pos": 6,
-   "tag": "#8LVUJRQP",
+   "name": "EumelTV",
+   "pos": 18,
+   "tag": "#J2QLL8GY",
    "th": 19
   },
   {
    "attacks": [],
+   "defenses": [],
+   "name": "AGENT 00H",
+   "pos": 5,
+   "tag": "#80V9Q998",
+   "th": 19
+  },
+  {
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 19,
+     "order": 1,
+     "pct": 82,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Legend Papa",
    "pos": 12,
@@ -102,11 +102,27 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 6,
+     "defTh": 19,
+     "order": 2,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Sir COColores",
    "pos": 7,
    "tag": "#YVCLP0RJ",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Nemesis",
+   "pos": 20,
+   "tag": "#22C0YRV9C",
    "th": 19
   },
   {
@@ -135,12 +151,12 @@
  },
  "preparationStartTime": "20261206T195501.000Z",
  "startTime": "20261207T195454.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 2,
+  "pct": 12.133333333333333,
+  "stars": 5
  },
  "warTag": "#8GPG8GP90"
 }

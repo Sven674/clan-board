@@ -3,7 +3,7 @@
  "endTime": "20261207T201449.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T17:46:49Z",
+ "lastSeen": "2026-12-07T20:15:40Z",
  "members": [
   {
    "attacks": [
@@ -52,7 +52,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 17,
+     "order": 30,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 17,
@@ -99,7 +107,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 28,
+     "pct": 80,
+     "stars": 2
+    }
+   ],
    "name": "TaLuDa",
    "pos": 12,
    "tag": "#22UU2J8Y8",
@@ -207,7 +222,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 27,
+     "pct": 65,
+     "stars": 2
+    }
+   ],
    "name": "Heisenberg",
    "pos": 9,
    "tag": "#29JR2282",
@@ -292,7 +314,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 14,
+     "order": 29,
+     "pct": 48,
+     "stars": 1
+    }
+   ],
    "name": "LEGENDE",
    "pos": 23,
    "tag": "#P8Q89LYQ9",
@@ -325,8 +354,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/6RxsrZADbE2kcw3sfBdh4wcERskzO99UxttNxDPRB3E.png",
   "name": "Phoenix",
-  "pct": 63.53333333333333,
-  "stars": 24,
+  "pct": 76.4,
+  "stars": 29,
   "tag": "#2Q2Q02VJ0"
  },
  "preparationStartTime": "20261205T201450.000Z",
@@ -334,9 +363,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 14,
-  "pct": 88.6,
-  "stars": 36
+  "attacks": 15,
+  "pct": 95.26666666666667,
+  "stars": 39
  },
  "warTag": "#8RU90G90R"
 }
