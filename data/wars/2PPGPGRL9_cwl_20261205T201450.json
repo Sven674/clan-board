@@ -3,7 +3,7 @@
  "endTime": "20261207T201449.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T15:27:48Z",
+ "lastSeen": "2026-12-07T17:46:49Z",
  "members": [
   {
    "attacks": [
@@ -38,7 +38,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 26,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "eisbär101",
    "pos": 6,
    "tag": "#9PVJVRYP",
@@ -46,7 +53,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 21,
+     "pct": 62,
+     "stars": 1
+    }
+   ],
    "name": "Schlumpfmausi",
    "pos": 10,
    "tag": "#LG09VQ8J",
@@ -62,7 +76,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 25,
+     "pct": 87,
+     "stars": 2
+    }
+   ],
    "name": "Odin",
    "pos": 3,
    "tag": "#92RP8G9",
@@ -85,7 +106,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 18,
+     "order": 23,
+     "pct": 92,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 18,
@@ -169,7 +198,15 @@
    "th": 18
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 10,
+     "defTh": 17,
+     "order": 22,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Heisenberg",
    "pos": 9,
@@ -209,7 +246,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 24,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "1000000",
    "pos": 1,
    "tag": "#V029UQCU",
@@ -281,8 +325,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/6RxsrZADbE2kcw3sfBdh4wcERskzO99UxttNxDPRB3E.png",
   "name": "Phoenix",
-  "pct": 40.266666666666666,
-  "stars": 15,
+  "pct": 63.53333333333333,
+  "stars": 24,
   "tag": "#2Q2Q02VJ0"
  },
  "preparationStartTime": "20261205T201450.000Z",
@@ -290,9 +334,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 12,
-  "pct": 75.8,
-  "stars": 31
+  "attacks": 14,
+  "pct": 88.6,
+  "stars": 36
  },
  "warTag": "#8RU90G90R"
 }
