@@ -3,7 +3,7 @@
  "endTime": "20261208T201517.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T20:29:19Z",
+ "lastSeen": "2026-12-07T21:38:25Z",
  "members": [
   {
    "attacks": [],
@@ -22,7 +22,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 6,
+     "defTh": 19,
+     "order": 3,
+     "pct": 78,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "mimi",
    "pos": 11,
@@ -46,7 +54,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 15,
+     "defTh": 17,
+     "order": 4,
+     "pct": 84,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "NobbyNobbs",
    "pos": 21,
@@ -54,7 +70,15 @@
    "th": 17
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 1,
+     "pct": 84,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Odin",
    "pos": 4,
@@ -94,15 +118,38 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 11,
+     "defTh": 18,
+     "order": 6,
+     "pct": 59,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 5,
+     "pct": 95,
+     "stars": 2
+    }
+   ],
    "name": "LL ⭐️minimaus⭐️",
    "pos": 24,
    "tag": "#208R29C92",
    "th": 16
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 16,
+     "defTh": 16,
+     "order": 2,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "supersplint",
    "pos": 22,
@@ -129,8 +176,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/mV8nol4HuX8hIfHkGRTXMy0fxz_hOdnAvEFuwDAqVjQ.png",
   "name": "NovaClanFr",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 6.333333333333333,
+  "stars": 2,
   "tag": "#22QR0J8R9"
  },
  "preparationStartTime": "20261206T201519.000Z",
@@ -138,9 +185,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 5,
+  "pct": 27.0,
+  "stars": 11
  },
  "warTag": "#8RUY9P0PV"
 }

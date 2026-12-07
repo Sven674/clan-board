@@ -3,7 +3,7 @@
  "endTime": "20261208T195454.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T20:29:19Z",
+ "lastSeen": "2026-12-07T21:38:25Z",
  "members": [
   {
    "attacks": [
@@ -46,7 +46,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 8,
+     "pct": 75,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Chrisdoc",
    "pos": 3,
@@ -126,7 +134,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 7,
+     "pct": 99,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "grautvornixe",
    "pos": 19,
@@ -186,9 +202,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 6,
-  "pct": 35.46666666666667,
-  "stars": 15
+  "attacks": 8,
+  "pct": 47.06666666666667,
+  "stars": 19
  },
  "warTag": "#8GPG8GP90"
 }

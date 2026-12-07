@@ -3,7 +3,7 @@
  "endTime": "20261209T201556.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T20:29:19Z",
+ "lastSeen": "2026-12-07T21:38:25Z",
  "members": [
   {
    "attacks": [],
@@ -72,6 +72,14 @@
   {
    "attacks": [],
    "defenses": [],
+   "name": "Heisenberg",
+   "pos": 10,
+   "tag": "#29JR2282",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
    "name": "Elussa",
    "pos": 13,
    "tag": "#J9CLGUR0",
@@ -108,14 +116,6 @@
    "pos": 23,
    "tag": "#P8Q89LYQ9",
    "th": 16
-  },
-  {
-   "attacks": [],
-   "defenses": [],
-   "name": "Zucker",
-   "pos": 15,
-   "tag": "#2CY2GL9J",
-   "th": 18
   },
   {
    "attacks": [],
