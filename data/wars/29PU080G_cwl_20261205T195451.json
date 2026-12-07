@@ -3,7 +3,7 @@
  "endTime": "20261207T195448.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T06:33:59Z",
+ "lastSeen": "2026-12-07T07:55:39Z",
  "members": [
   {
    "attacks": [
@@ -15,7 +15,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 17,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "theBASTIan",
    "pos": 10,
    "tag": "#92L228UR",
@@ -38,7 +45,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 20,
+     "pct": 80,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -70,7 +85,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 18,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Uzii",
    "pos": 16,
    "tag": "#2Q8GPVV0",
@@ -176,7 +198,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 25,
+     "defTh": 17,
+     "order": 16,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Filiusberlinius",
    "pos": 17,
@@ -223,7 +253,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 19,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -241,8 +279,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Oty7-VwCDi410pusbAumKqYgsVovq_LUTYHVVcVYc9k.png",
   "name": "MEZOPOTAMYA",
-  "pct": 49.266666666666666,
-  "stars": 21,
+  "pct": 62.6,
+  "stars": 27,
   "tag": "#LGYJQYQY"
  },
  "preparationStartTime": "20261205T195451.000Z",
@@ -250,9 +288,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 7,
-  "pct": 43.0,
-  "stars": 16
+  "attacks": 10,
+  "pct": 61.666666666666664,
+  "stars": 24
  },
  "warTag": "#8GPYVYYR0"
 }
