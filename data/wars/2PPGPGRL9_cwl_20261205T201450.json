@@ -1,9 +1,9 @@
 {
  "attacksPerMember": 1,
  "endTime": "20261207T201449.000Z",
- "final": false,
+ "final": true,
  "kind": "cwl",
- "lastSeen": "2026-12-07T20:15:40Z",
+ "lastSeen": "2026-12-07T20:23:50Z",
  "members": [
   {
    "attacks": [
@@ -360,7 +360,7 @@
  },
  "preparationStartTime": "20261205T201450.000Z",
  "startTime": "20261206T201449.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "us": {
   "attacks": 15,

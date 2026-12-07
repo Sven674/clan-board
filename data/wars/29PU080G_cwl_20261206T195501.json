@@ -3,7 +3,7 @@
  "endTime": "20261208T195454.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T20:15:40Z",
+ "lastSeen": "2026-12-07T20:23:50Z",
  "members": [
   {
    "attacks": [],
@@ -14,7 +14,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 5,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "meister Greindl",
    "pos": 11,
@@ -54,7 +62,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 15,
+     "defTh": 19,
+     "order": 4,
+     "pct": 62,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "EumelTV",
    "pos": 18,
@@ -62,7 +78,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 3,
+     "pct": 88,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "AGENT 00H",
    "pos": 5,
@@ -154,9 +178,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 2,
-  "pct": 12.133333333333333,
-  "stars": 5
+  "attacks": 5,
+  "pct": 28.8,
+  "stars": 12
  },
  "warTag": "#8GPG8GP90"
 }
