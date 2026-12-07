@@ -3,7 +3,7 @@
  "endTime": "20261207T201449.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T00:05:51Z",
+ "lastSeen": "2026-12-07T06:33:59Z",
  "members": [
   {
    "attacks": [
@@ -61,7 +61,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 17,
+     "order": 12,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "TaLuDa",
    "pos": 12,
@@ -107,7 +115,15 @@
    "th": 17
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 12,
+     "defTh": 17,
+     "order": 10,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Gaspode",
    "pos": 17,
@@ -132,14 +148,29 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 11,
+     "pct": 56,
+     "stars": 1
+    }
+   ],
    "name": "Elussa",
    "pos": 13,
    "tag": "#J9CLGUR0",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 18,
+     "order": 13,
+     "pct": 65,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "1000000",
    "pos": 1,
@@ -197,8 +228,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/6RxsrZADbE2kcw3sfBdh4wcERskzO99UxttNxDPRB3E.png",
   "name": "Phoenix",
-  "pct": 22.266666666666666,
-  "stars": 8,
+  "pct": 26.0,
+  "stars": 9,
   "tag": "#2Q2Q02VJ0"
  },
  "preparationStartTime": "20261205T201450.000Z",
@@ -206,9 +237,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 5,
-  "pct": 32.6,
-  "stars": 14
+  "attacks": 8,
+  "pct": 50.266666666666666,
+  "stars": 22
  },
  "warTag": "#8RU90G90R"
 }
