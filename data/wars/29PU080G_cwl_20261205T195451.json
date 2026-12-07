@@ -3,7 +3,7 @@
  "endTime": "20261207T195448.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T11:37:50Z",
+ "lastSeen": "2026-12-07T12:24:22Z",
  "members": [
   {
    "attacks": [
@@ -238,7 +238,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 23,
+     "pct": 81,
+     "stars": 2
+    }
+   ],
    "name": "Sir COColores",
    "pos": 7,
    "tag": "#YVCLP0RJ",
@@ -294,8 +301,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Oty7-VwCDi410pusbAumKqYgsVovq_LUTYHVVcVYc9k.png",
   "name": "MEZOPOTAMYA",
-  "pct": 67.6,
-  "stars": 29,
+  "pct": 73.0,
+  "stars": 31,
   "tag": "#LGYJQYQY"
  },
  "preparationStartTime": "20261205T195451.000Z",
