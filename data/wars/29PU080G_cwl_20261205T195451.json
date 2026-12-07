@@ -3,7 +3,7 @@
  "endTime": "20261207T195448.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T07:55:39Z",
+ "lastSeen": "2026-12-07T11:37:50Z",
  "members": [
   {
    "attacks": [
@@ -38,7 +38,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 22,
+     "pct": 75,
+     "stars": 2
+    }
+   ],
    "name": "meister Greindl",
    "pos": 11,
    "tag": "#C9QPLP02",
@@ -238,7 +245,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 21,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -279,8 +294,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Oty7-VwCDi410pusbAumKqYgsVovq_LUTYHVVcVYc9k.png",
   "name": "MEZOPOTAMYA",
-  "pct": 62.6,
-  "stars": 27,
+  "pct": 67.6,
+  "stars": 29,
   "tag": "#LGYJQYQY"
  },
  "preparationStartTime": "20261205T195451.000Z",
@@ -288,9 +303,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 10,
-  "pct": 61.666666666666664,
-  "stars": 24
+  "attacks": 11,
+  "pct": 68.33333333333333,
+  "stars": 27
  },
  "warTag": "#8GPYVYYR0"
 }
