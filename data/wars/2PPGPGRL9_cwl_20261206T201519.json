@@ -3,7 +3,7 @@
  "endTime": "20261208T204710.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-08T09:23:51Z",
+ "lastSeen": "2026-12-08T10:46:15Z",
  "members": [
   {
    "attacks": [
@@ -170,7 +170,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 22,
+     "pct": 69,
+     "stars": 2
+    }
+   ],
    "name": "Heisenberg",
    "pos": 10,
    "tag": "#29JR2282",
@@ -288,8 +295,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/mV8nol4HuX8hIfHkGRTXMy0fxz_hOdnAvEFuwDAqVjQ.png",
   "name": "NovaClanFr",
-  "pct": 52.0,
-  "stars": 21,
+  "pct": 56.6,
+  "stars": 23,
   "tag": "#22QR0J8R9"
  },
  "preparationStartTime": "20261206T201519.000Z",

@@ -3,7 +3,7 @@
  "endTime": "20261209T204733.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-08T09:23:51Z",
+ "lastSeen": "2026-12-08T10:46:15Z",
  "members": [
   {
    "attacks": [],
@@ -112,10 +112,10 @@
   {
    "attacks": [],
    "defenses": [],
-   "name": "LEGENDE",
-   "pos": 23,
-   "tag": "#P8Q89LYQ9",
-   "th": 16
+   "name": "Zucker",
+   "pos": 15,
+   "tag": "#2CY2GL9J",
+   "th": 18
   },
   {
    "attacks": [],
