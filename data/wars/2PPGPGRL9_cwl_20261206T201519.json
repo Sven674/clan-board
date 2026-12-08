@@ -3,7 +3,7 @@
  "endTime": "20261208T204710.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-08T16:21:22Z",
+ "lastSeen": "2026-12-08T17:47:56Z",
  "members": [
   {
    "attacks": [
@@ -76,7 +76,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 25,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "eisbär101",
    "pos": 6,
    "tag": "#9PVJVRYP",
@@ -92,7 +99,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 26,
+     "pct": 54,
+     "stars": 2
+    }
+   ],
    "name": "Vinci",
    "pos": 5,
    "tag": "#VYQY8VG8",
@@ -191,7 +205,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 10,
+     "defTh": 18,
+     "order": 27,
+     "pct": 77,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 18,
@@ -206,7 +228,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 18,
+     "order": 24,
+     "pct": 95,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Elussa",
    "pos": 13,
@@ -302,8 +332,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/mV8nol4HuX8hIfHkGRTXMy0fxz_hOdnAvEFuwDAqVjQ.png",
   "name": "NovaClanFr",
-  "pct": 62.93333333333333,
-  "stars": 25,
+  "pct": 73.2,
+  "stars": 30,
   "tag": "#22QR0J8R9"
  },
  "preparationStartTime": "20261206T201519.000Z",
@@ -311,9 +341,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 12,
-  "pct": 64.93333333333334,
-  "stars": 27
+  "attacks": 14,
+  "pct": 76.4,
+  "stars": 31
  },
  "warTag": "#8RUY9P0PV"
 }

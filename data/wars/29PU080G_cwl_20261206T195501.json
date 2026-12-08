@@ -3,7 +3,7 @@
  "endTime": "20261208T202714.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-08T16:21:22Z",
+ "lastSeen": "2026-12-08T17:47:56Z",
  "members": [
   {
    "attacks": [
@@ -46,7 +46,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 23,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Uzii",
    "pos": 16,
    "tag": "#2Q8GPVV0",
@@ -177,7 +184,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 22,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Filiusberlinius",
    "pos": 17,
@@ -289,8 +304,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Mm_VdpR0GGnqjJPpreFKY_Hxq_S-6OsNLqyw5dq-zBk.png",
   "name": "INDIA",
-  "pct": 44.53333333333333,
-  "stars": 18,
+  "pct": 51.2,
+  "stars": 21,
   "tag": "#2LR8LJPQ"
  },
  "preparationStartTime": "20261206T195501.000Z",
@@ -298,9 +313,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 13,
-  "pct": 77.46666666666667,
-  "stars": 30
+  "attacks": 14,
+  "pct": 84.13333333333334,
+  "stars": 33
  },
  "warTag": "#8GPG8GP90"
 }
