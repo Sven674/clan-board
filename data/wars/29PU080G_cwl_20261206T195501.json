@@ -3,7 +3,7 @@
  "endTime": "20261208T202714.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-08T10:46:15Z",
+ "lastSeen": "2026-12-08T13:12:55Z",
  "members": [
   {
    "attacks": [
@@ -101,7 +101,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 18,
+     "pct": 79,
+     "stars": 2
+    }
+   ],
    "name": "pflegephall",
    "pos": 2,
    "tag": "#LQLVPQ00",
@@ -234,7 +241,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 16,
+     "defTh": 19,
+     "order": 17,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -252,8 +267,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Mm_VdpR0GGnqjJPpreFKY_Hxq_S-6OsNLqyw5dq-zBk.png",
   "name": "INDIA",
-  "pct": 25.933333333333334,
-  "stars": 10,
+  "pct": 31.2,
+  "stars": 12,
   "tag": "#2LR8LJPQ"
  },
  "preparationStartTime": "20261206T195501.000Z",
@@ -261,9 +276,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 11,
-  "pct": 64.2,
-  "stars": 25
+  "attacks": 12,
+  "pct": 70.86666666666666,
+  "stars": 28
  },
  "warTag": "#8GPG8GP90"
 }
