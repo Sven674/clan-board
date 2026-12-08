@@ -3,7 +3,7 @@
  "endTime": "20261209T204733.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-08T19:44:57Z",
+ "lastSeen": "2026-12-08T21:56:19Z",
  "members": [
   {
    "attacks": [],
@@ -31,7 +31,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 3,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Odin",
    "pos": 3,
    "tag": "#92RP8G9",
@@ -79,14 +86,29 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 4,
+     "pct": 96,
+     "stars": 2
+    }
+   ],
    "name": "Elussa",
    "pos": 13,
    "tag": "#J9CLGUR0",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 1,
+     "pct": 73,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "supersplint",
    "pos": 22,
@@ -95,7 +117,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 2,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "1000000",
    "pos": 1,
    "tag": "#V029UQCU",
@@ -129,18 +158,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/_9eK8572xwoCHmrA4WbkgmE3eNd6GqMzHa3Rlx5QHiI.png",
   "name": "Grüsch 3",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 19.733333333333334,
+  "stars": 8,
   "tag": "#VRLL8U0"
  },
  "preparationStartTime": "20261207T201558.000Z",
  "startTime": "20261208T204733.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 1,
+  "pct": 4.866666666666666,
+  "stars": 2
  },
  "warTag": "#8RUQLV22C"
 }

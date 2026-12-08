@@ -1,9 +1,9 @@
 {
  "attacksPerMember": 1,
  "endTime": "20261208T202714.000Z",
- "final": false,
+ "final": true,
  "kind": "cwl",
- "lastSeen": "2026-12-08T19:44:57Z",
+ "lastSeen": "2026-12-08T21:56:19Z",
  "members": [
   {
    "attacks": [
@@ -222,7 +222,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 30,
+     "pct": 62,
+     "stars": 2
+    }
+   ],
    "name": "Filiusberlinius",
    "pos": 17,
    "tag": "#2UCJYGU0",
@@ -347,13 +354,13 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Mm_VdpR0GGnqjJPpreFKY_Hxq_S-6OsNLqyw5dq-zBk.png",
   "name": "INDIA",
-  "pct": 83.46666666666667,
-  "stars": 33,
+  "pct": 87.6,
+  "stars": 35,
   "tag": "#2LR8LJPQ"
  },
  "preparationStartTime": "20261206T195501.000Z",
  "startTime": "20261207T195454.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "us": {
   "attacks": 15,
