@@ -3,7 +3,7 @@
  "endTime": "20261208T202714.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-08T17:47:56Z",
+ "lastSeen": "2026-12-08T19:44:57Z",
  "members": [
   {
    "attacks": [
@@ -15,7 +15,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 28,
+     "pct": 91,
+     "stars": 1
+    }
+   ],
    "name": "theBASTIan",
    "pos": 10,
    "tag": "#92L228UR",
@@ -45,7 +52,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 24,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -92,7 +107,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 29,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "OlMcGoldi",
    "pos": 15,
    "tag": "#YR0Y90G",
@@ -177,7 +199,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 25,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Legend Papa",
    "pos": 12,
    "tag": "#9RCY8U0VQ",
@@ -232,7 +261,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 26,
+     "pct": 93,
+     "stars": 2
+    }
+   ],
    "name": "Sir COColores",
    "pos": 7,
    "tag": "#YVCLP0RJ",
@@ -271,7 +307,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 27,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Captain Future",
    "pos": 13,
    "tag": "#8PGGGL2U8",
@@ -304,8 +347,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Mm_VdpR0GGnqjJPpreFKY_Hxq_S-6OsNLqyw5dq-zBk.png",
   "name": "INDIA",
-  "pct": 51.2,
-  "stars": 21,
+  "pct": 83.46666666666667,
+  "stars": 33,
   "tag": "#2LR8LJPQ"
  },
  "preparationStartTime": "20261206T195501.000Z",
@@ -313,9 +356,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 14,
-  "pct": 84.13333333333334,
-  "stars": 33
+  "attacks": 15,
+  "pct": 90.8,
+  "stars": 36
  },
  "warTag": "#8GPG8GP90"
 }

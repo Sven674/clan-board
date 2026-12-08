@@ -3,7 +3,7 @@
  "endTime": "20261208T204710.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-08T17:47:56Z",
+ "lastSeen": "2026-12-08T19:44:57Z",
  "members": [
   {
    "attacks": [
@@ -237,7 +237,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 29,
+     "pct": 56,
+     "stars": 2
+    }
+   ],
    "name": "Elussa",
    "pos": 13,
    "tag": "#J9CLGUR0",
@@ -276,7 +283,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 16,
+     "order": 28,
+     "pct": 58,
+     "stars": 1
+    }
+   ],
    "name": "supersplint",
    "pos": 22,
    "tag": "#L9QQRVGP",
@@ -332,8 +346,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/mV8nol4HuX8hIfHkGRTXMy0fxz_hOdnAvEFuwDAqVjQ.png",
   "name": "NovaClanFr",
-  "pct": 73.2,
-  "stars": 30,
+  "pct": 80.8,
+  "stars": 33,
   "tag": "#22QR0J8R9"
  },
  "preparationStartTime": "20261206T201519.000Z",
