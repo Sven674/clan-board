@@ -3,7 +3,7 @@
  "endTime": "20261208T202714.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-08T13:12:55Z",
+ "lastSeen": "2026-12-08T16:21:22Z",
  "members": [
   {
    "attacks": [
@@ -124,7 +124,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 21,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "EumelTV",
    "pos": 18,
    "tag": "#J2QLL8GY",
@@ -187,7 +194,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 20,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "grautvornixe",
    "pos": 19,
    "tag": "#PRRQ29JP",
@@ -233,7 +247,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 19,
+     "pct": 99,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Captain Future",
    "pos": 13,
@@ -267,8 +289,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Mm_VdpR0GGnqjJPpreFKY_Hxq_S-6OsNLqyw5dq-zBk.png",
   "name": "INDIA",
-  "pct": 31.2,
-  "stars": 12,
+  "pct": 44.53333333333333,
+  "stars": 18,
   "tag": "#2LR8LJPQ"
  },
  "preparationStartTime": "20261206T195501.000Z",
@@ -276,9 +298,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 12,
-  "pct": 70.86666666666666,
-  "stars": 28
+  "attacks": 13,
+  "pct": 77.46666666666667,
+  "stars": 30
  },
  "warTag": "#8GPG8GP90"
 }
