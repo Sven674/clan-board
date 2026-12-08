@@ -1,13 +1,28 @@
 {
  "attacksPerMember": 1,
- "endTime": "20261208T201517.000Z",
+ "endTime": "20261208T204710.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T21:44:26Z",
+ "lastSeen": "2026-12-08T09:23:51Z",
  "members": [
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 17,
+     "order": 14,
+     "pct": 70,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 21,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Zool",
    "pos": 19,
    "tag": "#292UQJ2LJ",
@@ -15,7 +30,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 8,
+     "pct": 73,
+     "stars": 2
+    }
+   ],
    "name": "HaraldKehl",
    "pos": 14,
    "tag": "#QJG9CR0Q",
@@ -31,14 +53,29 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 9,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "mimi",
    "pos": 11,
    "tag": "#2YLVQRY9",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 20,
+     "pct": 61,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "eisbär101",
    "pos": 6,
@@ -46,7 +83,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 17,
+     "pct": 95,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Vinci",
    "pos": 5,
@@ -63,7 +108,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 12,
+     "pct": 67,
+     "stars": 2
+    }
+   ],
    "name": "NobbyNobbs",
    "pos": 21,
    "tag": "#L08LQ8YJL",
@@ -79,14 +131,29 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 10,
+     "pct": 88,
+     "stars": 2
+    }
+   ],
    "name": "Odin",
    "pos": 4,
    "tag": "#92RP8G9",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 18,
+     "defTh": 17,
+     "order": 7,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Gaspode",
    "pos": 17,
@@ -94,7 +161,15 @@
    "th": 18
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 15,
+     "pct": 72,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Heisenberg",
    "pos": 10,
@@ -103,7 +178,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 18,
+     "pct": 59,
+     "stars": 2
+    }
+   ],
    "name": "Sven",
    "pos": 16,
    "tag": "#J0UYJ09P",
@@ -157,16 +239,46 @@
    "th": 17
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 16,
+     "pct": 71,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 19,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "mini1000000",
    "pos": 2,
    "tag": "#LQ0YCGLL2",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 17,
+     "order": 11,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 13,
+     "pct": 98,
+     "stars": 2
+    }
+   ],
    "name": "Mone",
    "pos": 18,
    "tag": "#L09Y0G0G9",
@@ -176,8 +288,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/mV8nol4HuX8hIfHkGRTXMy0fxz_hOdnAvEFuwDAqVjQ.png",
   "name": "NovaClanFr",
-  "pct": 6.333333333333333,
-  "stars": 2,
+  "pct": 52.0,
+  "stars": 21,
   "tag": "#22QR0J8R9"
  },
  "preparationStartTime": "20261206T201519.000Z",
@@ -185,9 +297,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 5,
-  "pct": 27.0,
-  "stars": 11
+  "attacks": 12,
+  "pct": 64.93333333333334,
+  "stars": 27
  },
  "warTag": "#8RUY9P0PV"
 }

@@ -1,9 +1,9 @@
 {
  "attacksPerMember": 1,
- "endTime": "20261208T195454.000Z",
+ "endTime": "20261208T202714.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T21:44:26Z",
+ "lastSeen": "2026-12-08T09:23:51Z",
  "members": [
   {
    "attacks": [
@@ -31,7 +31,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 15,
+     "pct": 68,
+     "stars": 2
+    }
+   ],
    "name": "meister Greindl",
    "pos": 11,
    "tag": "#C9QPLP02",
@@ -55,14 +62,29 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 14,
+     "pct": 72,
+     "stars": 2
+    }
+   ],
    "name": "Chrisdoc",
    "pos": 3,
    "tag": "#9GR80Q9P",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 11,
+     "defTh": 19,
+     "order": 10,
+     "pct": 84,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "OlMcGoldi",
    "pos": 15,
@@ -70,7 +92,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 12,
+     "pct": 90,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "pflegephall",
    "pos": 2,
@@ -103,7 +133,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 13,
+     "pct": 75,
+     "stars": 2
+    }
+   ],
    "name": "AGENT 00H",
    "pos": 5,
    "tag": "#80V9Q998",
@@ -166,8 +203,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 17,
+     "defTh": 19,
+     "order": 9,
+     "pct": 83,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 16,
+     "pct": 94,
+     "stars": 2
+    }
+   ],
    "name": "Nemesis",
    "pos": 20,
    "tag": "#22C0YRV9C",
@@ -183,7 +235,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 11,
+     "pct": 80,
+     "stars": 2
+    }
+   ],
    "name": "hulk",
    "pos": 9,
    "tag": "#GRJU2J92",
@@ -193,8 +252,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/Mm_VdpR0GGnqjJPpreFKY_Hxq_S-6OsNLqyw5dq-zBk.png",
   "name": "INDIA",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 25.933333333333334,
+  "stars": 10,
   "tag": "#2LR8LJPQ"
  },
  "preparationStartTime": "20261206T195501.000Z",
@@ -202,9 +261,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 8,
-  "pct": 47.06666666666667,
-  "stars": 19
+  "attacks": 11,
+  "pct": 64.2,
+  "stars": 25
  },
  "warTag": "#8GPG8GP90"
 }

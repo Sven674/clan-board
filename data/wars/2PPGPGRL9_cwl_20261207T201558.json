@@ -1,9 +1,9 @@
 {
  "attacksPerMember": 1,
- "endTime": "20261209T201556.000Z",
+ "endTime": "20261209T204733.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-07T21:44:26Z",
+ "lastSeen": "2026-12-08T09:23:51Z",
  "members": [
   {
    "attacks": [],
@@ -134,7 +134,7 @@
   "tag": "#VRLL8U0"
  },
  "preparationStartTime": "20261207T201558.000Z",
- "startTime": "20261208T201556.000Z",
+ "startTime": "20261208T204733.000Z",
  "state": "preparation",
  "teamSize": 15,
  "us": {
