@@ -3,7 +3,7 @@
  "endTime": "20261209T204733.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-09T12:11:22Z",
+ "lastSeen": "2026-12-09T18:50:01Z",
  "members": [
   {
    "attacks": [
@@ -137,7 +137,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 22,
+     "defTh": 18,
+     "order": 24,
+     "pct": 85,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Alex12",
    "pos": 20,
@@ -230,7 +238,15 @@
    "th": 17
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 25,
+     "pct": 65,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -310,9 +326,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 11,
-  "pct": 60.266666666666666,
-  "stars": 24
+  "attacks": 13,
+  "pct": 70.26666666666667,
+  "stars": 28
  },
  "warTag": "#8RUQLV22C"
 }

@@ -3,7 +3,7 @@
  "endTime": "20261209T202857.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-09T12:11:22Z",
+ "lastSeen": "2026-12-09T18:50:01Z",
  "members": [
   {
    "attacks": [
@@ -15,7 +15,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 29,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "theBASTIan",
    "pos": 10,
    "tag": "#92L228UR",
@@ -91,7 +98,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 24,
+     "pct": 87,
+     "stars": 1
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -106,7 +121,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 20,
+     "defTh": 19,
+     "order": 28,
+     "pct": 89,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -144,7 +167,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 27,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -205,7 +236,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 12,
+     "defTh": 19,
+     "order": 23,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -266,7 +305,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 22,
+     "defTh": 19,
+     "order": 25,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Captain Future",
    "pos": 13,
@@ -283,7 +330,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 26,
+     "pct": 97,
+     "stars": 2
+    }
+   ],
    "name": "hulk",
    "pos": 9,
    "tag": "#GRJU2J92",
@@ -293,8 +347,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/0te6GVyAsrDVw3HmEUweE40SY1egjFwHZqHrzIUw1VA.png",
   "name": "persian golf",
-  "pct": 78.26666666666667,
-  "stars": 32,
+  "pct": 91.4,
+  "stars": 37,
   "tag": "#8UU8C9Y0"
  },
  "preparationStartTime": "20261207T195558.000Z",
@@ -302,9 +356,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 10,
-  "pct": 62.8,
-  "stars": 24
+  "attacks": 15,
+  "pct": 94.53333333333333,
+  "stars": 36
  },
  "warTag": "#8GPJL0V0L"
 }
