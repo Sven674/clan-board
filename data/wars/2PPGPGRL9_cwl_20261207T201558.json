@@ -3,11 +3,18 @@
  "endTime": "20261209T204733.000Z",
  "final": false,
  "kind": "cwl",
- "lastSeen": "2026-12-08T21:56:19Z",
+ "lastSeen": "2026-12-09T04:42:10Z",
  "members": [
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 11,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Zool",
    "pos": 19,
    "tag": "#292UQJ2LJ",
@@ -23,14 +30,29 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 9,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Vinci",
    "pos": 5,
    "tag": "#VYQY8VG8",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 7,
+     "pct": 70,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -53,7 +75,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 5,
+     "pct": 88,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "☠️Happy Day ☠️",
    "pos": 7,
@@ -69,7 +99,15 @@
    "th": 17
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 12,
+     "defTh": 19,
+     "order": 8,
+     "pct": 91,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Gaspode",
    "pos": 17,
@@ -78,14 +116,29 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 10,
+     "pct": 53,
+     "stars": 1
+    }
+   ],
    "name": "Heisenberg",
    "pos": 10,
    "tag": "#29JR2282",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 6,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -158,8 +211,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/_9eK8572xwoCHmrA4WbkgmE3eNd6GqMzHa3Rlx5QHiI.png",
   "name": "Grüsch 3",
-  "pct": 19.733333333333334,
-  "stars": 8,
+  "pct": 36.6,
+  "stars": 15,
   "tag": "#VRLL8U0"
  },
  "preparationStartTime": "20261207T201558.000Z",
@@ -167,9 +220,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 1,
-  "pct": 4.866666666666666,
-  "stars": 2
+  "attacks": 5,
+  "pct": 28.133333333333333,
+  "stars": 11
  },
  "warTag": "#8RUQLV22C"
 }
