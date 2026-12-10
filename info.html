@@ -188,8 +188,8 @@ textarea.feld{min-height:280px}
 <script>
 const INFO_URL = 'https://clan-board-live.vercel.app/api/info';
 const VOLL = 3;
-const VIEWS = [['basen','Basen'],['regeln','Leitfaden fürs Clanleben'],['goodies','Goodies'],['stats','Stats'],['fuehrung','Führung']];
-const S = {view:'basen', info:null, board:null, clan:0, sort:{key:'name',dir:1}, q:'', msg:{}, mine:{}, pending:[]};
+const VIEWS = [['basen','Basen'],['regeln','Leitfaden fürs Clanleben'],['goodies','Goodies'],['stats','Stats'],['bonus','Bonusvergabe'],['fuehrung','Führung']];
+const S = {view:'basen', info:null, board:null, fuehrung:null, names:{}, clan:0, sort:{key:'name',dir:1}, q:'', msg:{}, mine:{}, pending:[]};
 const ROLE = {leader:'Anführer', coLeader:'Vize', admin:'Ältester', member:''};
 const esc = s => String(s??'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmtN = n => n==null ? '–' : Number(n).toLocaleString('de-DE');
@@ -220,7 +220,19 @@ function allMembers(){
   S.board.clans.forEach(c => c.memberList.forEach(m => out.push({tag:m.tag, name:m.name, th:m.th, clan:c.name})));
   return out.sort((a,b) => a.name.localeCompare(b.name,'de'));
 }
-const nameOf = tag => (allMembers().find(m => m.tag === tag) || {}).name || tag;
+const nameOf = tag => (allMembers().find(m => m.tag === tag) || {}).name || S.names[tag] || tag;
+// Namen auch für Ausgetretene: alle Tag-Name-Paare aus dem Board (Kriege, Liga) einsammeln
+function collectNames(o, out){
+  if(Array.isArray(o)){ o.forEach(v => collectNames(v, out)); return out; }
+  if(o && typeof o === 'object'){
+    if(typeof o.tag === 'string' && typeof o.name === 'string') out[o.tag] = o.name;
+    for(const [k, v] of Object.entries(o)){
+      if(k[0] === '#' && v && typeof v.name === 'string') out[k] = v.name;
+      collectNames(v, out);
+    }
+  }
+  return out;
+}
 const me = () => store.get('claninfo-ich', '');
 
 // ---------- Basen ----------
@@ -374,6 +386,35 @@ function statsView(){
     Angriffe und Sterne aus den letzten Kriegen, Spenden seit Saisonbeginn. Spaltenkopf antippen zum Sortieren.</div></div>`;
 }
 
+// ---------- Bonusvergabe (Sven, 10.12.2026): letzte 3 Ligen je Clan, wer bekommen, wer verzichtet ----------
+const MONATE = ['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+const monatDE = k => MONATE[+k.slice(5,7)-1] + ' ' + k.slice(0,4);
+function bonusView(){
+  if(!S.fuehrung) return '<div class="card"><p class="muted">Bonusdaten konnten nicht geladen werden.</p></div>';
+  const ich = me();
+  const liste = tags => tags.map(t => ({t, n: nameOf(t)})).sort((a,b) => a.n.localeCompare(b.n,'de'))
+    .map(x => x.t === ich ? `<b style="color:var(--bonus)">${esc(x.n)} (du)</b>` : esc(x.n)).join(', ');
+  // Gleiche drei Ligen für beide Clans: neueste eingetragene Liga und die zwei davor
+  const neu = Object.values(S.fuehrung).flatMap(d => Object.keys(d)).filter(k => /^\d{4}-\d{2}$/.test(k)).sort().pop();
+  const monate = neu ? [0,1,2].map(i => { const d = new Date(Date.UTC(+neu.slice(0,4), +neu.slice(5,7)-1-i, 1)); return d.toISOString().slice(0,7); }) : [];
+  const karten = S.board.clans.map(c => {
+    const d = S.fuehrung[c.tag] || {};
+    const zeilen = monate.map(k => {
+      const e = d[k] || {}, bonus = e.bonus || [], verzicht = e.verzicht || [];
+      const anzahl = e.anzahl ? ` · ${e.anzahl} Boni` : '';
+      const bTxt = bonus.length ? liste(bonus) : '<span class="muted">noch nicht eingetragen</span>';
+      const vTxt = verzicht.length ? liste(verzicht) : '<span class="muted">niemand</span>';
+      return `<div style="border-top:1px solid var(--line);padding:10px 0">
+        <div style="font-weight:700;font-size:16px;margin-bottom:6px">Liga ${monatDE(k)}<span class="muted" style="font-weight:400">${anzahl}</span></div>
+        <div style="margin:4px 0"><span style="color:var(--bonus);font-weight:700">Bonus bekommen (${bonus.length}):</span> ${bTxt}</div>
+        <div style="margin:4px 0"><span style="font-weight:700">Verzichtet (${verzicht.length}):</span> ${vTxt}</div></div>`;
+    }).join('');
+    return `<div class="card"><h2 style="margin:0 0 4px">${esc(c.name)}</h2>${zeilen || '<p class="muted">Noch keine Bonusvergabe eingetragen.</p>'}</div>`;
+  }).join('');
+  return karten + `<div class="legend">Die letzten drei Ligen je Clan, so wie die Führung den Bonus eingetragen hat.
+    Wer zuletzt Bonus bekommen oder verzichtet hat, fließt in die nächste Vergabe mit ein.</div>`;
+}
+
 // ---------- Führung ----------
 const pinSaved = () => { try{ return localStorage.getItem('clanboard-pin') || ''; }catch(e){ return ''; } };
 function pinBox(){
@@ -417,10 +458,10 @@ function fuehrungView(){
 
 // ---------- Rahmen ----------
 function render(){
-  document.getElementById('tabs').innerHTML = VIEWS.map(([k,l]) => `<button data-view="${k}" class="${k==='fuehrung'?'nav ':''}${S.view===k?'on':''}">${l}</button>`).join('');
+  document.getElementById('tabs').innerHTML = VIEWS.map(([k,l]) => `<button data-view="${k}" class="${k==='fuehrung'?'nav ':k==='bonus'?'bonus ':''}${S.view===k?'on':''}">${l}</button>`).join('');
   const app = document.getElementById('app');
   if(!S.info || !S.board){ return; }
-  const v = {basen: basenView, regeln: regelnView, goodies: goodiesView, stats: statsView, fuehrung: fuehrungView}[S.view] || basenView;
+  const v = {basen: basenView, regeln: regelnView, goodies: goodiesView, stats: statsView, bonus: bonusView, fuehrung: fuehrungView}[S.view] || basenView;
   // Eingaben im Formular über das Neuzeichnen retten
   const keep = {}; ['gt','gl','gb','rt','pin'].forEach(id => { const e = document.getElementById(id); if(e) keep[id] = e.value; });
   const focus = document.activeElement && document.activeElement.id;
@@ -468,12 +509,13 @@ async function load(){
   const btn = document.getElementById('reload');
   btn.disabled = true; btn.textContent = 'Lädt …';
   try{
-    const [info, board] = await Promise.all([
+    const [info, board, fuehrung] = await Promise.all([
       fetch(INFO_URL + '?t=' + Date.now(), {cache:'no-store'}).then(r => r.ok ? r.json() : Promise.reject())
         .catch(() => fetch('data/info.json?t=' + Date.now(), {cache:'no-store'}).then(r => r.json())),
       fetch('data/board.json?t=' + Date.now(), {cache:'no-store'}).then(r => r.json()),
+      fetch('data/fuehrung.json?t=' + Date.now(), {cache:'no-store'}).then(r => r.json()).catch(() => null),
     ]);
-    S.info = info; S.board = board;
+    S.info = info; S.board = board; S.fuehrung = fuehrung; S.names = collectNames(board, {});
     // Bestätigungen, die inzwischen gespeichert oder älter als 10 Minuten sind, nicht mehr vormerken
     S.pending = S.pending.filter(p => Date.now() - p.at < 10*60*1000
       && (S.info.basen || []).some(b => b.id === p.base && !(b.gespeichert || {})[p.tag]));
