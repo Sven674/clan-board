@@ -94,7 +94,9 @@
   },
   "2026-12": {
    "anzahl": 6,
-   "verzicht": [],
+   "verzicht": [
+    "#YR0Y90G"
+   ],
    "bonus": []
   }
  },
