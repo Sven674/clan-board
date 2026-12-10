@@ -143,6 +143,20 @@
     "by": "#PRRQ29JP",
     "at": "2026-12-08T10:48:57Z"
    }
+  },
+  "2026-12": {
+   "anzahl": 7,
+   "verzicht": [
+    "#22UU2J8Y8",
+    "#2CY2GL9J",
+    "#2QRJRJY0V",
+    "#92RP8G9",
+    "#J0UYJ09P",
+    "#L9QQRVGP",
+    "#V029UQCU"
+   ],
+   "bonus": [],
+   "leistung": 1
   }
  }
 }
