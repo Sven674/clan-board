@@ -1,9 +1,9 @@
 {
  "attacksPerMember": 2,
- "endTime": "20261212T190238.000Z",
+ "endTime": "20261212T195333.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-11T01:56:38Z",
+ "lastSeen": "2026-12-11T17:58:56Z",
  "members": [
   {
    "attacks": [],
@@ -174,7 +174,7 @@
   "tag": "#2V9U2P2U"
  },
  "preparationStartTime": "20261210T200238.000Z",
- "startTime": "20261211T190238.000Z",
+ "startTime": "20261211T195333.000Z",
  "state": "preparation",
  "teamSize": 20,
  "us": {

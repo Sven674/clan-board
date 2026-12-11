@@ -1,0 +1,68 @@
+{
+ "capitalTotalLoot": 180450,
+ "defensiveReward": 0,
+ "endTime": "20261214T070000.000Z",
+ "members": [
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 23229,
+   "name": "theBASTIan",
+   "tag": "#92L228UR"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 19179,
+   "name": "meister Greindl",
+   "tag": "#C9QPLP02"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 18924,
+   "name": "Vinci",
+   "tag": "#VYQY8VG8"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 18587,
+   "name": "TaLuDa",
+   "tag": "#22UU2J8Y8"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 23663,
+   "name": "Ertanbabo",
+   "tag": "#PRRJY9G9"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 27684,
+   "name": "Legend Papa",
+   "tag": "#9RCY8U0VQ"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 25023,
+   "name": "Filiusberlinius",
+   "tag": "#2UCJYGU0"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 24161,
+   "name": "Nemesis",
+   "tag": "#22C0YRV9C"
+  }
+ ],
+ "offensiveReward": 0,
+ "raidsCompleted": 1,
+ "startTime": "20261211T070000.000Z",
+ "state": "ongoing",
+ "totalAttacks": 48
+}
