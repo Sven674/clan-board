@@ -3,7 +3,7 @@
  "endTime": "20261212T195333.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-12T09:24:41Z",
+ "lastSeen": "2026-12-12T12:22:49Z",
  "members": [
   {
    "attacks": [
@@ -41,6 +41,13 @@
      "defPos": 1,
      "defTh": 19,
      "order": 1,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 17,
+     "defTh": 19,
+     "order": 48,
      "pct": 100,
      "stars": 3
     }
@@ -96,6 +103,13 @@
      "order": 5,
      "pct": 71,
      "stars": 1
+    },
+    {
+     "defPos": 11,
+     "defTh": 19,
+     "order": 49,
+     "pct": 91,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -125,6 +139,13 @@
      "defPos": 4,
      "defTh": 19,
      "order": 18,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 47,
      "pct": 100,
      "stars": 3
     }
@@ -178,6 +199,12 @@
    "defenses": [
     {
      "attTh": 19,
+     "order": 51,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
      "order": 25,
      "pct": 60,
      "stars": 2
@@ -189,7 +216,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 6,
+     "defTh": 19,
+     "order": 45,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -215,6 +250,12 @@
    ],
    "defenses": [
     {
+     "attTh": 19,
+     "order": 50,
+     "pct": 100,
+     "stars": 3
+    },
+    {
      "attTh": 16,
      "order": 17,
      "pct": 69,
@@ -233,7 +274,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 15,
+     "defTh": 19,
+     "order": 41,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 20,
+     "defTh": 16,
+     "order": 42,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -248,7 +304,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 53,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 11,
+     "defTh": 19,
+     "order": 54,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -342,9 +413,21 @@
    "defenses": [
     {
      "attTh": 19,
+     "order": 58,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
      "order": 24,
      "pct": 80,
      "stars": 2
+    },
+    {
+     "attTh": 16,
+     "order": 44,
+     "pct": 76,
+     "stars": 1
     },
     {
      "attTh": 19,
@@ -381,7 +464,20 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 59,
+     "pct": 86,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 46,
+     "pct": 68,
+     "stars": 2
+    }
+   ],
    "name": "Sir COColores",
    "pos": 7,
    "tag": "#YVCLP0RJ",
@@ -395,9 +491,22 @@
      "order": 34,
      "pct": 74,
      "stars": 2
+    },
+    {
+     "defPos": 18,
+     "defTh": 19,
+     "order": 55,
+     "pct": 88,
+     "stars": 2
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 57,
+     "pct": 100,
+     "stars": 3
+    },
     {
      "attTh": 19,
      "order": 32,
@@ -417,6 +526,13 @@
      "defTh": 19,
      "order": 21,
      "pct": 59,
+     "stars": 2
+    },
+    {
+     "defPos": 18,
+     "defTh": 19,
+     "order": 52,
+     "pct": 58,
      "stars": 2
     }
    ],
@@ -449,8 +565,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 43,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 56,
+     "pct": 83,
+     "stars": 2
+    }
+   ],
    "name": "hulk",
    "pos": 9,
    "tag": "#GRJU2J92",
@@ -460,8 +591,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/RRNOYjVo3um_2fxX3xLD5rFnPuZ4OzzFlqkxF8GGMOc.png",
   "name": "greek A-knights",
-  "pct": 71.9,
-  "stars": 38,
+  "pct": 86.35,
+  "stars": 46,
   "tag": "#2V9U2P2U"
  },
  "preparationStartTime": "20261210T200238.000Z",
@@ -469,9 +600,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 20,
-  "pct": 62.85,
-  "stars": 36
+  "attacks": 31,
+  "pct": 94.4,
+  "stars": 56
  },
  "warTag": null
 }

@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 238907,
+ "capitalTotalLoot": 293916,
  "defensiveReward": 0,
  "endTime": "20261214T070000.000Z",
  "members": [
@@ -25,6 +25,13 @@
    "tag": "#200PCP8QQ"
   },
   {
+   "attacks": 4,
+   "limit": 6,
+   "loot": 22982,
+   "name": "=RS=",
+   "tag": "#GLPVGVR9"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 18924,
@@ -37,6 +44,13 @@
    "loot": 6670,
    "name": "Chrisdoc",
    "tag": "#9GR80Q9P"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 32027,
+   "name": "pflegephall",
+   "tag": "#LQLVPQ00"
   },
   {
    "attacks": 6,
@@ -85,5 +99,5 @@
  "raidsCompleted": 4,
  "startTime": "20261211T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 62
+ "totalAttacks": 72
 }

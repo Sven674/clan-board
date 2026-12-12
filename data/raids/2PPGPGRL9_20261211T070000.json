@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 196579,
+ "capitalTotalLoot": 245858,
  "defensiveReward": 0,
  "endTime": "20261214T070000.000Z",
  "members": [
@@ -39,9 +39,9 @@
    "tag": "#2UV08GUJ"
   },
   {
-   "attacks": 3,
+   "attacks": 6,
    "limit": 6,
-   "loot": 7892,
+   "loot": 17182,
    "name": "Apollo",
    "tag": "#90UQ0JQR0"
   },
@@ -62,6 +62,13 @@
   {
    "attacks": 6,
    "limit": 6,
+   "loot": 23628,
+   "name": "Rumo",
+   "tag": "#PRQUCQ0VY"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
    "loot": 32252,
    "name": "Simone",
    "tag": "#UGYG0PY9"
@@ -74,16 +81,16 @@
    "tag": "#2CY2GL9J"
   },
   {
-   "attacks": 2,
+   "attacks": 6,
    "limit": 6,
-   "loot": 6061,
+   "loot": 22422,
    "name": "Mone",
    "tag": "#L09Y0G0G9"
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 1,
+ "raidsCompleted": 2,
  "startTime": "20261211T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 48
+ "totalAttacks": 61
 }
