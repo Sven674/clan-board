@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 394526,
+ "capitalTotalLoot": 531393,
  "defensiveReward": 0,
  "endTime": "20261214T070000.000Z",
  "members": [
@@ -39,9 +39,9 @@
    "tag": "#VYQY8VG8"
   },
   {
-   "attacks": 2,
-   "limit": 5,
-   "loot": 6670,
+   "attacks": 6,
+   "limit": 6,
+   "loot": 25807,
    "name": "Chrisdoc",
    "tag": "#9GR80Q9P"
   },
@@ -51,6 +51,20 @@
    "loot": 32027,
    "name": "pflegephall",
    "tag": "#LQLVPQ00"
+  },
+  {
+   "attacks": 3,
+   "limit": 6,
+   "loot": 12240,
+   "name": "EumelTV",
+   "tag": "#J2QLL8GY"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 23918,
+   "name": "AGENT 00H",
+   "tag": "#80V9Q998"
   },
   {
    "attacks": 6,
@@ -81,6 +95,13 @@
    "tag": "#LRYLYPG8"
   },
   {
+   "attacks": 5,
+   "limit": 6,
+   "loot": 16862,
+   "name": "Despina",
+   "tag": "#R8098YCU"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 27684,
@@ -102,9 +123,9 @@
    "tag": "#2QRJRJY0V"
   },
   {
-   "attacks": 5,
+   "attacks": 6,
    "limit": 6,
-   "loot": 23432,
+   "loot": 28502,
    "name": "grautvornixe",
    "tag": "#PRRQ29JP"
   },
@@ -125,14 +146,35 @@
   {
    "attacks": 6,
    "limit": 6,
+   "loot": 17471,
+   "name": "1000000",
+   "tag": "#V029UQCU"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
    "loot": 25855,
    "name": "Tante Emma",
    "tag": "#PPJJ8202U"
+  },
+  {
+   "attacks": 4,
+   "limit": 6,
+   "loot": 18437,
+   "name": "Captain Future",
+   "tag": "#8PGGGL2U8"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 23732,
+   "name": "hulk",
+   "tag": "#GRJU2J92"
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 5,
+ "raidsCompleted": 7,
  "startTime": "20261211T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 95
+ "totalAttacks": 130
 }

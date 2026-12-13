@@ -1,14 +1,28 @@
 {
- "capitalTotalLoot": 274998,
+ "capitalTotalLoot": 403580,
  "defensiveReward": 0,
  "endTime": "20261214T070000.000Z",
  "members": [
   {
-   "attacks": 4,
+   "attacks": 2,
    "limit": 6,
-   "loot": 16309,
+   "loot": 11255,
+   "name": "mimi",
+   "tag": "#2YLVQRY9"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 25554,
    "name": "eisbär101",
    "tag": "#9PVJVRYP"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 29684,
+   "name": "NobbyNobbs",
+   "tag": "#L08LQ8YJL"
   },
   {
    "attacks": 6,
@@ -18,16 +32,16 @@
    "tag": "#92RP8G9"
   },
   {
-   "attacks": 5,
+   "attacks": 6,
    "limit": 6,
-   "loot": 23107,
+   "loot": 26437,
    "name": "Azog",
    "tag": "#QQCCR8RC"
   },
   {
-   "attacks": 2,
+   "attacks": 6,
    "limit": 6,
-   "loot": 8391,
+   "loot": 25354,
    "name": "Alex12",
    "tag": "#9GPR28YG"
   },
@@ -62,6 +76,13 @@
   {
    "attacks": 6,
    "limit": 6,
+   "loot": 21054,
+   "name": "supersplint",
+   "tag": "#L9QQRVGP"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
    "loot": 23628,
    "name": "Rumo",
    "tag": "#PRQUCQ0VY"
@@ -83,6 +104,20 @@
   {
    "attacks": 6,
    "limit": 6,
+   "loot": 20818,
+   "name": "mini1000000",
+   "tag": "#LQ0YCGLL2"
+  },
+  {
+   "attacks": 4,
+   "limit": 6,
+   "loot": 16233,
+   "name": "kleiner Eisbär1",
+   "tag": "#L80QCR9UJ"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
    "loot": 29140,
    "name": "Lonestar",
    "tag": "#28CJUY0G9"
@@ -96,8 +131,8 @@
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 2,
+ "raidsCompleted": 4,
  "startTime": "20261211T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 67
+ "totalAttacks": 98
 }
