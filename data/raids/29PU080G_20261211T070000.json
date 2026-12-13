@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 293916,
+ "capitalTotalLoot": 394526,
  "defensiveReward": 0,
  "endTime": "20261214T070000.000Z",
  "members": [
@@ -25,9 +25,9 @@
    "tag": "#200PCP8QQ"
   },
   {
-   "attacks": 4,
+   "attacks": 6,
    "limit": 6,
-   "loot": 22982,
+   "loot": 35084,
    "name": "=RS=",
    "tag": "#GLPVGVR9"
   },
@@ -67,6 +67,20 @@
    "tag": "#PRRJY9G9"
   },
   {
+   "attacks": 1,
+   "limit": 6,
+   "loot": 4527,
+   "name": "Beach",
+   "tag": "#8LVUJRQP"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 22892,
+   "name": "Ricky",
+   "tag": "#LRYLYPG8"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 27684,
@@ -88,16 +102,37 @@
    "tag": "#2QRJRJY0V"
   },
   {
+   "attacks": 5,
+   "limit": 6,
+   "loot": 23432,
+   "name": "grautvornixe",
+   "tag": "#PRRQ29JP"
+  },
+  {
+   "attacks": 3,
+   "limit": 6,
+   "loot": 11802,
+   "name": "Sit_",
+   "tag": "#PCYGC82G"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 24161,
    "name": "Nemesis",
    "tag": "#22C0YRV9C"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 25855,
+   "name": "Tante Emma",
+   "tag": "#PPJJ8202U"
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 4,
+ "raidsCompleted": 5,
  "startTime": "20261211T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 72
+ "totalAttacks": 95
 }
