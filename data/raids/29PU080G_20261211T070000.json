@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 531393,
+ "capitalTotalLoot": 602848,
  "defensiveReward": 0,
  "endTime": "20261214T070000.000Z",
  "members": [
@@ -130,11 +130,25 @@
    "tag": "#PRRQ29JP"
   },
   {
-   "attacks": 3,
+   "attacks": 6,
    "limit": 6,
-   "loot": 11802,
+   "loot": 28914,
    "name": "Sit_",
    "tag": "#PCYGC82G"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 23981,
+   "name": "Heisenberg",
+   "tag": "#29JR2282"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 23810,
+   "name": "Kim",
+   "tag": "#8JYLCC02R"
   },
   {
    "attacks": 6,
@@ -158,9 +172,9 @@
    "tag": "#PPJJ8202U"
   },
   {
-   "attacks": 4,
+   "attacks": 6,
    "limit": 6,
-   "loot": 18437,
+   "loot": 24989,
    "name": "Captain Future",
    "tag": "#8PGGGL2U8"
   },
@@ -176,5 +190,5 @@
  "raidsCompleted": 7,
  "startTime": "20261211T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 130
+ "totalAttacks": 147
 }
