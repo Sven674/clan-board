@@ -220,7 +220,15 @@
   }
  ],
  "vergeben": [],
- "goodies": [],
+ "goodies": [
+  {
+   "id": "g2337f20f",
+   "text": "500000 Gratis Elixier",
+   "link": "https://store.supercell.com/clashofclans",
+   "bis": "2026-12-15",
+   "neu": "2026-12-14T16:44:40Z"
+  }
+ ],
  "nachgefuellt": "2026-11-30T10:01:17Z",
  "aufrufe": {
   "2026-11-30": 2,
