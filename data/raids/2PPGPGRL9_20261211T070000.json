@@ -1,8 +1,15 @@
 {
- "capitalTotalLoot": 427461,
+ "capitalTotalLoot": 434411,
  "defensiveReward": 0,
  "endTime": "20261214T070000.000Z",
  "members": [
+  {
+   "attacks": 1,
+   "limit": 5,
+   "loot": 6950,
+   "name": "HaraldKehl",
+   "tag": "#QJG9CR0Q"
+  },
   {
    "attacks": 2,
    "limit": 6,
@@ -138,8 +145,8 @@
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 5,
+ "raidsCompleted": 6,
  "startTime": "20261211T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 104
+ "totalAttacks": 105
 }

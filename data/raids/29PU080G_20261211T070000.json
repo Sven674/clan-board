@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 602848,
+ "capitalTotalLoot": 669217,
  "defensiveReward": 0,
  "endTime": "20261214T070000.000Z",
  "members": [
@@ -81,9 +81,9 @@
    "tag": "#PRRJY9G9"
   },
   {
-   "attacks": 1,
+   "attacks": 6,
    "limit": 6,
-   "loot": 4527,
+   "loot": 25318,
    "name": "Beach",
    "tag": "#8LVUJRQP"
   },
@@ -100,6 +100,13 @@
    "loot": 16862,
    "name": "Despina",
    "tag": "#R8098YCU"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 22237,
+   "name": "☠️Happy Day ☠️",
+   "tag": "#Y80LGCUPJ"
   },
   {
    "attacks": 6,
@@ -184,11 +191,18 @@
    "loot": 23732,
    "name": "hulk",
    "tag": "#GRJU2J92"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 23341,
+   "name": "Sue",
+   "tag": "#UR0Y8JU0"
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 7,
+ "raidsCompleted": 8,
  "startTime": "20261211T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 147
+ "totalAttacks": 164
 }
