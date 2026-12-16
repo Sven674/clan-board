@@ -3,7 +3,7 @@
  "endTime": "20261216T190822.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-16T11:22:58Z",
+ "lastSeen": "2026-12-16T18:51:47Z",
  "members": [
   {
    "attacks": [
@@ -28,6 +28,12 @@
      "order": 5,
      "pct": 99,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 80,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "name": "theBASTIan",
@@ -64,6 +70,12 @@
      "order": 48,
      "pct": 91,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 74,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "name": "meister Greindl",
@@ -79,6 +91,13 @@
      "order": 57,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 76,
+     "pct": 88,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -102,6 +121,13 @@
      "order": 9,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 69,
+     "pct": 70,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -118,13 +144,34 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 66,
+     "pct": 76,
+     "stars": 1
+    },
+    {
+     "defPos": 18,
+     "defTh": 19,
+     "order": 86,
+     "pct": 84,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
      "order": 11,
      "pct": 79,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 81,
+     "pct": 100,
+     "stars": 3
     },
     {
      "attTh": 19,
@@ -182,6 +229,13 @@
      "order": 10,
      "pct": 58,
      "stars": 2
+    },
+    {
+     "defPos": 22,
+     "defTh": 19,
+     "order": 94,
+     "pct": 55,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -205,9 +259,46 @@
      "order": 60,
      "pct": 84,
      "stars": 2
+    },
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 88,
+     "pct": 58,
+     "stars": 1
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 85,
+     "pct": 59,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 89,
+     "pct": 85,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 91,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
+     "order": 79,
+     "pct": 96,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 82,
+     "pct": 94,
+     "stars": 2
+    },
     {
      "attTh": 19,
      "order": 63,
@@ -248,6 +339,12 @@
      "attTh": 19,
      "order": 42,
      "pct": 89,
+     "stars": 1
+    },
+    {
+     "attTh": 14,
+     "order": 78,
+     "pct": 43,
      "stars": 1
     }
    ],
@@ -294,6 +391,13 @@
      "order": 51,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 71,
+     "pct": 94,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -316,6 +420,13 @@
      "defTh": 19,
      "order": 39,
      "pct": 97,
+     "stars": 2
+    },
+    {
+     "defPos": 22,
+     "defTh": 19,
+     "order": 70,
+     "pct": 66,
      "stars": 2
     }
    ],
@@ -355,6 +466,12 @@
      "order": 6,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "attTh": 14,
+     "order": 77,
+     "pct": 38,
+     "stars": 1
     }
    ],
    "name": "Ertanbabo",
@@ -370,6 +487,13 @@
      "order": 30,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 83,
+     "pct": 83,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -423,6 +547,13 @@
      "order": 41,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 87,
+     "pct": 73,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -451,6 +582,13 @@
      "defTh": 19,
      "order": 52,
      "pct": 71,
+     "stars": 1
+    },
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 93,
+     "pct": 62,
      "stars": 1
     }
    ],
@@ -547,6 +685,13 @@
      "order": 1,
      "pct": 72,
      "stars": 1
+    },
+    {
+     "defPos": 22,
+     "defTh": 19,
+     "order": 92,
+     "pct": 70,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -555,6 +700,12 @@
      "order": 56,
      "pct": 71,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 67,
+     "pct": 100,
+     "stars": 3
     },
     {
      "attTh": 19,
@@ -606,6 +757,13 @@
      "order": 18,
      "pct": 71,
      "stars": 2
+    },
+    {
+     "defPos": 18,
+     "defTh": 19,
+     "order": 75,
+     "pct": 60,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -635,9 +793,22 @@
      "order": 35,
      "pct": 97,
      "stars": 2
+    },
+    {
+     "defPos": 25,
+     "defTh": 14,
+     "order": 68,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 90,
+     "pct": 100,
+     "stars": 3
+    },
     {
      "attTh": 19,
      "order": 49,
@@ -651,8 +822,29 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 72,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 73,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 84,
+     "pct": 100,
+     "stars": 3
+    },
     {
      "attTh": 19,
      "order": 13,
@@ -675,8 +867,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/FbLZHhIhekO89Zuhj9OFLtcshxUDqEbwUgG5eiNOJVM.png",
   "name": "mich mich",
-  "pct": 96.12,
-  "stars": 68,
+  "pct": 100.0,
+  "stars": 75,
   "tag": "#2RUYVJVU"
  },
  "preparationStartTime": "20261214T200822.000Z",
@@ -684,9 +876,9 @@
  "state": "inWar",
  "teamSize": 25,
  "us": {
-  "attacks": 30,
-  "pct": 84.6,
-  "stars": 60
+  "attacks": 46,
+  "pct": 97.64,
+  "stars": 69
  },
  "warTag": null
 }
