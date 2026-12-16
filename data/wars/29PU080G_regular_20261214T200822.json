@@ -3,7 +3,7 @@
  "endTime": "20261216T190822.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-16T07:58:41Z",
+ "lastSeen": "2026-12-16T11:22:58Z",
  "members": [
   {
    "attacks": [
@@ -43,6 +43,13 @@
      "order": 12,
      "pct": 94,
      "stars": 2
+    },
+    {
+     "defPos": 24,
+     "defTh": 19,
+     "order": 65,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "defenses": [
@@ -118,6 +125,18 @@
      "order": 11,
      "pct": 79,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 62,
+     "pct": 64,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 64,
+     "pct": 82,
+     "stars": 1
     }
    ],
    "name": "Uzii",
@@ -179,8 +198,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 22,
+     "defTh": 19,
+     "order": 60,
+     "pct": 84,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 63,
+     "pct": 82,
+     "stars": 2
+    }
+   ],
    "name": "OlMcGoldi",
    "pos": 15,
    "tag": "#YR0Y90G",
@@ -204,6 +238,12 @@
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 59,
+     "pct": 100,
+     "stars": 3
+    },
     {
      "attTh": 19,
      "order": 42,
@@ -515,6 +555,12 @@
      "order": 56,
      "pct": 71,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 61,
+     "pct": 59,
+     "stars": 2
     }
    ],
    "name": "Heisenberg",
@@ -629,8 +675,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/FbLZHhIhekO89Zuhj9OFLtcshxUDqEbwUgG5eiNOJVM.png",
   "name": "mich mich",
-  "pct": 92.4,
-  "stars": 64,
+  "pct": 96.12,
+  "stars": 68,
   "tag": "#2RUYVJVU"
  },
  "preparationStartTime": "20261214T200822.000Z",
@@ -638,9 +684,9 @@
  "state": "inWar",
  "teamSize": 25,
  "us": {
-  "attacks": 28,
-  "pct": 81.12,
-  "stars": 57
+  "attacks": 30,
+  "pct": 84.6,
+  "stars": 60
  },
  "warTag": null
 }
