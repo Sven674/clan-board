@@ -3,35 +3,108 @@
  "endTime": "20261216T190822.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-15T16:59:30Z",
+ "lastSeen": "2026-12-16T07:58:41Z",
  "members": [
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 8,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 58,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 5,
+     "pct": 99,
+     "stars": 2
+    }
+   ],
    "name": "theBASTIan",
    "pos": 11,
    "tag": "#92L228UR",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 12,
+     "pct": 94,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 50,
+     "pct": 93,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 48,
+     "pct": 91,
+     "stars": 2
+    }
+   ],
    "name": "meister Greindl",
    "pos": 12,
    "tag": "#C9QPLP02",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 23,
+     "defTh": 19,
+     "order": 57,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 33,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "--SVEN--674--",
    "pos": 5,
    "tag": "#200PCP8QQ",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 12,
+     "defTh": 19,
+     "order": 9,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 38,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "=RS=",
    "pos": 13,
    "tag": "#GLPVGVR9",
@@ -39,23 +112,67 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 11,
+     "pct": 79,
+     "stars": 2
+    }
+   ],
    "name": "Uzii",
    "pos": 17,
    "tag": "#2Q8GPVV0",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 16,
+     "pct": 79,
+     "stars": 2
+    },
+    {
+     "defPos": 21,
+     "defTh": 19,
+     "order": 17,
+     "pct": 84,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 4,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Chrisdoc",
    "pos": 3,
    "tag": "#9GR80Q9P",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 21,
+     "defTh": 19,
+     "order": 10,
+     "pct": 58,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 14,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Schlumpfmausi",
    "pos": 16,
    "tag": "#LG09VQ8J",
@@ -70,8 +187,30 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 31,
+     "pct": 74,
+     "stars": 2
+    },
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 32,
+     "pct": 90,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 42,
+     "pct": 89,
+     "stars": 1
+    }
+   ],
    "name": "pflegephall",
    "pos": 2,
    "tag": "#LQLVPQ00",
@@ -79,7 +218,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 21,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Klinki",
    "pos": 25,
    "tag": "#JCPRC0L0",
@@ -87,111 +233,372 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 45,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "EumelTV",
    "pos": 21,
    "tag": "#J2QLL8GY",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 51,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 47,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "AGENT 00H",
    "pos": 4,
    "tag": "#80V9Q998",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 24,
+     "defTh": 19,
+     "order": 39,
+     "pct": 97,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 22,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "TaLuDa",
    "pos": 24,
    "tag": "#22UU2J8Y8",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 16,
+     "defTh": 19,
+     "order": 15,
+     "pct": 95,
+     "stars": 2
+    },
+    {
+     "defPos": 21,
+     "defTh": 19,
+     "order": 25,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 6,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Ertanbabo",
    "pos": 1,
    "tag": "#PRRJY9G9",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 6,
+     "defTh": 19,
+     "order": 30,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 34,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Beach",
    "pos": 6,
    "tag": "#8LVUJRQP",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 2,
+     "pct": 87,
+     "stars": 2
+    },
+    {
+     "defPos": 11,
+     "defTh": 19,
+     "order": 3,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 44,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Legend Papa",
    "pos": 10,
    "tag": "#9RCY8U0VQ",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 20,
+     "defTh": 19,
+     "order": 41,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 36,
+     "pct": 75,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 37,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Filiusberlinius",
    "pos": 19,
    "tag": "#2UCJYGU0",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 52,
+     "pct": 71,
+     "stars": 1
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 46,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "grautvornixe",
    "pos": 20,
    "tag": "#PRRQ29JP",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 19,
+     "defTh": 19,
+     "order": 19,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 16,
+     "defTh": 19,
+     "order": 29,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 24,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Sit_",
    "pos": 22,
    "tag": "#PCYGC82G",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 27,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 8,
+     "defTh": 19,
+     "order": 28,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 53,
+     "pct": 91,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 55,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
+     "order": 7,
+     "pct": 82,
+     "stars": 2
+    }
+   ],
    "name": "Sir COColores",
    "pos": 7,
    "tag": "#YVCLP0RJ",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 11,
+     "defTh": 19,
+     "order": 1,
+     "pct": 72,
+     "stars": 1
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 56,
+     "pct": 71,
+     "stars": 2
+    }
+   ],
    "name": "Heisenberg",
    "pos": 18,
    "tag": "#29JR2282",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 17,
+     "defTh": 19,
+     "order": 20,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 15,
+     "defTh": 19,
+     "order": 26,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 23,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Kim",
    "pos": 23,
    "tag": "#8JYLCC02R",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 19,
+     "order": 18,
+     "pct": 71,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 40,
+     "pct": 78,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 43,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "1000000",
    "pos": 8,
    "tag": "#V029UQCU",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 35,
+     "pct": 97,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 49,
+     "pct": 94,
+     "stars": 2
+    }
+   ],
    "name": "Captain Future",
    "pos": 14,
    "tag": "#8PGGGL2U8",
@@ -199,7 +606,20 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 13,
+     "pct": 85,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 54,
+     "pct": 66,
+     "stars": 2
+    }
+   ],
    "name": "hulk",
    "pos": 9,
    "tag": "#GRJU2J92",
@@ -209,18 +629,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/FbLZHhIhekO89Zuhj9OFLtcshxUDqEbwUgG5eiNOJVM.png",
   "name": "mich mich",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 92.4,
+  "stars": 64,
   "tag": "#2RUYVJVU"
  },
  "preparationStartTime": "20261214T200822.000Z",
  "startTime": "20261215T190822.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 25,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 28,
+  "pct": 81.12,
+  "stars": 57
  },
  "warTag": null
 }
