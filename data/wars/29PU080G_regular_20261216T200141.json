@@ -3,7 +3,7 @@
  "endTime": "20261218T190141.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-17T14:16:43Z",
+ "lastSeen": "2026-12-17T19:15:27Z",
  "members": [
   {
    "attacks": [],
@@ -47,7 +47,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 2,
+     "pct": 93,
+     "stars": 2
+    }
+   ],
    "name": "Chrisdoc",
    "pos": 3,
    "tag": "#9GR80Q9P",
@@ -111,7 +118,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 1,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Ertanbabo",
    "pos": 1,
    "tag": "#PRRJY9G9",
@@ -209,13 +223,13 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/aN9JDeDFqtK_y3OxHx97Q4ZDPCE-lUSh_rruG10mxdI.png",
   "name": "LoL RIOJA",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 7.72,
+  "stars": 5,
   "tag": "#CY8V9LG"
  },
  "preparationStartTime": "20261216T200141.000Z",
  "startTime": "20261217T190141.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 25,
  "us": {
   "attacks": 0,
