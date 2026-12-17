@@ -1370,8 +1370,8 @@ function waitHist(stand){
       const d = await fetch('data/board.json?t=' + Date.now(), {cache:'no-store'}).then(r => r.json());
       if(d.generated !== stand){ clearInterval(histWait); histWait = null; load(true); return; }
     }catch(e){}
-    if(n >= 12){ clearInterval(histWait); histWait = null; el.textContent = el.textContent.replace(' · Verlauf wird neu geholt …', ''); }
-  }, 20*1000);
+    if(n >= 48){ clearInterval(histWait); histWait = null; el.textContent = el.textContent.replace(' · Verlauf wird neu geholt …', ''); }
+  }, 5*1000);
 }
 // Aufrufe der Infoseite (Sven, 30.11.2026): je Gerät höchstens einmal am Tag gezählt, Führung zählt nicht mit
 async function infoAufrufe(){
