@@ -3,7 +3,7 @@
  "endTime": "20261218T190141.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-18T08:06:57Z",
+ "lastSeen": "2026-12-18T14:57:48Z",
  "members": [
   {
    "attacks": [
@@ -59,7 +59,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 11,
+     "defTh": 19,
+     "order": 67,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 68,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -87,6 +102,13 @@
      "order": 14,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 59,
+     "pct": 84,
+     "stars": 1
     }
    ],
    "defenses": [
@@ -146,6 +168,12 @@
      "order": 45,
      "pct": 94,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 62,
+     "pct": 100,
+     "stars": 3
     },
     {
      "attTh": 19,
@@ -219,6 +247,13 @@
      "order": 41,
      "pct": 88,
      "stars": 2
+    },
+    {
+     "defPos": 17,
+     "defTh": 19,
+     "order": 58,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "defenses": [
@@ -226,6 +261,12 @@
      "attTh": 19,
      "order": 6,
      "pct": 87,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 61,
+     "pct": 85,
      "stars": 2
     }
    ],
@@ -236,7 +277,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 53,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Klinki",
    "pos": 25,
    "tag": "#JCPRC0L0",
@@ -252,7 +300,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 54,
+     "pct": 99,
+     "stars": 2
+    }
+   ],
    "name": "EumelTV",
    "pos": 20,
    "tag": "#J2QLL8GY",
@@ -301,6 +356,12 @@
    "defenses": [
     {
      "attTh": 19,
+     "order": 52,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
      "order": 50,
      "pct": 82,
      "stars": 2
@@ -312,7 +373,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 23,
+     "defTh": 19,
+     "order": 70,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 20,
+     "defTh": 19,
+     "order": 71,
+     "pct": 99,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -327,8 +403,30 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 20,
+     "defTh": 19,
+     "order": 73,
+     "pct": 87,
+     "stars": 2
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 74,
+     "pct": 83,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 56,
+     "pct": 98,
+     "stars": 2
+    }
+   ],
    "name": "Beach",
    "pos": 6,
    "tag": "#8LVUJRQP",
@@ -357,6 +455,12 @@
      "order": 24,
      "pct": 73,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 69,
+     "pct": 83,
+     "stars": 2
     }
    ],
    "name": "Legend Papa",
@@ -374,15 +478,44 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 66,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Filiusberlinius",
    "pos": 18,
    "tag": "#2UCJYGU0",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 63,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 64,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 60,
+     "pct": 72,
+     "stars": 2
+    }
+   ],
    "name": "grautvornixe",
    "pos": 21,
    "tag": "#PRRQ29JP",
@@ -461,9 +594,23 @@
      "order": 11,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 72,
+     "pct": 71,
+     "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 55,
+     "pct": 94,
+     "stars": 2
+    }
+   ],
    "name": "Heisenberg",
    "pos": 19,
    "tag": "#29JR2282",
@@ -498,6 +645,13 @@
      "defPos": 7,
      "defTh": 19,
      "order": 43,
+     "pct": 61,
+     "stars": 2
+    },
+    {
+     "defPos": 23,
+     "defTh": 19,
+     "order": 65,
      "pct": 61,
      "stars": 2
     }
@@ -538,6 +692,12 @@
      "order": 39,
      "pct": 55,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 57,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "name": "Captain Future",
@@ -578,8 +738,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/aN9JDeDFqtK_y3OxHx97Q4ZDPCE-lUSh_rruG10mxdI.png",
   "name": "LoL RIOJA",
-  "pct": 69.12,
-  "stars": 49,
+  "pct": 94.8,
+  "stars": 66,
   "tag": "#CY8V9LG"
  },
  "preparationStartTime": "20261216T200141.000Z",
@@ -587,9 +747,9 @@
  "state": "inWar",
  "teamSize": 25,
  "us": {
-  "attacks": 25,
-  "pct": 77.56,
-  "stars": 56
+  "attacks": 37,
+  "pct": 99.24,
+  "stars": 72
  },
  "warTag": null
 }
