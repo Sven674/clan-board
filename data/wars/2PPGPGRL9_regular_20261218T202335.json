@@ -1,0 +1,66 @@
+{
+ "attacksPerMember": 2,
+ "endTime": "20261220T192335.000Z",
+ "final": false,
+ "kind": "regular",
+ "lastSeen": "2026-12-18T23:35:03Z",
+ "members": [
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "NobbyNobbs",
+   "pos": 5,
+   "tag": "#L08LQ8YJL",
+   "th": 17
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Alex12",
+   "pos": 4,
+   "tag": "#9GPR28YG",
+   "th": 17
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Zucker",
+   "pos": 3,
+   "tag": "#2CY2GL9J",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "mini1000000",
+   "pos": 2,
+   "tag": "#LQ0YCGLL2",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Lonestar",
+   "pos": 1,
+   "tag": "#28CJUY0G9",
+   "th": 19
+  }
+ ],
+ "opponent": {
+  "badge": "https://api-assets.clashofclans.com/badges/70/IZy-VLI1yIsTCxa29sX67hSQiSyVlkk0lvWaXDto1sg.png",
+  "name": "cheyennes",
+  "pct": 0.0,
+  "stars": 0,
+  "tag": "#UY0Y2PU0"
+ },
+ "preparationStartTime": "20261218T202335.000Z",
+ "startTime": "20261219T192335.000Z",
+ "state": "preparation",
+ "teamSize": 5,
+ "us": {
+  "attacks": 0,
+  "pct": 0.0,
+  "stars": 0
+ },
+ "warTag": null
+}
