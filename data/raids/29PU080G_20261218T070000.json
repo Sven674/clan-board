@@ -1,0 +1,19 @@
+{
+ "capitalTotalLoot": 3410,
+ "defensiveReward": 0,
+ "endTime": "20261221T070000.000Z",
+ "members": [
+  {
+   "attacks": 1,
+   "limit": 5,
+   "loot": 3410,
+   "name": "theBASTIan",
+   "tag": "#92L228UR"
+  }
+ ],
+ "offensiveReward": 0,
+ "raidsCompleted": 0,
+ "startTime": "20261218T070000.000Z",
+ "state": "ongoing",
+ "totalAttacks": 1
+}
