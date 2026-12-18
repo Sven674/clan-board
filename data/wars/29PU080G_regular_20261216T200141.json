@@ -3,7 +3,7 @@
  "endTime": "20261218T190141.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-17T23:01:04Z",
+ "lastSeen": "2026-12-18T02:06:54Z",
  "members": [
   {
    "attacks": [
@@ -311,6 +311,12 @@
      "order": 17,
      "pct": 92,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 31,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "name": "Sit_",
@@ -336,6 +342,12 @@
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 32,
+     "pct": 100,
+     "stars": 3
+    },
     {
      "attTh": 19,
      "order": 4,
@@ -374,7 +386,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 30,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Kim",
    "pos": 24,
    "tag": "#8JYLCC02R",
@@ -423,8 +442,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/aN9JDeDFqtK_y3OxHx97Q4ZDPCE-lUSh_rruG10mxdI.png",
   "name": "LoL RIOJA",
-  "pct": 44.6,
-  "stars": 30,
+  "pct": 49.08,
+  "stars": 35,
   "tag": "#CY8V9LG"
  },
  "preparationStartTime": "20261216T200141.000Z",
