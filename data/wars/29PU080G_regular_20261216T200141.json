@@ -3,7 +3,7 @@
  "endTime": "20261218T190141.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-18T02:06:54Z",
+ "lastSeen": "2026-12-18T07:40:24Z",
  "members": [
   {
    "attacks": [
@@ -13,6 +13,13 @@
      "order": 8,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 44,
+     "pct": 90,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -38,7 +45,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 46,
+     "pct": 75,
+     "stars": 2
+    }
+   ],
    "name": "meister Greindl",
    "pos": 14,
    "tag": "#C9QPLP02",
@@ -75,7 +89,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 36,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "=RS=",
    "pos": 12,
    "tag": "#GLPVGVR9",
@@ -122,6 +143,12 @@
    "defenses": [
     {
      "attTh": 19,
+     "order": 45,
+     "pct": 94,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
      "order": 2,
      "pct": 93,
      "stars": 2
@@ -142,19 +169,40 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 34,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Schlumpfmausi",
    "pos": 16,
    "tag": "#LG09VQ8J",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 19,
+     "defTh": 19,
+     "order": 33,
+     "pct": 87,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
      "order": 28,
      "pct": 74,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 37,
+     "pct": 80,
      "stars": 2
     }
    ],
@@ -164,7 +212,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 41,
+     "pct": 88,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -226,8 +282,30 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 24,
+     "defTh": 19,
+     "order": 40,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 18,
+     "defTh": 19,
+     "order": 49,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 50,
+     "pct": 82,
+     "stars": 2
+    }
+   ],
    "name": "TaLuDa",
    "pos": 23,
    "tag": "#22UU2J8Y8",
@@ -264,6 +342,13 @@
      "order": 7,
      "pct": 92,
      "stars": 2
+    },
+    {
+     "defPos": 19,
+     "defTh": 19,
+     "order": 47,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "defenses": [
@@ -280,7 +365,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 15,
+     "defTh": 19,
+     "order": 42,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Filiusberlinius",
    "pos": 18,
@@ -400,7 +493,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 43,
+     "pct": 61,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -422,9 +523,23 @@
      "order": 16,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 25,
+     "defTh": 16,
+     "order": 48,
+     "pct": 100,
+     "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 39,
+     "pct": 55,
+     "stars": 2
+    }
+   ],
    "name": "Captain Future",
    "pos": 11,
    "tag": "#8PGGGL2U8",
@@ -432,7 +547,20 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 38,
+     "pct": 82,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 35,
+     "pct": 84,
+     "stars": 1
+    }
+   ],
    "name": "hulk",
    "pos": 10,
    "tag": "#GRJU2J92",
@@ -442,8 +570,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/aN9JDeDFqtK_y3OxHx97Q4ZDPCE-lUSh_rruG10mxdI.png",
   "name": "LoL RIOJA",
-  "pct": 49.08,
-  "stars": 35,
+  "pct": 69.12,
+  "stars": 49,
   "tag": "#CY8V9LG"
  },
  "preparationStartTime": "20261216T200141.000Z",
@@ -451,9 +579,9 @@
  "state": "inWar",
  "teamSize": 25,
  "us": {
-  "attacks": 15,
-  "pct": 50.76,
-  "stars": 36
+  "attacks": 24,
+  "pct": 73.56,
+  "stars": 53
  },
  "warTag": null
 }
