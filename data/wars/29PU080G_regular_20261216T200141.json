@@ -1,9 +1,9 @@
 {
  "attacksPerMember": 2,
  "endTime": "20261218T190141.000Z",
- "final": false,
+ "final": true,
  "kind": "regular",
- "lastSeen": "2026-12-18T14:57:48Z",
+ "lastSeen": "2026-12-18T19:40:41Z",
  "members": [
   {
    "attacks": [
@@ -46,6 +46,12 @@
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 91,
+     "pct": 60,
+     "stars": 1
+    },
     {
      "attTh": 19,
      "order": 46,
@@ -125,7 +131,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 88,
+     "pct": 74,
+     "stars": 2
+    },
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 90,
+     "pct": 83,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -195,6 +216,13 @@
      "order": 23,
      "pct": 81,
      "stars": 2
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 89,
+     "pct": 68,
+     "stars": 1
     }
    ],
    "defenses": [
@@ -218,9 +246,22 @@
      "order": 33,
      "pct": 87,
      "stars": 2
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 83,
+     "pct": 75,
+     "stars": 2
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 78,
+     "pct": 99,
+     "stars": 1
+    },
     {
      "attTh": 19,
      "order": 28,
@@ -301,6 +342,18 @@
     }
    ],
    "defenses": [
+    {
+     "attTh": 16,
+     "order": 87,
+     "pct": 54,
+     "stars": 1
+    },
+    {
+     "attTh": 19,
+     "order": 75,
+     "pct": 84,
+     "stars": 2
+    },
     {
      "attTh": 19,
      "order": 54,
@@ -461,6 +514,12 @@
      "order": 69,
      "pct": 83,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 80,
+     "pct": 74,
+     "stars": 2
     }
    ],
    "name": "Legend Papa",
@@ -474,6 +533,13 @@
      "defPos": 15,
      "defTh": 19,
      "order": 42,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 20,
+     "defTh": 19,
+     "order": 77,
      "pct": 100,
      "stars": 3
     }
@@ -514,6 +580,24 @@
      "order": 60,
      "pct": 72,
      "stars": 2
+    },
+    {
+     "attTh": 16,
+     "order": 85,
+     "pct": 71,
+     "stars": 1
+    },
+    {
+     "attTh": 19,
+     "order": 76,
+     "pct": 91,
+     "stars": 1
+    },
+    {
+     "attTh": 19,
+     "order": 81,
+     "pct": 87,
+     "stars": 2
     }
    ],
    "name": "grautvornixe",
@@ -529,6 +613,13 @@
      "order": 26,
      "pct": 96,
      "stars": 2
+    },
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 82,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "defenses": [
@@ -624,6 +715,13 @@
      "order": 27,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 84,
+     "pct": 93,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -713,6 +811,13 @@
      "order": 51,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 79,
+     "pct": 92,
+     "stars": 1
     }
    ],
    "defenses": [
@@ -727,6 +832,12 @@
      "order": 35,
      "pct": 84,
      "stars": 1
+    },
+    {
+     "attTh": 19,
+     "order": 86,
+     "pct": 69,
+     "stars": 2
     }
    ],
    "name": "hulk",
@@ -738,18 +849,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/aN9JDeDFqtK_y3OxHx97Q4ZDPCE-lUSh_rruG10mxdI.png",
   "name": "LoL RIOJA",
-  "pct": 94.8,
+  "pct": 95.4,
   "stars": 66,
   "tag": "#CY8V9LG"
  },
  "preparationStartTime": "20261216T200141.000Z",
  "startTime": "20261217T190141.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "us": {
-  "attacks": 37,
-  "pct": 99.24,
-  "stars": 72
+  "attacks": 45,
+  "pct": 99.72,
+  "stars": 74
  },
  "warTag": null
 }
