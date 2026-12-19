@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 408132,
+ "capitalTotalLoot": 423139,
  "defensiveReward": 0,
  "endTime": "20261221T070000.000Z",
  "members": [
@@ -53,9 +53,9 @@
    "tag": "#22UU2J8Y8"
   },
   {
-   "attacks": 3,
+   "attacks": 6,
    "limit": 6,
-   "loot": 9888,
+   "loot": 20230,
    "name": "timo",
    "tag": "#CC0CPG8Y"
   },
@@ -95,9 +95,9 @@
    "tag": "#2QRJRJY0V"
   },
   {
-   "attacks": 5,
+   "attacks": 6,
    "limit": 6,
-   "loot": 20748,
+   "loot": 25413,
    "name": "Sir COColores",
    "tag": "#YVCLP0RJ"
   },
@@ -138,8 +138,8 @@
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 5,
+ "raidsCompleted": 6,
  "startTime": "20261218T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 107
+ "totalAttacks": 111
 }
