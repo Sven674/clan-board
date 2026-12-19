@@ -3,7 +3,7 @@
  "endTime": "20261220T192335.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-19T18:46:56Z",
+ "lastSeen": "2026-12-19T22:00:28Z",
  "members": [
   {
    "attacks": [],
@@ -30,8 +30,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 2,
+     "pct": 76,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 1,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "mini1000000",
    "pos": 2,
    "tag": "#LQ0YCGLL2",
@@ -49,18 +64,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/IZy-VLI1yIsTCxa29sX67hSQiSyVlkk0lvWaXDto1sg.png",
   "name": "cheyennes",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 20.0,
+  "stars": 3,
   "tag": "#UY0Y2PU0"
  },
  "preparationStartTime": "20261218T202335.000Z",
  "startTime": "20261219T192335.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 5,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 1,
+  "pct": 15.2,
+  "stars": 2
  },
  "warTag": null
 }
