@@ -3,10 +3,18 @@
  "endTime": "20261220T192335.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-19T22:00:28Z",
+ "lastSeen": "2026-12-20T00:48:08Z",
  "members": [
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 17,
+     "order": 4,
+     "pct": 92,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "NobbyNobbs",
    "pos": 5,
@@ -54,7 +62,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 3,
+     "pct": 75,
+     "stars": 2
+    }
+   ],
    "name": "Lonestar",
    "pos": 1,
    "tag": "#28CJUY0G9",
@@ -64,8 +79,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/IZy-VLI1yIsTCxa29sX67hSQiSyVlkk0lvWaXDto1sg.png",
   "name": "cheyennes",
-  "pct": 20.0,
-  "stars": 3,
+  "pct": 35.0,
+  "stars": 5,
   "tag": "#UY0Y2PU0"
  },
  "preparationStartTime": "20261218T202335.000Z",
@@ -73,9 +88,9 @@
  "state": "inWar",
  "teamSize": 5,
  "us": {
-  "attacks": 1,
-  "pct": 15.2,
-  "stars": 2
+  "attacks": 2,
+  "pct": 33.6,
+  "stars": 4
  },
  "warTag": null
 }

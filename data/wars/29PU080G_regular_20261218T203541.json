@@ -3,7 +3,7 @@
  "endTime": "20261220T193541.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-19T22:00:28Z",
+ "lastSeen": "2026-12-20T00:48:08Z",
  "members": [
   {
    "attacks": [
@@ -117,7 +117,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 20,
+     "defTh": 18,
+     "order": 8,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 9,
+     "pct": 79,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Ertanbabo",
    "pos": 1,
@@ -157,7 +172,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 10,
+     "pct": 86,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Sir COColores",
    "pos": 6,
@@ -232,9 +255,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 6,
-  "pct": 22.5,
-  "stars": 10
+  "attacks": 9,
+  "pct": 31.55,
+  "stars": 16
  },
  "warTag": null
 }
