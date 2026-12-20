@@ -3,7 +3,7 @@
  "endTime": "20261220T192335.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-20T06:07:39Z",
+ "lastSeen": "2026-12-20T12:47:46Z",
  "members": [
   {
    "attacks": [
@@ -15,23 +15,74 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 13,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "NobbyNobbs",
    "pos": 5,
    "tag": "#L08LQ8YJL",
    "th": 17
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 18,
+     "order": 8,
+     "pct": 53,
+     "stars": 2
+    },
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 12,
+     "pct": 60,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 7,
+     "pct": 68,
+     "stars": 2
+    }
+   ],
    "name": "Alex12",
    "pos": 4,
    "tag": "#9GPR28YG",
    "th": 17
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 9,
+     "pct": 58,
+     "stars": 2
+    },
+    {
+     "defPos": 4,
+     "defTh": 18,
+     "order": 10,
+     "pct": 63,
+     "stars": 1
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 11,
+     "pct": 84,
+     "stars": 1
+    }
+   ],
    "name": "Zucker",
    "pos": 3,
    "tag": "#2CY2GL9J",
@@ -61,7 +112,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 5,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 5,
+     "defTh": 17,
+     "order": 6,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -79,8 +145,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/IZy-VLI1yIsTCxa29sX67hSQiSyVlkk0lvWaXDto1sg.png",
   "name": "cheyennes",
-  "pct": 35.0,
-  "stars": 5,
+  "pct": 85.4,
+  "stars": 11,
   "tag": "#UY0Y2PU0"
  },
  "preparationStartTime": "20261218T202335.000Z",
@@ -88,9 +154,9 @@
  "state": "inWar",
  "teamSize": 5,
  "us": {
-  "attacks": 2,
-  "pct": 33.6,
-  "stars": 4
+  "attacks": 8,
+  "pct": 77.8,
+  "stars": 12
  },
  "warTag": null
 }

@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 450370,
+ "capitalTotalLoot": 494423,
  "defensiveReward": 0,
  "endTime": "20261221T070000.000Z",
  "members": [
@@ -25,11 +25,18 @@
    "tag": "#200PCP8QQ"
   },
   {
-   "attacks": 4,
+   "attacks": 6,
    "limit": 6,
-   "loot": 21793,
+   "loot": 30398,
    "name": "=RS=",
    "tag": "#GLPVGVR9"
+  },
+  {
+   "attacks": 2,
+   "limit": 6,
+   "loot": 9363,
+   "name": "Vinci",
+   "tag": "#VYQY8VG8"
   },
   {
    "attacks": 6,
@@ -44,6 +51,13 @@
    "loot": 20078,
    "name": "pflegephall",
    "tag": "#LQLVPQ00"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 23441,
+   "name": "AGENT 00H",
+   "tag": "#80V9Q998"
   },
   {
    "attacks": 6,
@@ -74,9 +88,9 @@
    "tag": "#LRYLYPG8"
   },
   {
-   "attacks": 5,
+   "attacks": 6,
    "limit": 6,
-   "loot": 17850,
+   "loot": 20494,
    "name": "☠️Happy Day ☠️",
    "tag": "#Y80LGCUPJ"
   },
@@ -148,5 +162,5 @@
  "raidsCompleted": 6,
  "startTime": "20261218T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 117
+ "totalAttacks": 128
 }
