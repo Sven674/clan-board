@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 504063,
+ "capitalTotalLoot": 575915,
  "defensiveReward": 0,
  "endTime": "20261221T070000.000Z",
  "members": [
@@ -32,9 +32,9 @@
    "tag": "#GLPVGVR9"
   },
   {
-   "attacks": 4,
+   "attacks": 5,
    "limit": 6,
-   "loot": 19003,
+   "loot": 21411,
    "name": "Vinci",
    "tag": "#VYQY8VG8"
   },
@@ -44,6 +44,13 @@
    "loot": 27902,
    "name": "Chrisdoc",
    "tag": "#9GR80Q9P"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 28701,
+   "name": "Schlumpfmausi",
+   "tag": "#LG09VQ8J"
   },
   {
    "attacks": 6,
@@ -118,9 +125,23 @@
   {
    "attacks": 6,
    "limit": 6,
+   "loot": 26835,
+   "name": "Sit_",
+   "tag": "#PCYGC82G"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
    "loot": 25413,
    "name": "Sir COColores",
    "tag": "#YVCLP0RJ"
+  },
+  {
+   "attacks": 3,
+   "limit": 6,
+   "loot": 13908,
+   "name": "Kim",
+   "tag": "#8JYLCC02R"
   },
   {
    "attacks": 6,
@@ -162,5 +183,5 @@
  "raidsCompleted": 7,
  "startTime": "20261218T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 130
+ "totalAttacks": 146
 }
