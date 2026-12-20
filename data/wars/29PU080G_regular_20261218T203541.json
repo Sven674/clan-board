@@ -3,7 +3,7 @@
  "endTime": "20261220T193541.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-20T14:46:12Z",
+ "lastSeen": "2026-12-20T17:41:48Z",
  "members": [
   {
    "attacks": [
@@ -103,6 +103,13 @@
      "order": 37,
      "pct": 93,
      "stars": 2
+    },
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 63,
+     "pct": 78,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -147,6 +154,18 @@
      "order": 51,
      "pct": 73,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 70,
+     "pct": 24,
+     "stars": 1
+    },
+    {
+     "attTh": 19,
+     "order": 68,
+     "pct": 24,
+     "stars": 1
     }
    ],
    "name": "Chrisdoc",
@@ -161,6 +180,13 @@
      "defTh": 19,
      "order": 4,
      "pct": 86,
+     "stars": 2
+    },
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 62,
+     "pct": 54,
      "stars": 2
     }
    ],
@@ -185,6 +211,13 @@
      "order": 11,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 64,
+     "pct": 89,
+     "stars": 1
     }
    ],
    "defenses": [
@@ -313,9 +346,33 @@
     },
     {
      "attTh": 19,
+     "order": 61,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
      "order": 50,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "attTh": 19,
+     "order": 69,
+     "pct": 23,
+     "stars": 1
+    },
+    {
+     "attTh": 19,
+     "order": 66,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
+     "order": 67,
+     "pct": 24,
+     "stars": 1
     }
    ],
    "name": "Ertanbabo",
@@ -391,6 +448,13 @@
      "order": 14,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 65,
+     "pct": 77,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -610,8 +674,8 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 33,
-  "pct": 95.8,
+  "attacks": 37,
+  "pct": 96.9,
   "stars": 56
  },
  "warTag": null

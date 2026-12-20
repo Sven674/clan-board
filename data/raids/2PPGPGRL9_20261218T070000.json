@@ -1,8 +1,15 @@
 {
- "capitalTotalLoot": 290061,
+ "capitalTotalLoot": 326515,
  "defensiveReward": 0,
  "endTime": "20261221T070000.000Z",
  "members": [
+  {
+   "attacks": 2,
+   "limit": 6,
+   "loot": 11079,
+   "name": "Zool",
+   "tag": "#292UQJ2LJ"
+  },
   {
    "attacks": 6,
    "limit": 6,
@@ -16,6 +23,13 @@
    "loot": 28780,
    "name": "Odin",
    "tag": "#92RP8G9"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 25375,
+   "name": "der. Cool.",
+   "tag": "#QCJY9QPC"
   },
   {
    "attacks": 6,
@@ -96,8 +110,8 @@
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 3,
+ "raidsCompleted": 4,
  "startTime": "20261218T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 73
+ "totalAttacks": 81
 }
