@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 494423,
+ "capitalTotalLoot": 504063,
  "defensiveReward": 0,
  "endTime": "20261221T070000.000Z",
  "members": [
@@ -32,9 +32,9 @@
    "tag": "#GLPVGVR9"
   },
   {
-   "attacks": 2,
+   "attacks": 4,
    "limit": 6,
-   "loot": 9363,
+   "loot": 19003,
    "name": "Vinci",
    "tag": "#VYQY8VG8"
   },
@@ -159,8 +159,8 @@
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 6,
+ "raidsCompleted": 7,
  "startTime": "20261218T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 128
+ "totalAttacks": 130
 }
