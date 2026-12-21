@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 326515,
+ "capitalTotalLoot": 357240,
  "defensiveReward": 0,
  "endTime": "20261221T070000.000Z",
  "members": [
@@ -16,6 +16,13 @@
    "loot": 23681,
    "name": "eisbär101",
    "tag": "#9PVJVRYP"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 30725,
+   "name": "NobbyNobbs",
+   "tag": "#L08LQ8YJL"
   },
   {
    "attacks": 6,
@@ -113,5 +120,5 @@
  "raidsCompleted": 5,
  "startTime": "20261218T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 81
+ "totalAttacks": 87
 }
