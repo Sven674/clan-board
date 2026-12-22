@@ -3,10 +3,18 @@
  "endTime": "20261223T190231.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-22T14:33:02Z",
+ "lastSeen": "2026-12-22T20:30:27Z",
  "members": [
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 11,
+     "defTh": 19,
+     "order": 6,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "theBASTIan",
    "pos": 10,
@@ -23,7 +31,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 5,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "=RS=",
    "pos": 11,
    "tag": "#GLPVGVR9",
@@ -38,7 +53,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 4,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Chrisdoc",
    "pos": 2,
@@ -79,15 +102,37 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 1,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "TaLuDa",
    "pos": 18,
    "tag": "#22UU2J8Y8",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 19,
+     "defTh": 19,
+     "order": 3,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 7,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Ertanbabo",
    "pos": 1,
    "tag": "#PRRJY9G9",
@@ -119,7 +164,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 2,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Sit_",
    "pos": 17,
    "tag": "#PCYGC82G",
@@ -169,18 +221,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/5IWlCISAV2czS27M9k9iCc8YWlxVKBtTcmORXKPCsNQ.png",
   "name": "Romania BETA",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 20.0,
+  "stars": 12,
   "tag": "#8200PQUR"
  },
  "preparationStartTime": "20261221T200231.000Z",
  "startTime": "20261222T190231.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 3,
+  "pct": 15.0,
+  "stars": 9
  },
  "warTag": null
 }
