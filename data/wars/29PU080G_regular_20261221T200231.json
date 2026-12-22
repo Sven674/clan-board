@@ -3,7 +3,7 @@
  "endTime": "20261223T190231.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-22T20:30:27Z",
+ "lastSeen": "2026-12-22T22:46:51Z",
  "members": [
   {
    "attacks": [
@@ -60,9 +60,23 @@
      "order": 4,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 15,
+     "defTh": 19,
+     "order": 11,
+     "pct": 100,
+     "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 8,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Chrisdoc",
    "pos": 2,
    "tag": "#9GR80Q9P",
@@ -77,7 +91,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 12,
+     "pct": 76,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "OlMcGoldi",
    "pos": 12,
@@ -93,7 +115,15 @@
    "th": 18
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 13,
+     "pct": 75,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "AGENT 00H",
    "pos": 3,
@@ -156,7 +186,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 10,
+     "pct": 74,
+     "stars": 2
+    }
+   ],
    "name": "Filiusberlinius",
    "pos": 14,
    "tag": "#2UCJYGU0",
@@ -186,8 +223,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 15,
+     "defTh": 19,
+     "order": 9,
+     "pct": 71,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 14,
+     "pct": 95,
+     "stars": 2
+    }
+   ],
    "name": "Heisenberg",
    "pos": 16,
    "tag": "#29JR2282",
@@ -221,8 +273,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/5IWlCISAV2czS27M9k9iCc8YWlxVKBtTcmORXKPCsNQ.png",
   "name": "Romania BETA",
-  "pct": 20.0,
-  "stars": 12,
+  "pct": 33.45,
+  "stars": 19,
   "tag": "#8200PQUR"
  },
  "preparationStartTime": "20261221T200231.000Z",
@@ -230,9 +282,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 3,
-  "pct": 15.0,
-  "stars": 9
+  "attacks": 7,
+  "pct": 27.55,
+  "stars": 16
  },
  "warTag": null
 }
