@@ -3,7 +3,7 @@
  "endTime": "20261223T190231.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-23T00:41:57Z",
+ "lastSeen": "2026-12-23T07:06:04Z",
  "members": [
   {
    "attacks": [
@@ -54,7 +54,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 24,
+     "pct": 95,
+     "stars": 1
+    }
+   ],
    "name": "Uzii",
    "pos": 15,
    "tag": "#2Q8GPVV0",
@@ -116,7 +123,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 23,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "OlMcGoldi",
    "pos": 12,
    "tag": "#YR0Y90G",
@@ -147,7 +161,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 20,
+     "defTh": 18,
+     "order": 21,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 22,
+     "pct": 88,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -185,7 +214,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 19,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 20,
+     "pct": 92,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Beach",
    "pos": 5,
@@ -201,7 +245,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 25,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -303,8 +355,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/5IWlCISAV2czS27M9k9iCc8YWlxVKBtTcmORXKPCsNQ.png",
   "name": "Romania BETA",
-  "pct": 34.3,
-  "stars": 19,
+  "pct": 44.05,
+  "stars": 23,
   "tag": "#8200PQUR"
  },
  "preparationStartTime": "20261221T200231.000Z",
@@ -312,9 +364,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 10,
-  "pct": 39.2,
-  "stars": 23
+  "attacks": 15,
+  "pct": 55.0,
+  "stars": 32
  },
  "warTag": null
 }
