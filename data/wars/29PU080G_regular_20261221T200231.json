@@ -3,7 +3,7 @@
  "endTime": "20261223T190231.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-23T07:06:04Z",
+ "lastSeen": "2026-12-23T14:49:35Z",
  "members": [
   {
    "attacks": [
@@ -11,6 +11,13 @@
      "defPos": 11,
      "defTh": 19,
      "order": 6,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 29,
      "pct": 100,
      "stars": 3
     }
@@ -22,8 +29,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 19,
+     "order": 48,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 46,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "--SVEN--674--",
    "pos": 4,
    "tag": "#200PCP8QQ",
@@ -35,6 +57,13 @@
      "defPos": 6,
      "defTh": 19,
      "order": 16,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 36,
      "pct": 100,
      "stars": 3
     }
@@ -53,13 +82,34 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 17,
+     "defTh": 19,
+     "order": 34,
+     "pct": 76,
+     "stars": 2
+    },
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 38,
+     "pct": 97,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
      "order": 24,
      "pct": 95,
      "stars": 1
+    },
+    {
+     "attTh": 19,
+     "order": 47,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "name": "Uzii",
@@ -121,6 +171,13 @@
      "order": 12,
      "pct": 76,
      "stars": 2
+    },
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 30,
+     "pct": 94,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -152,9 +209,23 @@
      "order": 13,
      "pct": 75,
      "stars": 2
+    },
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 42,
+     "pct": 100,
+     "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 45,
+     "pct": 89,
+     "stars": 2
+    }
+   ],
    "name": "AGENT 00H",
    "pos": 3,
    "tag": "#80V9Q998",
@@ -237,8 +308,30 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 19,
+     "order": 43,
+     "pct": 84,
+     "stars": 2
+    },
+    {
+     "defPos": 16,
+     "defTh": 19,
+     "order": 44,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 33,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Legend Papa",
    "pos": 8,
    "tag": "#9RCY8U0VQ",
@@ -255,6 +348,12 @@
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 26,
+     "pct": 99,
+     "stars": 2
+    },
     {
      "attTh": 19,
      "order": 10,
@@ -274,7 +373,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 12,
+     "defTh": 19,
+     "order": 35,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -312,6 +419,13 @@
      "order": 9,
      "pct": 71,
      "stars": 2
+    },
+    {
+     "defPos": 16,
+     "defTh": 19,
+     "order": 39,
+     "pct": 64,
+     "stars": 1
     }
    ],
    "defenses": [
@@ -328,15 +442,58 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 27,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 18,
+     "defTh": 19,
+     "order": 31,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 28,
+     "pct": 74,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 32,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Captain Future",
    "pos": 9,
    "tag": "#8PGGGL2U8",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 40,
+     "pct": 91,
+     "stars": 2
+    },
+    {
+     "defPos": 16,
+     "defTh": 19,
+     "order": 41,
+     "pct": 97,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "hulk",
    "pos": 7,
@@ -345,7 +502,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 37,
+     "pct": 81,
+     "stars": 2
+    }
+   ],
    "name": "Sue",
    "pos": 19,
    "tag": "#UR0Y8JU0",
@@ -355,8 +519,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/5IWlCISAV2czS27M9k9iCc8YWlxVKBtTcmORXKPCsNQ.png",
   "name": "Romania BETA",
-  "pct": 44.05,
-  "stars": 23,
+  "pct": 68.2,
+  "stars": 38,
   "tag": "#8200PQUR"
  },
  "preparationStartTime": "20261221T200231.000Z",
@@ -364,9 +528,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 15,
-  "pct": 55.0,
-  "stars": 32
+  "attacks": 30,
+  "pct": 97.9,
+  "stars": 56
  },
  "warTag": null
 }
