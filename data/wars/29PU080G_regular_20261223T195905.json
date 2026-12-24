@@ -3,10 +3,18 @@
  "endTime": "20261225T185905.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-24T15:04:06Z",
+ "lastSeen": "2026-12-24T20:35:14Z",
  "members": [
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 3,
+     "pct": 97,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "theBASTIan",
    "pos": 9,
@@ -23,7 +31,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 8,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Chrisdoc",
    "pos": 2,
    "tag": "#9GR80Q9P",
@@ -38,7 +53,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 12,
+     "defTh": 19,
+     "order": 7,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "OlMcGoldi",
    "pos": 10,
@@ -47,15 +70,37 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 1,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "TaLuDa",
    "pos": 15,
    "tag": "#22UU2J8Y8",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 6,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 5,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Ertanbabo",
    "pos": 1,
    "tag": "#PRRJY9G9",
@@ -63,7 +108,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 9,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Beach",
    "pos": 3,
    "tag": "#8LVUJRQP",
@@ -87,7 +139,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 2,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Sit_",
    "pos": 14,
    "tag": "#PCYGC82G",
@@ -95,7 +154,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 10,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Sir COColores",
    "pos": 4,
    "tag": "#YVCLP0RJ",
@@ -111,7 +177,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 11,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Captain Future",
    "pos": 6,
    "tag": "#8PGGGL2U8",
@@ -119,7 +192,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 4,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "hulk",
    "pos": 5,
    "tag": "#GRJU2J92",
@@ -129,18 +209,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/M5IHz_0YsYD8IW3sjRiXZKFXq_5GdLwb18kew8KS7ZM.png",
   "name": "BOZKURTLAR",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 53.333332,
+  "stars": 24,
   "tag": "#R8008VL"
  },
  "preparationStartTime": "20261223T195905.000Z",
  "startTime": "20261224T185905.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 3,
+  "pct": 19.8,
+  "stars": 8
  },
  "warTag": null
 }

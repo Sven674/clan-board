@@ -1,0 +1,66 @@
+{
+ "attacksPerMember": 2,
+ "endTime": "20261226T185545.000Z",
+ "final": false,
+ "kind": "regular",
+ "lastSeen": "2026-12-24T20:35:14Z",
+ "members": [
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Uzii",
+   "pos": 3,
+   "tag": "#2Q8GPVV0",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Alex12",
+   "pos": 5,
+   "tag": "#9GPR28YG",
+   "th": 17
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Zucker",
+   "pos": 4,
+   "tag": "#2CY2GL9J",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "mini1000000",
+   "pos": 2,
+   "tag": "#LQ0YCGLL2",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Lonestar",
+   "pos": 1,
+   "tag": "#28CJUY0G9",
+   "th": 19
+  }
+ ],
+ "opponent": {
+  "badge": "https://api-assets.clashofclans.com/badges/70/T_V5ebgFZAc-pGfACN-Dn2sJdhHGeDzp9dzmvPkD-2w.png",
+  "name": "FSK20",
+  "pct": 0.0,
+  "stars": 0,
+  "tag": "#2RPPRYL9"
+ },
+ "preparationStartTime": "20261224T195545.000Z",
+ "startTime": "20261225T185545.000Z",
+ "state": "preparation",
+ "teamSize": 5,
+ "us": {
+  "attacks": 0,
+  "pct": 0.0,
+  "stars": 0
+ },
+ "warTag": null
+}
