@@ -3,7 +3,7 @@
  "endTime": "20261225T185905.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-24T20:35:14Z",
+ "lastSeen": "2026-12-25T00:41:36Z",
  "members": [
   {
    "attacks": [
@@ -22,7 +22,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 6,
+     "defTh": 19,
+     "order": 19,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "=RS=",
    "pos": 8,
@@ -30,7 +38,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 20,
+     "pct": 79,
+     "stars": 2
+    },
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 21,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -46,7 +69,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 13,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Schlumpfmausi",
    "pos": 12,
    "tag": "#LG09VQ8J",
@@ -62,14 +92,36 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 17,
+     "pct": 69,
+     "stars": 2
+    }
+   ],
    "name": "OlMcGoldi",
    "pos": 10,
    "tag": "#YR0Y90G",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 14,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 15,
+     "pct": 63,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 18,
@@ -131,7 +183,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 16,
+     "pct": 86,
+     "stars": 1
+    }
+   ],
    "name": "Filiusberlinius",
    "pos": 11,
    "tag": "#2UCJYGU0",
@@ -153,7 +212,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 18,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -169,7 +236,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 12,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Heisenberg",
    "pos": 13,
    "tag": "#29JR2282",
@@ -209,8 +283,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/M5IHz_0YsYD8IW3sjRiXZKFXq_5GdLwb18kew8KS7ZM.png",
   "name": "BOZKURTLAR",
-  "pct": 53.333332,
-  "stars": 24,
+  "pct": 77.0,
+  "stars": 33,
   "tag": "#R8008VL"
  },
  "preparationStartTime": "20261223T195905.000Z",
@@ -218,9 +292,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 3,
-  "pct": 19.8,
-  "stars": 8
+  "attacks": 9,
+  "pct": 45.266666,
+  "stars": 20
  },
  "warTag": null
 }
