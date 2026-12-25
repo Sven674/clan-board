@@ -3,7 +3,7 @@
  "endTime": "20261225T185905.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-25T00:41:36Z",
+ "lastSeen": "2026-12-25T07:35:54Z",
  "members": [
   {
    "attacks": [
@@ -31,7 +31,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 25,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "=RS=",
    "pos": 8,
    "tag": "#GLPVGVR9",
@@ -90,6 +97,13 @@
      "order": 7,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 23,
+     "pct": 93,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -175,14 +189,29 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 24,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Legend Papa",
    "pos": 7,
    "tag": "#9RCY8U0VQ",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 22,
+     "pct": 93,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -250,7 +279,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 26,
+     "pct": 86,
+     "stars": 1
+    },
+    {
+     "defPos": 15,
+     "defTh": 18,
+     "order": 27,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -283,8 +327,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/M5IHz_0YsYD8IW3sjRiXZKFXq_5GdLwb18kew8KS7ZM.png",
   "name": "BOZKURTLAR",
-  "pct": 77.0,
-  "stars": 33,
+  "pct": 90.333336,
+  "stars": 39,
   "tag": "#R8008VL"
  },
  "preparationStartTime": "20261223T195905.000Z",
@@ -292,9 +336,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 9,
-  "pct": 45.266666,
-  "stars": 20
+  "attacks": 13,
+  "pct": 64.8,
+  "stars": 26
  },
  "warTag": null
 }
