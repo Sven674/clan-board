@@ -3,7 +3,7 @@
  "endTime": "20261225T185905.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-25T07:35:54Z",
+ "lastSeen": "2026-12-25T15:09:54Z",
  "members": [
   {
    "attacks": [
@@ -13,9 +13,23 @@
      "order": 3,
      "pct": 97,
      "stars": 2
+    },
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 36,
+     "pct": 100,
+     "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 28,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "theBASTIan",
    "pos": 9,
    "tag": "#92L228UR",
@@ -27,6 +41,13 @@
      "defPos": 6,
      "defTh": 19,
      "order": 19,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 45,
      "pct": 100,
      "stars": 3
     }
@@ -67,6 +88,18 @@
      "order": 8,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "attTh": 19,
+     "order": 46,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
+     "order": 47,
+     "pct": 69,
+     "stars": 2
     }
    ],
    "name": "Chrisdoc",
@@ -75,7 +108,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 19,
+     "order": 48,
+     "pct": 64,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -107,6 +148,12 @@
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 31,
+     "pct": 100,
+     "stars": 3
+    },
     {
      "attTh": 19,
      "order": 17,
@@ -157,14 +204,39 @@
      "order": 6,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 43,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "defenses": [
     {
      "attTh": 19,
+     "order": 38,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
      "order": 5,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "attTh": 19,
+     "order": 40,
+     "pct": 88,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 44,
+     "pct": 86,
+     "stars": 2
     }
    ],
    "name": "Ertanbabo",
@@ -173,7 +245,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 39,
+     "pct": 86,
+     "stars": 2
+    },
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 41,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -188,7 +275,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 33,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 34,
+     "pct": 90,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -213,6 +315,18 @@
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 32,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
+     "order": 29,
+     "pct": 70,
+     "stars": 2
+    },
     {
      "attTh": 19,
      "order": 16,
@@ -248,6 +362,13 @@
      "order": 18,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 35,
+     "pct": 90,
+     "stars": 1
     }
    ],
    "defenses": [
@@ -264,7 +385,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 30,
+     "pct": 84,
+     "stars": 2
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 42,
+     "pct": 68,
+     "stars": 1
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -309,7 +445,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 37,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 11,
+     "defTh": 19,
+     "order": 49,
+     "pct": 83,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -327,8 +478,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/M5IHz_0YsYD8IW3sjRiXZKFXq_5GdLwb18kew8KS7ZM.png",
   "name": "BOZKURTLAR",
-  "pct": 90.333336,
-  "stars": 39,
+  "pct": 100.0,
+  "stars": 45,
   "tag": "#R8008VL"
  },
  "preparationStartTime": "20261223T195905.000Z",
@@ -336,9 +487,9 @@
  "state": "inWar",
  "teamSize": 15,
  "us": {
-  "attacks": 13,
-  "pct": 64.8,
-  "stars": 26
+  "attacks": 26,
+  "pct": 96.46667,
+  "stars": 43
  },
  "warTag": null
 }

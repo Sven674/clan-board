@@ -1,0 +1,47 @@
+{
+ "capitalTotalLoot": 82282,
+ "defensiveReward": 0,
+ "endTime": "20261228T070000.000Z",
+ "members": [
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 26420,
+   "name": "theBASTIan",
+   "tag": "#92L228UR"
+  },
+  {
+   "attacks": 1,
+   "limit": 6,
+   "loot": 2995,
+   "name": "Ricky",
+   "tag": "#LRYLYPG8"
+  },
+  {
+   "attacks": 2,
+   "limit": 6,
+   "loot": 9419,
+   "name": "Despina",
+   "tag": "#R8098YCU"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 21689,
+   "name": "Gaspode",
+   "tag": "#2QRJRJY0V"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 21759,
+   "name": "1000000",
+   "tag": "#V029UQCU"
+  }
+ ],
+ "offensiveReward": 0,
+ "raidsCompleted": 0,
+ "startTime": "20261225T070000.000Z",
+ "state": "ongoing",
+ "totalAttacks": 21
+}
