@@ -1,14 +1,35 @@
 {
- "capitalTotalLoot": 70739,
+ "capitalTotalLoot": 164752,
  "defensiveReward": 0,
  "endTime": "20261228T070000.000Z",
  "members": [
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 18030,
+   "name": "mimi",
+   "tag": "#2YLVQRY9"
+  },
   {
    "attacks": 2,
    "limit": 6,
    "loot": 11492,
    "name": "Odin",
    "tag": "#92RP8G9"
+  },
+  {
+   "attacks": 3,
+   "limit": 6,
+   "loot": 12045,
+   "name": "Azog",
+   "tag": "#QQCCR8RC"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 16522,
+   "name": "Apollo",
+   "tag": "#90UQ0JQR0"
   },
   {
    "attacks": 6,
@@ -27,14 +48,28 @@
   {
    "attacks": 6,
    "limit": 6,
+   "loot": 26056,
+   "name": "Zucker",
+   "tag": "#2CY2GL9J"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
    "loot": 22737,
    "name": "mini1000000",
    "tag": "#LQ0YCGLL2"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 21360,
+   "name": "kleiner Eisbär1",
+   "tag": "#L80QCR9UJ"
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 0,
+ "raidsCompleted": 1,
  "startTime": "20261225T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 20
+ "totalAttacks": 47
 }
