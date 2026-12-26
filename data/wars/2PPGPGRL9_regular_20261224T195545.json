@@ -3,7 +3,7 @@
  "endTime": "20261226T185545.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-26T01:03:27Z",
+ "lastSeen": "2026-12-26T07:11:18Z",
  "members": [
   {
    "attacks": [],
@@ -15,7 +15,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 2,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Alex12",
    "pos": 5,
    "tag": "#9GPR28YG",
@@ -56,8 +63,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/T_V5ebgFZAc-pGfACN-Dn2sJdhHGeDzp9dzmvPkD-2w.png",
   "name": "FSK20",
-  "pct": 20.0,
-  "stars": 3,
+  "pct": 40.0,
+  "stars": 6,
   "tag": "#2RPPRYL9"
  },
  "preparationStartTime": "20261224T195545.000Z",
