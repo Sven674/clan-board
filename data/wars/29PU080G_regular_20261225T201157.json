@@ -3,10 +3,25 @@
  "endTime": "20261227T191157.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-26T19:04:00Z",
+ "lastSeen": "2026-12-26T22:44:09Z",
  "members": [
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 1,
+     "pct": 92,
+     "stars": 1
+    },
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 6,
+     "pct": 77,
+     "stars": 1
+    }
+   ],
    "defenses": [],
    "name": "theBASTIan",
    "pos": 12,
@@ -14,7 +29,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 5,
+     "defTh": 19,
+     "order": 2,
+     "pct": 95,
+     "stars": 2
+    },
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 4,
+     "pct": 73,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "--SVEN--674--",
    "pos": 4,
@@ -22,7 +52,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 3,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "=RS=",
    "pos": 11,
@@ -30,15 +68,38 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 18,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 8,
+     "pct": 83,
+     "stars": 2
+    }
+   ],
    "name": "Chrisdoc",
    "pos": 2,
    "tag": "#9GR80Q9P",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 18,
+     "defTh": 19,
+     "order": 12,
+     "pct": 87,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Schlumpfmausi",
    "pos": 15,
@@ -46,7 +107,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 14,
+     "defTh": 19,
+     "order": 14,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 8,
+     "defTh": 19,
+     "order": 17,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "OlMcGoldi",
    "pos": 14,
@@ -71,15 +147,44 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 19,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "TaLuDa",
    "pos": 19,
    "tag": "#22UU2J8Y8",
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 16,
+     "defTh": 19,
+     "order": 10,
+     "pct": 93,
+     "stars": 2
+    },
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 11,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 7,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Ertanbabo",
    "pos": 1,
    "tag": "#PRRJY9G9",
@@ -102,7 +207,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 13,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Filiusberlinius",
    "pos": 13,
@@ -110,7 +223,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 5,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "grautvornixe",
    "pos": 17,
@@ -126,7 +247,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 16,
+     "pct": 94,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Sir COColores",
    "pos": 6,
@@ -142,7 +271,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 19,
+     "order": 15,
+     "pct": 58,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "1000000",
    "pos": 9,
@@ -150,7 +287,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 9,
+     "defTh": 19,
+     "order": 9,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Captain Future",
    "pos": 10,
@@ -169,18 +314,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/ZCsDOjLR1wslE0HIKNrAaiGv83Mm3k5qUQMAXNnWYc0.png",
   "name": "die Mächtigen",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 14.15,
+  "stars": 8,
   "tag": "#2Q8RYJLYG"
  },
  "preparationStartTime": "20261225T201157.000Z",
  "startTime": "20261226T191157.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 16,
+  "pct": 58.45,
+  "stars": 32
  },
  "warTag": null
 }
