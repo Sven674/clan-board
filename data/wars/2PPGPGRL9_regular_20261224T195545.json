@@ -3,7 +3,7 @@
  "endTime": "20261226T185545.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-25T20:49:22Z",
+ "lastSeen": "2026-12-26T00:17:41Z",
  "members": [
   {
    "attacks": [],
@@ -23,7 +23,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 1,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Zucker",
    "pos": 4,
    "tag": "#2CY2GL9J",
@@ -49,8 +56,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/T_V5ebgFZAc-pGfACN-Dn2sJdhHGeDzp9dzmvPkD-2w.png",
   "name": "FSK20",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 20.0,
+  "stars": 3,
   "tag": "#2RPPRYL9"
  },
  "preparationStartTime": "20261224T195545.000Z",
