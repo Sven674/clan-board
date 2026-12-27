@@ -3,7 +3,7 @@
  "endTime": "20261227T191157.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-26T22:44:09Z",
+ "lastSeen": "2026-12-27T02:27:38Z",
  "members": [
   {
    "attacks": [
@@ -61,7 +61,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 20,
+     "pct": 94,
+     "stars": 1
+    }
+   ],
    "name": "=RS=",
    "pos": 11,
    "tag": "#GLPVGVR9",
@@ -131,7 +138,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 22,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Klinki",
    "pos": 20,
    "tag": "#JCPRC0L0",
@@ -296,7 +310,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 21,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Captain Future",
    "pos": 10,
    "tag": "#8PGGGL2U8",
@@ -314,8 +335,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/ZCsDOjLR1wslE0HIKNrAaiGv83Mm3k5qUQMAXNnWYc0.png",
   "name": "die Mächtigen",
-  "pct": 14.15,
-  "stars": 8,
+  "pct": 28.85,
+  "stars": 15,
   "tag": "#2Q8RYJLYG"
  },
  "preparationStartTime": "20261225T201157.000Z",
