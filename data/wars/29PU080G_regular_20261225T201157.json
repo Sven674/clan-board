@@ -3,7 +3,7 @@
  "endTime": "20261227T191157.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-27T14:49:09Z",
+ "lastSeen": "2026-12-27T16:10:59Z",
  "members": [
   {
    "attacks": [
@@ -22,7 +22,14 @@
      "stars": 1
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 58,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "theBASTIan",
    "pos": 12,
    "tag": "#92L228UR",
@@ -173,6 +180,12 @@
    "defenses": [
     {
      "attTh": 19,
+     "order": 60,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
      "order": 39,
      "pct": 59,
      "stars": 1
@@ -226,6 +239,12 @@
      "attTh": 19,
      "order": 43,
      "pct": 99,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 57,
+     "pct": 91,
      "stars": 2
     }
    ],
@@ -325,7 +344,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 16,
+     "defTh": 19,
+     "order": 55,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 12,
+     "defTh": 19,
+     "order": 56,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -347,6 +381,13 @@
      "order": 13,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 6,
+     "defTh": 19,
+     "order": 61,
+     "pct": 78,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -400,6 +441,12 @@
      "order": 32,
      "pct": 98,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 53,
+     "pct": 96,
+     "stars": 2
     }
    ],
    "name": "Sit_",
@@ -415,6 +462,13 @@
      "order": 16,
      "pct": 94,
      "stars": 2
+    },
+    {
+     "defPos": 17,
+     "defTh": 19,
+     "order": 59,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "defenses": [
@@ -453,6 +507,12 @@
      "order": 27,
      "pct": 98,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 54,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "name": "Heisenberg",
@@ -547,8 +607,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/ZCsDOjLR1wslE0HIKNrAaiGv83Mm3k5qUQMAXNnWYc0.png",
   "name": "die Mächtigen",
-  "pct": 83.2,
-  "stars": 45,
+  "pct": 90.35,
+  "stars": 51,
   "tag": "#2Q8RYJLYG"
  },
  "preparationStartTime": "20261225T201157.000Z",
@@ -556,9 +616,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 31,
-  "pct": 94.3,
-  "stars": 52
+  "attacks": 35,
+  "pct": 96.45,
+  "stars": 55
  },
  "warTag": null
 }
