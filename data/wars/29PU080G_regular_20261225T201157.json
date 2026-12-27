@@ -3,7 +3,7 @@
  "endTime": "20261227T191157.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-27T02:27:38Z",
+ "lastSeen": "2026-12-27T08:49:34Z",
  "members": [
   {
    "attacks": [
@@ -82,6 +82,13 @@
      "order": 18,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 26,
+     "pct": 66,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -152,15 +159,45 @@
    "th": 18
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 11,
+     "defTh": 19,
+     "order": 31,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 29,
+     "pct": 82,
+     "stars": 2
+    }
+   ],
    "name": "AGENT 00H",
    "pos": 3,
    "tag": "#80V9Q998",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 19,
+     "defTh": 18,
+     "order": 24,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 25,
+     "pct": 71,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 18,
@@ -205,7 +242,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 23,
+     "pct": 75,
+     "stars": 1
+    }
+   ],
    "defenses": [],
    "name": "Beach",
    "pos": 5,
@@ -230,7 +275,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 30,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Filiusberlinius",
    "pos": 13,
    "tag": "#2UCJYGU0",
@@ -246,7 +298,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 28,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "grautvornixe",
    "pos": 17,
    "tag": "#PRRQ29JP",
@@ -278,7 +337,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 27,
+     "pct": 98,
+     "stars": 2
+    }
+   ],
    "name": "Heisenberg",
    "pos": 16,
    "tag": "#29JR2282",
@@ -335,8 +401,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/ZCsDOjLR1wslE0HIKNrAaiGv83Mm3k5qUQMAXNnWYc0.png",
   "name": "die Mächtigen",
-  "pct": 28.85,
-  "stars": 15,
+  "pct": 47.85,
+  "stars": 25,
   "tag": "#2Q8RYJLYG"
  },
  "preparationStartTime": "20261225T201157.000Z",
@@ -344,9 +410,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 16,
-  "pct": 58.45,
-  "stars": 32
+  "attacks": 21,
+  "pct": 72.0,
+  "stars": 40
  },
  "warTag": null
 }
