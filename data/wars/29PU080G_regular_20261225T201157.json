@@ -3,7 +3,7 @@
  "endTime": "20261227T191157.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-27T12:39:58Z",
+ "lastSeen": "2026-12-27T14:11:16Z",
  "members": [
   {
    "attacks": [
@@ -130,6 +130,13 @@
      "defTh": 19,
      "order": 12,
      "pct": 87,
+     "stars": 2
+    },
+    {
+     "defPos": 20,
+     "defTh": 18,
+     "order": 44,
+     "pct": 80,
      "stars": 2
     }
    ],
@@ -312,7 +319,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 45,
+     "pct": 79,
+     "stars": 2
+    }
+   ],
    "name": "Legend Papa",
    "pos": 8,
    "tag": "#9RCY8U0VQ",
@@ -349,6 +363,13 @@
      "order": 5,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 49,
+     "pct": 75,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -389,7 +410,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 46,
+     "pct": 78,
+     "stars": 2
+    }
+   ],
    "name": "Sir COColores",
    "pos": 6,
    "tag": "#YVCLP0RJ",
@@ -442,7 +470,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 50,
+     "pct": 83,
+     "stars": 2
+    }
+   ],
    "name": "1000000",
    "pos": 9,
    "tag": "#V029UQCU",
@@ -472,7 +507,22 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 17,
+     "defTh": 19,
+     "order": 47,
+     "pct": 89,
+     "stars": 2
+    },
+    {
+     "defPos": 20,
+     "defTh": 18,
+     "order": 48,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "hulk",
    "pos": 7,
@@ -483,8 +533,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/ZCsDOjLR1wslE0HIKNrAaiGv83Mm3k5qUQMAXNnWYc0.png",
   "name": "die Mächtigen",
-  "pct": 71.2,
-  "stars": 39,
+  "pct": 83.2,
+  "stars": 45,
   "tag": "#2Q8RYJLYG"
  },
  "preparationStartTime": "20261225T201157.000Z",
@@ -492,9 +542,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 25,
-  "pct": 83.2,
-  "stars": 46
+  "attacks": 29,
+  "pct": 89.3,
+  "stars": 49
  },
  "warTag": null
 }
