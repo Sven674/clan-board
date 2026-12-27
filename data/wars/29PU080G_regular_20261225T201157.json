@@ -3,7 +3,7 @@
  "endTime": "20261227T191157.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-27T08:49:34Z",
+ "lastSeen": "2026-12-27T09:21:35Z",
  "members": [
   {
    "attacks": [
@@ -313,7 +313,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 32,
+     "pct": 98,
+     "stars": 2
+    }
+   ],
    "name": "Sit_",
    "pos": 18,
    "tag": "#PCYGC82G",
@@ -401,8 +408,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/ZCsDOjLR1wslE0HIKNrAaiGv83Mm3k5qUQMAXNnWYc0.png",
   "name": "die Mächtigen",
-  "pct": 47.85,
-  "stars": 25,
+  "pct": 52.75,
+  "stars": 27,
   "tag": "#2Q8RYJLYG"
  },
  "preparationStartTime": "20261225T201157.000Z",
