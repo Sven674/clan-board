@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 532093,
+ "capitalTotalLoot": 560094,
  "defensiveReward": 0,
  "endTime": "20261228T070000.000Z",
  "members": [
@@ -83,6 +83,13 @@
   {
    "attacks": 6,
    "limit": 6,
+   "loot": 28001,
+   "name": "Beach",
+   "tag": "#8LVUJRQP"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
    "loot": 21879,
    "name": "Ricky",
    "tag": "#LRYLYPG8"
@@ -162,5 +169,5 @@
  "raidsCompleted": 6,
  "startTime": "20261225T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 127
+ "totalAttacks": 133
 }
