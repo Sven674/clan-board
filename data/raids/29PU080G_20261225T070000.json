@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 627894,
+ "capitalTotalLoot": 637757,
  "defensiveReward": 0,
  "endTime": "20261228T070000.000Z",
  "members": [
@@ -144,9 +144,9 @@
    "tag": "#PCYGC82G"
   },
   {
-   "attacks": 4,
+   "attacks": 6,
    "limit": 6,
-   "loot": 23049,
+   "loot": 32912,
    "name": "Kim",
    "tag": "#8JYLCC02R"
   },
@@ -190,5 +190,5 @@
  "raidsCompleted": 8,
  "startTime": "20261225T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 149
+ "totalAttacks": 151
 }

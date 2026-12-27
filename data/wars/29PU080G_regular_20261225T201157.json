@@ -1,9 +1,9 @@
 {
  "attacksPerMember": 2,
  "endTime": "20261227T191157.000Z",
- "final": false,
+ "final": true,
  "kind": "regular",
- "lastSeen": "2026-12-27T18:18:05Z",
+ "lastSeen": "2026-12-27T19:17:04Z",
  "members": [
   {
    "attacks": [
@@ -81,6 +81,18 @@
      "order": 20,
      "pct": 94,
      "stars": 1
+    },
+    {
+     "attTh": 19,
+     "order": 75,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
+     "order": 73,
+     "pct": 78,
+     "stars": 2
     },
     {
      "attTh": 19,
@@ -212,6 +224,12 @@
    "attacks": [],
    "defenses": [
     {
+     "attTh": 19,
+     "order": 76,
+     "pct": 100,
+     "stars": 3
+    },
+    {
      "attTh": 18,
      "order": 22,
      "pct": 100,
@@ -246,6 +264,12 @@
      "order": 29,
      "pct": 82,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 71,
+     "pct": 100,
+     "stars": 3
     },
     {
      "attTh": 19,
@@ -284,6 +308,12 @@
    ],
    "defenses": [
     {
+     "attTh": 19,
+     "order": 77,
+     "pct": 83,
+     "stars": 2
+    },
+    {
      "attTh": 18,
      "order": 19,
      "pct": 100,
@@ -313,6 +343,12 @@
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 74,
+     "pct": 68,
+     "stars": 2
+    },
     {
      "attTh": 19,
      "order": 7,
@@ -459,6 +495,13 @@
      "order": 68,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 18,
+     "defTh": 19,
+     "order": 69,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "defenses": [
@@ -515,6 +558,12 @@
      "order": 46,
      "pct": 78,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 72,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "name": "Sir COColores",
@@ -641,7 +690,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 70,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "hulk",
    "pos": 7,
    "tag": "#GRJU2J92",
@@ -651,18 +707,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/ZCsDOjLR1wslE0HIKNrAaiGv83Mm3k5qUQMAXNnWYc0.png",
   "name": "die Mächtigen",
-  "pct": 93.65,
-  "stars": 54,
+  "pct": 100.0,
+  "stars": 60,
   "tag": "#2Q8RYJLYG"
  },
  "preparationStartTime": "20261225T201157.000Z",
  "startTime": "20261226T191157.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "us": {
-  "attacks": 36,
-  "pct": 97.55,
-  "stars": 56
+  "attacks": 37,
+  "pct": 98.2,
+  "stars": 57
  },
  "warTag": null
 }
