@@ -3,7 +3,7 @@
  "endTime": "20261227T191157.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-27T10:00:28Z",
+ "lastSeen": "2026-12-27T11:19:15Z",
  "members": [
   {
    "attacks": [
@@ -45,7 +45,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 36,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "--SVEN--674--",
    "pos": 4,
    "tag": "#200PCP8QQ",
@@ -67,6 +74,12 @@
      "order": 20,
      "pct": 94,
      "stars": 1
+    },
+    {
+     "attTh": 19,
+     "order": 40,
+     "pct": 70,
+     "stars": 2
     }
    ],
    "name": "=RS=",
@@ -114,7 +127,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 18,
+     "order": 38,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Schlumpfmausi",
    "pos": 15,
    "tag": "#LG09VQ8J",
@@ -137,7 +157,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 39,
+     "pct": 59,
+     "stars": 1
+    }
+   ],
    "name": "OlMcGoldi",
    "pos": 14,
    "tag": "#YR0Y90G",
@@ -258,7 +285,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 37,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Beach",
    "pos": 5,
    "tag": "#8LVUJRQP",
@@ -387,6 +421,13 @@
      "order": 15,
      "pct": 58,
      "stars": 2
+    },
+    {
+     "defPos": 17,
+     "defTh": 19,
+     "order": 41,
+     "pct": 71,
+     "stars": 2
     }
    ],
    "defenses": [],
@@ -430,8 +471,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/ZCsDOjLR1wslE0HIKNrAaiGv83Mm3k5qUQMAXNnWYc0.png",
   "name": "die Mächtigen",
-  "pct": 52.75,
-  "stars": 27,
+  "pct": 69.5,
+  "stars": 38,
   "tag": "#2Q8RYJLYG"
  },
  "preparationStartTime": "20261225T201157.000Z",
@@ -439,9 +480,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 24,
-  "pct": 79.65,
-  "stars": 44
+  "attacks": 25,
+  "pct": 83.2,
+  "stars": 46
  },
  "warTag": null
 }
