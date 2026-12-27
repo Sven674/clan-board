@@ -12,7 +12,9 @@ Aufruf aus dem Workflow info.yml mit der Umgebungsvariable PAYLOAD (JSON), Arten
 Aufbau data/info.json:
   regeln: Text, basen: [{id, th, video, kanal, nr, titel, neu, gespeichert: {Tag: Zeit}}],
   vergeben: [Layout-IDs, die schon draußen waren], goodies: [{id, text, link, bis, neu}], nachgefuellt: Zeit,
-  aufrufe: {JJJJ-MM-TT: Anzahl} (deutsche Zeit, die letzten 90 Tage)
+  aufrufe: {JJJJ-MM-TT: Anzahl} (deutsche Zeit, die letzten 90 Tage),
+  aufrufeGesamt: alle Besuche seit 30.11.2026, downloadsGesamt: alle Haken „Hab ich gespeichert“ (beide
+  laufen weiter, wenn alte Tage und vergebene Basen gelöscht werden)
 """
 import datetime
 import html as htmlmod
@@ -166,6 +168,9 @@ def main():
     data.setdefault("basen", [])
     data.setdefault("vergeben", [])
     data.setdefault("goodies", [])
+    # Gesamtzähler (Sven, 27.12.2026): beim ersten Mal aus dem Bestand, bis dahin wurde noch nichts gelöscht
+    data.setdefault("aufrufeGesamt", sum(data.get("aufrufe", {}).values()))
+    data.setdefault("downloadsGesamt", sum(len(b["gespeichert"]) for b in data["basen"]))
     art = p.get("type")
 
     if art == "gespeichert":
@@ -178,7 +183,9 @@ def main():
         if base is None:
             print("Base ist schon raus, nichts zu tun")
         else:
-            base["gespeichert"].setdefault(tag, now())
+            if tag not in base["gespeichert"]:
+                base["gespeichert"][tag] = now()
+                data["downloadsGesamt"] += 1
             if len(base["gespeichert"]) >= VOLL:
                 raus(data, bid)
     elif art == "nachfuellen":
@@ -226,6 +233,7 @@ def main():
             print("Tagesgrenze der Aufrufe erreicht, nicht gezählt")
             return
         auf[tag.isoformat()] = auf.get(tag.isoformat(), 0) + 1
+        data["aufrufeGesamt"] += 1
         grenze = (tag - datetime.timedelta(days=90)).isoformat()
         data["aufrufe"] = {k: v for k, v in sorted(auf.items()) if k > grenze}
     else:

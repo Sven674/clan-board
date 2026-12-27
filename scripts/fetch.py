@@ -465,11 +465,10 @@ def war_member_stats(wars, recent_n, getauscht=None):
 
 
 # Dorf austauschen (Sven, 12.11.2026): Empfehlung, wenn das Dorf in den Kriegen, in denen es
-# angegriffen wurde, 5x hintereinander schon beim ersten Versuch 3 Sterne kassiert hat, oder
-# in den letzten 20 Kriegen des Mitglieds insgesamt 10x gedreiert wurde (je Krieg einmal gezählt).
+# angegriffen wurde, 5x hintereinander schon beim ersten Versuch 3 Sterne kassiert hat.
+# Die zweite Regel (10x gedreiert in 20 Kriegen, egal beim wievielten Versuch) ist seit 27.12.2026
+# weg (Vorschlag Ralf, Entscheidung Sven): 3 Sterne kassiert im Laufe der Zeit fast jeder.
 SWAP_STREAK = 5
-SWAP_TRIPLES = 10
-SWAP_WINDOW = 20
 
 
 def first_try_triple(defs):
@@ -507,8 +506,6 @@ def swap_hints(finished, stats, getauscht):
         s = stats.get(tag)
         if s is None:
             continue
-        window = wars[-SWAP_WINDOW:]
-        tripled = sum(1 for defs in window if any(d["stars"] == 3 for d in defs))
         streak = 0
         for defs in reversed(wars):
             if not defs:
@@ -517,15 +514,8 @@ def swap_hints(finished, stats, getauscht):
                 streak += 1
             else:
                 break
-        why = []
-        if streak >= SWAP_STREAK:
-            why.append("%dx hintereinander beim ersten Versuch gedreiert" % streak)
-        if tripled >= SWAP_TRIPLES:
-            why.append("%dx gedreiert in den letzten %d Kriegen" % (tripled, len(window)))
         s["firstTryStreak"] = streak
-        s["tripledRecent"] = tripled
-        s["tripledWindow"] = len(window)
-        s["swap"] = "; ".join(why) or None
+        s["swap"] = ("%dx hintereinander beim ersten Versuch gedreiert" % streak) if streak >= SWAP_STREAK else None
         s["swapLast"] = last.get(tag)
 
 

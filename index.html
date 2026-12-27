@@ -24,7 +24,7 @@ h1{margin:0;font-size:22px;letter-spacing:.2px}
 h2{font-size:17px;margin:0 0 10px}
 .sub{color:var(--mut);font-size:13px}
 #infolink{display:inline-flex;align-items:center;box-sizing:border-box;vertical-align:middle;font-size:16px;padding:10px 18px;min-height:44px;margin-left:20px;margin-right:8px;text-decoration:none}
-#infoAufrufe{white-space:nowrap}
+#infoAufrufe{display:inline-flex;flex-wrap:wrap;gap:2px 14px}#infoAufrufe span{white-space:nowrap}
 main{max-width:1800px;margin:0 auto;padding:0 16px 40px}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
 .tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px 18px;min-height:44px;font:inherit;font-size:16px;font-weight:600;border-radius:999px;cursor:pointer}
@@ -424,7 +424,7 @@ function warMembers(c){
     <div class="table-wrap"><table><thead><tr><th>#</th><th class="l">Spieler</th><th title="Kriegsbereitschaft im Spiel">Ampel</th><th>RH</th><th>1. Angriff</th>${apm > 1 ? '<th>2. Angriff</th>' : ''}<th title="Bester Angriff des Gegners auf das Dorf">Verteidigung</th><th title="Wie oft der Gegner das Dorf angegriffen hat und bei welchem Versuch es 3 Sterne kassiert hat">Gegner-Angriffe</th><th>Empfehlung</th></tr></thead>
     <tbody>${rowsW}</tbody></table></div>
     ${tipp}
-    <p class="legend">Verteidigung = bester Angriff des Gegners auf das Dorf. Gegner-Angriffe = wie oft angegriffen, dahinter „3★ sofort“ (beim ersten Versuch gedreiert), „3★ im 2.“ (erst beim zweiten Versuch) oder „hält“ (nie gedreiert). Empfehlung „Dorf austauschen“ (nur Notiz für die Führung): Das Dorf hat in den Kriegen, in denen es angegriffen wurde, 5× hintereinander schon beim ersten Versuch 3 Sterne kassiert, oder es wurde in den letzten 20 Kriegen des Mitglieds 10× gedreiert. Kriege ohne Angriff auf das Dorf zählen nicht und unterbrechen die Serie nicht. Die Reihenfolge der Angriffe wird erst seit 12.11.2026 gespeichert, davor gilt „beim 1. Versuch“ nur, wenn das Dorf genau einmal angegriffen wurde.</p></div>`;
+    <p class="legend">Verteidigung = bester Angriff des Gegners auf das Dorf. Gegner-Angriffe = wie oft angegriffen, dahinter „3★ sofort“ (beim ersten Versuch gedreiert), „3★ im 2.“ (erst beim zweiten Versuch) oder „hält“ (nie gedreiert). Empfehlung „Dorf austauschen“ (nur Notiz für die Führung): Das Dorf hat in den Kriegen, in denen es angegriffen wurde, 5× hintereinander schon beim ersten Versuch 3 Sterne kassiert. Kriege ohne Angriff auf das Dorf zählen nicht und unterbrechen die Serie nicht. Die Reihenfolge der Angriffe wird erst seit 12.11.2026 gespeichert, davor gilt „beim 1. Versuch“ nur, wenn das Dorf genau einmal angegriffen wurde.</p></div>`;
 }
 
 function warList(){
@@ -1373,15 +1373,20 @@ function waitHist(stand){
     if(n >= 48){ clearInterval(histWait); histWait = null; el.textContent = el.textContent.replace(' · Verlauf wird neu geholt …', ''); }
   }, 5*1000);
 }
-// Aufrufe der Infoseite (Sven, 30.11.2026): je Gerät höchstens einmal am Tag gezählt, Führung zählt nicht mit
+// Zähler der Infoseite (Sven, 30.11. und 27.12.2026): Besuche je Gerät höchstens einmal am Tag, Führung zählt nicht mit.
+// Dorf-Downloads = Haken „Hab ich gespeichert“.
 async function infoAufrufe(){
   try{
-    const a = (await fetch('data/info.json?t=' + Date.now(), {cache:'no-store'}).then(r => r.json())).aufrufe || {};
+    const info = await fetch('data/info.json?t=' + Date.now(), {cache:'no-store'}).then(r => r.json()), a = info.aufrufe || {};
     const tag = d => new Date(Date.now() - d*86400000).toLocaleDateString('sv-SE');
     const heute = a[tag(0)] || 0;
     let woche = 0;
     for(let d = 0; d < 7; d++) woche += a[tag(d)] || 0;
-    document.getElementById('infoAufrufe').textContent = ` Aufrufe: heute ${heute} · 7 Tage ${woche}`;
+    const gesamt = info.aufrufeGesamt ?? Object.values(a).reduce((s, n) => s + n, 0);
+    const dl = info.downloadsGesamt ?? (info.basen || []).reduce((s, b) => s + Object.keys(b.gespeichert || {}).length, 0);
+    const el = document.getElementById('infoAufrufe');
+    el.innerHTML = `<span>Besuche: heute <b>${+heute}</b> · Woche <b>${+woche}</b> · gesamt <b>${+gesamt}</b></span> <span>Dorf-Downloads: <b>${+dl}</b></span>`;
+    el.title = 'Besuche der Infoseite: jedes Gerät zählt einmal am Tag, Woche = die letzten 7 Tage. Dorf-Downloads: wie oft Mitglieder „Hab ich gespeichert“ gedrückt haben.';
   }catch(e){}
 }
 restore(); load(); infoAufrufe(); setInterval(load, 2*60*1000); setInterval(infoAufrufe, 10*60*1000);
