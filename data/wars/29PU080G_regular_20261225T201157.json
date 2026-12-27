@@ -3,7 +3,7 @@
  "endTime": "20261227T191157.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-27T16:33:48Z",
+ "lastSeen": "2026-12-27T17:43:42Z",
  "members": [
   {
    "attacks": [
@@ -92,6 +92,12 @@
      "attTh": 19,
      "order": 65,
      "pct": 96,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 66,
+     "pct": 91,
      "stars": 2
     }
    ],
@@ -456,6 +462,12 @@
     },
     {
      "attTh": 19,
+     "order": 67,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
      "order": 64,
      "pct": 77,
      "stars": 1
@@ -631,8 +643,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/ZCsDOjLR1wslE0HIKNrAaiGv83Mm3k5qUQMAXNnWYc0.png",
   "name": "die Mächtigen",
-  "pct": 93.55,
-  "stars": 53,
+  "pct": 93.65,
+  "stars": 54,
   "tag": "#2Q8RYJLYG"
  },
  "preparationStartTime": "20261225T201157.000Z",

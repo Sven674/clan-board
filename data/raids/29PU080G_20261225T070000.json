@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 560094,
+ "capitalTotalLoot": 583716,
  "defensiveReward": 0,
  "endTime": "20261228T070000.000Z",
  "members": [
@@ -132,6 +132,13 @@
   {
    "attacks": 6,
    "limit": 6,
+   "loot": 23622,
+   "name": "grautvornixe",
+   "tag": "#PRRQ29JP"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
    "loot": 23213,
    "name": "Nemesis",
    "tag": "#22C0YRV9C"
@@ -169,5 +176,5 @@
  "raidsCompleted": 7,
  "startTime": "20261225T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 133
+ "totalAttacks": 139
 }
