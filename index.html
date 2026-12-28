@@ -376,7 +376,7 @@ function applyGt(clan, tag){ const B = fdClan(clan); B.getauscht = Object.assign
 function swapState(c, m){
   const w = m.war || {}, gt = ((S.fd[c.tag] || {}).getauscht || {})[m.tag];
   const bestaetigt = gt && (!w.swapLast || parseT(gt) > parseT(w.swapLast));
-  return {offen: !!w.swap && !bestaetigt, gt, grund: w.swap};
+  return {offen: !!w.swap && !bestaetigt, gt: bestaetigt ? gt : null, grund: w.swap};
 }
 function swapCell(c, m){
   const form = 'swap' + c.tag + m.tag, st = swapState(c, m);
@@ -394,7 +394,7 @@ function swapFrage(c, m){
   const form = 'swap' + c.tag + m.tag;
   if(!S.edit[form]) return '';
   return `<p><b>Hast du ${esc(m.name)} den Dorftausch empfohlen?</b> <span class="muted">(${esc(swapState(c, m).grund || '')})</span><br>
-    <span class="muted" style="font-size:14px">Ja setzt die Zähler zurück: Ab dann zählen nur Kriege, die danach beginnen.</span></p>${msgHtml(form)}
+    <span class="muted" style="font-size:14px">Ja setzt die Zähler zurück: Ab dann zählen nur Kriege, die danach beginnen. Der Hinweis „Tausch empfohlen“ verschwindet nach dem nächsten Krieg, in dem der Spieler dabei war.</span></p>${msgHtml(form)}
     <p class="saverow">${pinField(form)}${btn('save', form, 'Ja, empfohlen', 'okbtn')} ${btn('cancel', form, 'Nein')}${pinForget(form)}</p>`;
 }
 

@@ -331,6 +331,7 @@ def update_members(clan, state, fetched_at):
             games_total = ach.get("Games Champion", 0)
             heroes = {h["name"]: h.get("level") for h in p.get("heroes", []) or []
                       if h.get("village") == "home"}
+            games_before = (t.get("profile") or {}).get("gamesTotal")  # Stand beim vorigen Abruf
             t["profile"] = {
                 "warStars": p.get("warStars", 0), "attackWins": p.get("attackWins", 0),
                 "defenseWins": p.get("defenseWins", 0), "bestTrophies": p.get("bestTrophies"),
@@ -353,10 +354,14 @@ def update_members(clan, state, fetched_at):
             cw["gold"] = p.get("clanCapitalContributions", 0) - cw["base"]
             for k in sorted(cap)[:-6]:
                 del cap[k]
-            # Clanspiele: Startwert beim ersten Abruf im Zeitfenster merken
+            # Clanspiele: Startwert ist der letzte Stand VOR dem Start (28.12.2026). Der erste Abruf im
+            # Zeitfenster kommt oft Stunden später, dann fehlten die Punkte bis dahin (=RS=: 0 statt 4100).
+            # Lag der vorige Abruf mehr als 2 Tage vor dem Start oder kam der Spieler erst während der
+            # Spiele (zurück), zählt der erste im Fenster. Sonst zählten Punkte aus einem anderen Clan mit.
             games = t.setdefault("games", {})
             if in_games:
-                g = games.setdefault(gs_key, {"base": games_total})
+                frisch = (t.get("lastSeen") or "") >= iso(gs_start - timedelta(days=2)) and (t.get("joinedAt") or "") < iso(gs_start)
+                g = games.setdefault(gs_key, {"base": games_before if frisch and games_before is not None else games_total})
                 g["points"] = games_total - g["base"]
             # alte Monate begrenzen
             for k in sorted(games)[:-6]:
