@@ -3,10 +3,18 @@
  "endTime": "20261229T191535.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-28T18:53:53Z",
+ "lastSeen": "2026-12-28T19:32:27Z",
  "members": [
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 2,
+     "pct": 80,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "theBASTIan",
    "pos": 13,
@@ -79,7 +87,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 3,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Ertanbabo",
    "pos": 1,
    "tag": "#PRRJY9G9",
@@ -134,7 +149,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 3,
+     "defTh": 19,
+     "order": 1,
+     "pct": 75,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Heisenberg",
    "pos": 17,
@@ -169,18 +192,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/-kzNbQmmC8-VZHmOvBsNabGhGPvSvHC-nG9VyBh01W4.png",
   "name": "INDIAN HERO'S",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 5.0,
+  "stars": 3,
   "tag": "#VUU09R2G"
  },
  "preparationStartTime": "20261227T201535.000Z",
  "startTime": "20261228T191535.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 2,
+  "pct": 7.75,
+  "stars": 4
  },
  "warTag": null
 }
