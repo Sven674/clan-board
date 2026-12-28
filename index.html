@@ -435,7 +435,7 @@ function warList(){
       <span class="muted">${dateDE(w.end)} · ${w.teamSize} gegen ${w.teamSize}</span></span>
       <span class="warres"><b class="${w.result}">${w.result === 'offen' && w.state === 'preparation' ? 'Vorbereitung' : {sieg:'Sieg',niederlage:'Niederlage',unentschieden:'Unentschieden',offen:'läuft',unklar:'beendet'}[w.result]}</b><br>
       ${w.state === 'preparation' ? '' : `<span>${w.us.stars} : ${w.opponent.stars} ★</span>`}</span>
-      <span class="muted" style="text-align:right">${w.incomplete && !w.manual ? 'Ende nicht vollständig erfasst, Ergebnis unklar' : (w.final || w.manual) ? (w.missed.length ? 'Vergessen: '+w.missed.map(m=>esc(m.name)+(m.missed>1?' ('+m.missed+')':'')).join(', ') : 'Keiner vergessen') + (w.manual ? '<br>Ergebnis nachgetragen' : '') : ''}</span></li>`).join('')}</ul>`
+      <span class="muted" style="text-align:right">${w.protokoll ? (w.vergessen ? w.vergessen + (w.vergessen > 1 ? ' Angriffe' : ' Angriff') + ' vergessen, Namen nicht erfasst' : 'Keiner vergessen') + '<br>Ergebnis nachgetragen' : w.incomplete && !w.manual ? 'Ende nicht vollständig erfasst, Ergebnis unklar' : (w.final || w.manual) ? (w.missed.length ? 'Vergessen: '+w.missed.map(m=>esc(m.name)+(m.missed>1?' ('+m.missed+')':'')).join(', ') : 'Keiner vergessen') + (w.manual ? '<br>Ergebnis nachgetragen' : '') : ''}</span></li>`).join('')}</ul>`
     : '<span class="muted">Noch keine Kriege erfasst. Die Aufzeichnung beginnt mit dem ersten Abruf.</span>'}</div>`).join('');
 }
 

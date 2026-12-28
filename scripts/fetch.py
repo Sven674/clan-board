@@ -170,11 +170,38 @@ def store_war(rec, clan_tag, fetched_at):
     key = "%s_%s_%s" % (safe(clan_tag), rec["kind"], rec["preparationStartTime"][:15])
     path = os.path.join(DATA, "wars", key + ".json")
     old = read_json(path, None)
+    if old and old.get("protokoll") and rec["state"] != "warEnded":
+        return  # nachgetragenes Ergebnis nur durch das echte Kriegsende ersetzen
     rec["lastSeen"] = iso(fetched_at)
     rec["final"] = rec["state"] == "warEnded"
     if old and old.get("final") and not rec["final"]:
         return  # nie einen fertigen Krieg mit einem älteren Stand überschreiben
     write_json(path, rec, pretty=True)
+
+
+def nachtragen(clan_tag, fetched_at):
+    """Verpasstes Kriegsende (28.12.2026): Ergebnis, Sterne und Zahl der Angriffe aus dem Kriegsprotokoll.
+    Wer welchen Angriff gemacht hat, steht dort nicht. Endzeiten weichen um bis zu 2 Minuten ab.
+    Erst 20 Minuten nach dem Ende, damit der normale Abruf mit allen Einzelheiten Vorrang hat."""
+    offen = [w for w in load_records("wars", clan_tag)
+             if w["kind"] == "regular" and not w.get("final") and not w.get("protokoll")
+             and w.get("endTime") and parse_coc_time(w["endTime"]) + timedelta(minutes=20) < fetched_at]
+    if not offen:
+        return
+    log = api("/clans/%s/warlog?limit=50" % enc(clan_tag))
+    for w in offen:
+        for i in (log or {}).get("items", []):
+            if (i.get("result") and i.get("opponent", {}).get("tag") == w["opponent"]["tag"]
+                    and abs(parse_coc_time(i["endTime"]) - parse_coc_time(w["endTime"])) < timedelta(hours=1)):
+                w["protokoll"] = {
+                    "result": {"win": "sieg", "lose": "niederlage"}.get(i["result"], "unentschieden"),
+                    "attacks": i["clan"].get("attacks"),
+                    "us": {"stars": i["clan"].get("stars"), "pct": i["clan"].get("destructionPercentage")},
+                    "opponent": {"stars": i["opponent"].get("stars"), "pct": i["opponent"].get("destructionPercentage")},
+                }
+                key = "%s_%s_%s" % (safe(clan_tag), w["kind"], w["preparationStartTime"][:15])
+                write_json(os.path.join(DATA, "wars", key + ".json"), w, pretty=True)
+                break
 
 
 def fetch_wars(clan_tag, fetched_at):
@@ -619,7 +646,7 @@ def last_war_detail(wars_sorted, war_summary):
     # Vorbei ist ein Krieg auch dann, wenn danach schon ein neuer begonnen hat. Fällt der
     # Abruf rund ums Kriegsende aus (GitHub lässt geplante Läufe ausfallen), bleibt der
     # gespeicherte Stand sonst auf "inWar" stehen und das Board zeigt einen älteren Krieg (13.11.2026).
-    fin = [w for i, w in enumerate(wars_sorted) if w.get("final") or i < len(wars_sorted) - 1]
+    fin = [w for i, w in enumerate(wars_sorted) if w.get("final") or w.get("protokoll") or i < len(wars_sorted) - 1]
     if not fin:
         return None
     d = war_summary(fin[-1], True)  # setzt bei fehlendem Kriegsende incomplete und state "warEnded"
@@ -682,6 +709,7 @@ def build_board(state, live, fetched_at):
             # ended: danach hat schon ein neuer Krieg begonnen, das Kriegsende wurde aber nicht
             # mehr abgerufen (13.11.2026). Ergebnis dann unklar, Stand ist nur der letzte Abruf.
             res = "offen"
+            ended = ended or bool(w.get("protokoll"))
             if not w.get("final") and ended:
                 res = "unklar"
             elif w.get("final"):
@@ -706,13 +734,22 @@ def build_board(state, live, fetched_at):
                 opp = dict(opp, stars=man.get("oppStars", opp.get("stars")))
                 if man.get("keinerVergessen"):
                     missed = []
+            # Ergebnis aus dem Kriegsprotokoll: Zahl der vergessenen Angriffe bekannt, Namen nicht
+            prot = w.get("protokoll") if incomplete else None
+            vergessen = None
+            if prot:
+                res = prot["result"]
+                us = dict(us, attacks=prot["attacks"], **prot["us"])
+                opp = dict(opp, **prot["opponent"])
+                missed = []
+                vergessen = max(0, (w.get("teamSize") or 0) * apm - (prot["attacks"] or 0))
             return {
                 "kind": w["kind"], "state": "warEnded" if incomplete else w["state"],
                 "final": w.get("final"), "incomplete": incomplete, "manual": bool(man),
                 "start": w.get("startTime"), "end": w.get("endTime"),
                 "teamSize": w.get("teamSize"), "apm": apm,
                 "us": us, "opponent": opp, "result": res,
-                "missed": missed,
+                "missed": missed, "protokoll": bool(prot), "vergessen": vergessen,
             }
 
         wars_sorted = sorted(wars, key=lambda w: w.get("preparationStartTime") or "")
@@ -792,6 +829,7 @@ def main():
                     "members": [{"tag": m["tag"], "name": m.get("name"), "th": m.get("townHallLevel")}
                                 for m in ours.get("members", [])],
                 }
+        nachtragen(clan_tag, fetched_at)
         fetch_raids(clan_tag)
         live[clan_tag] = {"info": info, "current": current, "cwl": cwl}
         print("%s: %d Mitglieder, Krieg: %s, CWL: %s" % (
