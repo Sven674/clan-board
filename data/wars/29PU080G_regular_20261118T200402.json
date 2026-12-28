@@ -741,6 +741,18 @@
   "tag": "#Q9CJ8LCU"
  },
  "preparationStartTime": "20261118T200402.000Z",
+ "protokoll": {
+  "attacks": 40,
+  "opponent": {
+   "pct": 99.4,
+   "stars": 58
+  },
+  "result": "niederlage",
+  "us": {
+   "pct": 97.7,
+   "stars": 56
+  }
+ },
  "startTime": "20261119T190402.000Z",
  "state": "inWar",
  "teamSize": 20,

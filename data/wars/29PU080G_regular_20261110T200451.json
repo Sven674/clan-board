@@ -665,6 +665,18 @@
   "tag": "#LV2LL0L8"
  },
  "preparationStartTime": "20261110T200451.000Z",
+ "protokoll": {
+  "attacks": 39,
+  "opponent": {
+   "pct": 100.0,
+   "stars": 60
+  },
+  "result": "niederlage",
+  "us": {
+   "pct": 96.55,
+   "stars": 55
+  }
+ },
  "startTime": "20261111T190451.000Z",
  "state": "inWar",
  "teamSize": 20,

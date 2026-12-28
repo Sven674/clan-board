@@ -483,6 +483,18 @@
   "tag": "#R8008VL"
  },
  "preparationStartTime": "20261223T195905.000Z",
+ "protokoll": {
+  "attacks": 30,
+  "opponent": {
+   "pct": 100.0,
+   "stars": 45
+  },
+  "result": "unentschieden",
+  "us": {
+   "pct": 100.0,
+   "stars": 45
+  }
+ },
  "startTime": "20261224T185905.000Z",
  "state": "inWar",
  "teamSize": 15,

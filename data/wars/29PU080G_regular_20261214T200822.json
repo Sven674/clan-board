@@ -872,6 +872,18 @@
   "tag": "#2RUYVJVU"
  },
  "preparationStartTime": "20261214T200822.000Z",
+ "protokoll": {
+  "attacks": 48,
+  "opponent": {
+   "pct": 100.0,
+   "stars": 75
+  },
+  "result": "niederlage",
+  "us": {
+   "pct": 97.64,
+   "stars": 69
+  }
+ },
  "startTime": "20261215T190822.000Z",
  "state": "inWar",
  "teamSize": 25,

@@ -524,6 +524,18 @@
   "tag": "#8200PQUR"
  },
  "preparationStartTime": "20261221T200231.000Z",
+ "protokoll": {
+  "attacks": 36,
+  "opponent": {
+   "pct": 100.0,
+   "stars": 60
+  },
+  "result": "unentschieden",
+  "us": {
+   "pct": 100.0,
+   "stars": 60
+  }
+ },
  "startTime": "20261222T190231.000Z",
  "state": "inWar",
  "teamSize": 20,

@@ -774,6 +774,18 @@
   "tag": "#2L2JRRL2"
  },
  "preparationStartTime": "20261212T203745.000Z",
+ "protokoll": {
+  "attacks": 45,
+  "opponent": {
+   "pct": 99.04,
+   "stars": 71
+  },
+  "result": "sieg",
+  "us": {
+   "pct": 99.32,
+   "stars": 71
+  }
+ },
  "startTime": "20261213T193745.000Z",
  "state": "inWar",
  "teamSize": 25,

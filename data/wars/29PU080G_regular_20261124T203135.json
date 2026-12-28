@@ -613,6 +613,18 @@
   "tag": "#2YVLVYL"
  },
  "preparationStartTime": "20261124T203135.000Z",
+ "protokoll": {
+  "attacks": 37,
+  "opponent": {
+   "pct": 96.8,
+   "stars": 56
+  },
+  "result": "niederlage",
+  "us": {
+   "pct": 96.6,
+   "stars": 53
+  }
+ },
  "startTime": "20261125T193135.000Z",
  "state": "inWar",
  "teamSize": 20,
