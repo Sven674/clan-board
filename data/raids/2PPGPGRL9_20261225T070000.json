@@ -1,6 +1,6 @@
 {
- "capitalTotalLoot": 343975,
- "defensiveReward": 0,
+ "capitalTotalLoot": 364878,
+ "defensiveReward": 240,
  "endTime": "20261228T070000.000Z",
  "members": [
   {
@@ -81,9 +81,9 @@
    "tag": "#J0UYJ09P"
   },
   {
-   "attacks": 2,
+   "attacks": 6,
    "limit": 6,
-   "loot": 8369,
+   "loot": 29272,
    "name": "Rumo",
    "tag": "#PRQUCQ0VY"
   },
@@ -116,9 +116,9 @@
    "tag": "#28CJUY0G9"
   }
  ],
- "offensiveReward": 0,
+ "offensiveReward": 180,
  "raidsCompleted": 5,
  "startTime": "20261225T070000.000Z",
- "state": "ongoing",
- "totalAttacks": 92
+ "state": "ended",
+ "totalAttacks": 96
 }
