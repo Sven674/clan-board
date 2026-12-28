@@ -3,7 +3,7 @@
  "endTime": "20261229T191535.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-28T19:32:27Z",
+ "lastSeen": "2026-12-28T20:02:36Z",
  "members": [
   {
    "attacks": [
@@ -23,7 +23,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 10,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "--SVEN--674--",
    "pos": 5,
    "tag": "#200PCP8QQ",
@@ -38,8 +45,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 6,
+     "defTh": 19,
+     "order": 12,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 7,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Chrisdoc",
    "pos": 2,
    "tag": "#9GR80Q9P",
@@ -54,7 +76,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 5,
+     "pct": 99,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "OlMcGoldi",
    "pos": 14,
@@ -71,7 +101,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 8,
+     "pct": 76,
+     "stars": 2
+    }
+   ],
    "name": "AGENT 00H",
    "pos": 3,
    "tag": "#80V9Q998",
@@ -86,7 +123,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 12,
+     "defTh": 19,
+     "order": 9,
+     "pct": 83,
+     "stars": 2
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -109,7 +154,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 10,
+     "defTh": 19,
+     "order": 13,
+     "pct": 70,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Legend Papa",
    "pos": 10,
@@ -117,7 +170,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 15,
+     "defTh": 19,
+     "order": 11,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Filiusberlinius",
    "pos": 12,
@@ -125,7 +186,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 13,
+     "defTh": 19,
+     "order": 4,
+     "pct": 99,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "grautvornixe",
    "pos": 16,
@@ -141,7 +210,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 6,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Sir COColores",
    "pos": 6,
@@ -192,8 +269,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/-kzNbQmmC8-VZHmOvBsNabGhGPvSvHC-nG9VyBh01W4.png",
   "name": "INDIAN HERO'S",
-  "pct": 5.0,
-  "stars": 3,
+  "pct": 18.8,
+  "stars": 11,
   "tag": "#VUU09R2G"
  },
  "preparationStartTime": "20261227T201535.000Z",
@@ -201,9 +278,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 2,
-  "pct": 7.75,
-  "stars": 4
+  "attacks": 9,
+  "pct": 40.3,
+  "stars": 21
  },
  "warTag": null
 }
