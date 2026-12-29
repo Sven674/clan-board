@@ -3,7 +3,7 @@
  "endTime": "20261229T191535.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-29T03:25:16Z",
+ "lastSeen": "2026-12-29T03:55:09Z",
  "members": [
   {
    "attacks": [
@@ -130,7 +130,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 34,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "OlMcGoldi",
    "pos": 14,
    "tag": "#YR0Y90G",
@@ -259,6 +266,12 @@
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 33,
+     "pct": 100,
+     "stars": 3
+    },
     {
      "attTh": 19,
      "order": 31,
@@ -405,8 +418,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/-kzNbQmmC8-VZHmOvBsNabGhGPvSvHC-nG9VyBh01W4.png",
   "name": "INDIAN HERO'S",
-  "pct": 64.7,
-  "stars": 38,
+  "pct": 70.0,
+  "stars": 42,
   "tag": "#VUU09R2G"
  },
  "preparationStartTime": "20261227T201535.000Z",
