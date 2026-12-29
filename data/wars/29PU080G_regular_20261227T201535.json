@@ -3,7 +3,7 @@
  "endTime": "20261229T191535.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-29T01:04:14Z",
+ "lastSeen": "2026-12-29T01:34:28Z",
  "members": [
   {
    "attacks": [
@@ -133,6 +133,12 @@
   {
    "attacks": [],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 24,
+     "pct": 100,
+     "stars": 3
+    },
     {
      "attTh": 19,
      "order": 8,
@@ -278,7 +284,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 25,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Sir COColores",
    "pos": 6,
    "tag": "#YVCLP0RJ",
@@ -333,7 +346,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 26,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "hulk",
    "pos": 7,
    "tag": "#GRJU2J92",
@@ -343,8 +363,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/-kzNbQmmC8-VZHmOvBsNabGhGPvSvHC-nG9VyBh01W4.png",
   "name": "INDIAN HERO'S",
-  "pct": 23.8,
-  "stars": 14,
+  "pct": 35.0,
+  "stars": 21,
   "tag": "#VUU09R2G"
  },
  "preparationStartTime": "20261227T201535.000Z",
