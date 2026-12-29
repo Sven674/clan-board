@@ -3,7 +3,7 @@
  "endTime": "20261229T191535.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-29T06:56:31Z",
+ "lastSeen": "2026-12-29T07:26:25Z",
  "members": [
   {
    "attacks": [
@@ -135,6 +135,13 @@
      "order": 5,
      "pct": 99,
      "stars": 2
+    },
+    {
+     "defPos": 11,
+     "defTh": 19,
+     "order": 39,
+     "pct": 88,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -180,7 +187,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 18,
+     "defTh": 19,
+     "order": 40,
+     "pct": 93,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "TaLuDa",
    "pos": 19,
@@ -316,7 +331,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 38,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "grautvornixe",
    "pos": 16,
    "tag": "#PRRQ29JP",
@@ -440,8 +462,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/-kzNbQmmC8-VZHmOvBsNabGhGPvSvHC-nG9VyBh01W4.png",
   "name": "INDIAN HERO'S",
-  "pct": 75.0,
-  "stars": 45,
+  "pct": 80.0,
+  "stars": 48,
   "tag": "#VUU09R2G"
  },
  "preparationStartTime": "20261227T201535.000Z",
@@ -449,9 +471,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 20,
-  "pct": 63.35,
-  "stars": 36
+  "attacks": 22,
+  "pct": 69.25,
+  "stars": 38
  },
  "warTag": null
 }
