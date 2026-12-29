@@ -3,7 +3,7 @@
  "endTime": "20261229T191535.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-29T02:55:05Z",
+ "lastSeen": "2026-12-29T03:25:16Z",
  "members": [
   {
    "attacks": [
@@ -15,7 +15,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 32,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "theBASTIan",
    "pos": 13,
    "tag": "#92L228UR",
@@ -228,7 +235,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 29,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Legend Papa",
    "pos": 10,
    "tag": "#9RCY8U0VQ",
@@ -244,7 +258,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 31,
+     "pct": 94,
+     "stars": 2
+    }
+   ],
    "name": "Filiusberlinius",
    "pos": 12,
    "tag": "#2UCJYGU0",
@@ -337,7 +358,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 30,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "1000000",
    "pos": 11,
    "tag": "#V029UQCU",
@@ -377,8 +405,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/-kzNbQmmC8-VZHmOvBsNabGhGPvSvHC-nG9VyBh01W4.png",
   "name": "INDIAN HERO'S",
-  "pct": 45.0,
-  "stars": 27,
+  "pct": 64.7,
+  "stars": 38,
   "tag": "#VUU09R2G"
  },
  "preparationStartTime": "20261227T201535.000Z",
