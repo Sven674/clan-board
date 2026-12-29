@@ -3,11 +3,26 @@
  "endTime": "20261230T192618.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-29T21:51:10Z",
+ "lastSeen": "2026-12-29T22:21:34Z",
  "members": [
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 17,
+     "order": 4,
+     "pct": 95,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 2,
+     "pct": 96,
+     "stars": 2
+    }
+   ],
    "name": "NobbyNobbs",
    "pos": 5,
    "tag": "#L08LQ8YJL",
@@ -16,6 +31,12 @@
   {
    "attacks": [],
    "defenses": [
+    {
+     "attTh": 17,
+     "order": 3,
+     "pct": 93,
+     "stars": 2
+    },
     {
      "attTh": 17,
      "order": 1,
@@ -56,8 +77,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/A3ZwallfqJJOECr11ke1pASzCVfDQfZHqhI7dUBYfC0.png",
   "name": "Markkakerho",
-  "pct": 13.0,
-  "stars": 2,
+  "pct": 37.8,
+  "stars": 4,
   "tag": "#VLQ0JCU"
  },
  "preparationStartTime": "20261228T202618.000Z",
@@ -65,9 +86,9 @@
  "state": "inWar",
  "teamSize": 5,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 1,
+  "pct": 19.0,
+  "stars": 2
  },
  "warTag": null
 }
