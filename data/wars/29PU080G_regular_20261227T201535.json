@@ -3,7 +3,7 @@
  "endTime": "20261229T191535.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-29T09:57:46Z",
+ "lastSeen": "2026-12-29T10:27:21Z",
  "members": [
   {
    "attacks": [
@@ -368,7 +368,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 48,
+     "pct": 99,
+     "stars": 2
+    }
+   ],
    "name": "Sit_",
    "pos": 18,
    "tag": "#PCYGC82G",
@@ -421,7 +428,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 47,
+     "pct": 56,
+     "stars": 2
+    }
+   ],
    "name": "Heisenberg",
    "pos": 17,
    "tag": "#29JR2282",
@@ -507,8 +521,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/-kzNbQmmC8-VZHmOvBsNabGhGPvSvHC-nG9VyBh01W4.png",
   "name": "INDIAN HERO'S",
-  "pct": 80.0,
-  "stars": 48,
+  "pct": 87.75,
+  "stars": 52,
   "tag": "#VUU09R2G"
  },
  "preparationStartTime": "20261227T201535.000Z",
