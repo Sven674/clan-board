@@ -3,7 +3,7 @@
  "endTime": "20261230T192618.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-29T19:50:31Z",
+ "lastSeen": "2026-12-29T20:20:38Z",
  "members": [
   {
    "attacks": [],
@@ -15,7 +15,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 17,
+     "order": 1,
+     "pct": 65,
+     "stars": 2
+    }
+   ],
    "name": "Alex12",
    "pos": 4,
    "tag": "#9GPR28YG",
@@ -49,8 +56,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/A3ZwallfqJJOECr11ke1pASzCVfDQfZHqhI7dUBYfC0.png",
   "name": "Markkakerho",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 13.0,
+  "stars": 2,
   "tag": "#VLQ0JCU"
  },
  "preparationStartTime": "20261228T202618.000Z",
