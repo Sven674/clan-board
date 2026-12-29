@@ -3,7 +3,7 @@
  "endTime": "20261229T191535.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-29T11:58:04Z",
+ "lastSeen": "2026-12-29T12:27:58Z",
  "members": [
   {
    "attacks": [
@@ -173,7 +173,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 54,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Klinki",
    "pos": 20,
    "tag": "#JCPRC0L0",
@@ -225,7 +232,20 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 55,
+     "pct": 87,
+     "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 56,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "TaLuDa",
    "pos": 19,
    "tag": "#22UU2J8Y8",
@@ -249,6 +269,12 @@
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 57,
+     "pct": 100,
+     "stars": 3
+    },
     {
      "attTh": 19,
      "order": 3,
@@ -475,6 +501,13 @@
      "order": 20,
      "pct": 63,
      "stars": 2
+    },
+    {
+     "defPos": 16,
+     "defTh": 19,
+     "order": 53,
+     "pct": 60,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -547,8 +580,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/-kzNbQmmC8-VZHmOvBsNabGhGPvSvHC-nG9VyBh01W4.png",
   "name": "INDIAN HERO'S",
-  "pct": 90.0,
-  "stars": 54,
+  "pct": 100.0,
+  "stars": 60,
   "tag": "#VUU09R2G"
  },
  "preparationStartTime": "20261227T201535.000Z",
@@ -556,9 +589,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 30,
-  "pct": 88.6,
-  "stars": 50
+  "attacks": 31,
+  "pct": 91.6,
+  "stars": 52
  },
  "warTag": null
 }
