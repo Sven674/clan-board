@@ -3,7 +3,7 @@
  "endTime": "20261229T191535.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-29T03:55:09Z",
+ "lastSeen": "2026-12-29T04:25:19Z",
  "members": [
   {
    "attacks": [
@@ -211,7 +211,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 7,
+     "defTh": 19,
+     "order": 35,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -427,9 +435,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 18,
-  "pct": 58.35,
-  "stars": 33
+  "attacks": 19,
+  "pct": 63.35,
+  "stars": 36
  },
  "warTag": null
 }
