@@ -3,7 +3,7 @@
  "endTime": "20261229T191535.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-29T10:57:32Z",
+ "lastSeen": "2026-12-29T11:27:40Z",
  "members": [
   {
    "attacks": [
@@ -64,6 +64,13 @@
      "defPos": 8,
      "defTh": 19,
      "order": 19,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 49,
      "pct": 100,
      "stars": 3
     }
@@ -374,6 +381,12 @@
      "order": 48,
      "pct": 99,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 51,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "name": "Sit_",
@@ -434,6 +447,12 @@
      "order": 47,
      "pct": 56,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 50,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "name": "Heisenberg",
@@ -521,8 +540,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/-kzNbQmmC8-VZHmOvBsNabGhGPvSvHC-nG9VyBh01W4.png",
   "name": "INDIAN HERO'S",
-  "pct": 87.75,
-  "stars": 52,
+  "pct": 90.0,
+  "stars": 54,
   "tag": "#VUU09R2G"
  },
  "preparationStartTime": "20261227T201535.000Z",
@@ -530,9 +549,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 28,
-  "pct": 85.75,
-  "stars": 48
+  "attacks": 29,
+  "pct": 86.55,
+  "stars": 49
  },
  "warTag": null
 }
