@@ -3,7 +3,7 @@
  "endTime": "20261230T192618.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-30T09:44:36Z",
+ "lastSeen": "2026-12-30T10:14:53Z",
  "members": [
   {
    "attacks": [
@@ -51,7 +51,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 8,
+     "pct": 55,
+     "stars": 2
+    }
+   ],
    "name": "Zucker",
    "pos": 3,
    "tag": "#2CY2GL9J",
@@ -99,8 +106,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/A3ZwallfqJJOECr11ke1pASzCVfDQfZHqhI7dUBYfC0.png",
   "name": "Markkakerho",
-  "pct": 77.8,
-  "stars": 10,
+  "pct": 88.8,
+  "stars": 12,
   "tag": "#VLQ0JCU"
  },
  "preparationStartTime": "20261228T202618.000Z",
