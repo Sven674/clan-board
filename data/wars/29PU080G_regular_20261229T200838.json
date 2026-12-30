@@ -3,10 +3,18 @@
  "endTime": "20261231T190838.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-30T19:37:38Z",
+ "lastSeen": "2026-12-30T20:08:04Z",
  "members": [
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 4,
+     "defTh": 19,
+     "order": 8,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "theBASTIan",
    "pos": 12,
@@ -109,14 +117,36 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 6,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Beach",
    "pos": 4,
    "tag": "#8LVUJRQP",
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 8,
+     "defTh": 19,
+     "order": 7,
+     "pct": 84,
+     "stars": 2
+    },
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 9,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [],
    "name": "Legend Papa",
    "pos": 8,
@@ -157,7 +187,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 10,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Heisenberg",
    "pos": 16,
    "tag": "#29JR2282",
@@ -205,8 +242,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/q9wU-8ZZ8UOnW-UOM9k0CS1Wltok2T5RmHfVloK6G0c.png",
   "name": "AckerLight",
-  "pct": 18.7,
-  "stars": 11,
+  "pct": 28.7,
+  "stars": 17,
   "tag": "#9QQQ9CC8"
  },
  "preparationStartTime": "20261229T200838.000Z",
@@ -214,9 +251,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 1,
-  "pct": 3.25,
-  "stars": 2
+  "attacks": 4,
+  "pct": 14.2,
+  "stars": 8
  },
  "warTag": null
 }
