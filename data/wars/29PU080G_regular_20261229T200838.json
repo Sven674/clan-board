@@ -3,7 +3,7 @@
  "endTime": "20261231T190838.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-30T18:47:26Z",
+ "lastSeen": "2026-12-30T19:17:31Z",
  "members": [
   {
    "attacks": [],
@@ -31,7 +31,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 2,
+     "pct": 74,
+     "stars": 2
+    }
+   ],
    "name": "Chrisdoc",
    "pos": 2,
    "tag": "#9GR80Q9P",
@@ -78,7 +85,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 1,
+     "defTh": 19,
+     "order": 1,
+     "pct": 65,
+     "stars": 2
+    }
+   ],
    "defenses": [],
    "name": "Ertanbabo",
    "pos": 1,
@@ -169,18 +184,18 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/q9wU-8ZZ8UOnW-UOM9k0CS1Wltok2T5RmHfVloK6G0c.png",
   "name": "AckerLight",
-  "pct": 0.0,
-  "stars": 0,
+  "pct": 3.7,
+  "stars": 2,
   "tag": "#9QQQ9CC8"
  },
  "preparationStartTime": "20261229T200838.000Z",
  "startTime": "20261230T190838.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 0,
-  "pct": 0.0,
-  "stars": 0
+  "attacks": 1,
+  "pct": 3.25,
+  "stars": 2
  },
  "warTag": null
 }
