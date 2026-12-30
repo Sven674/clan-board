@@ -3,7 +3,7 @@
  "endTime": "20261230T192618.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-30T06:13:40Z",
+ "lastSeen": "2026-12-30T06:43:50Z",
  "members": [
   {
    "attacks": [
@@ -67,7 +67,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 5,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Lonestar",
    "pos": 1,
    "tag": "#28CJUY0G9",
@@ -77,8 +84,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/A3ZwallfqJJOECr11ke1pASzCVfDQfZHqhI7dUBYfC0.png",
   "name": "Markkakerho",
-  "pct": 37.8,
-  "stars": 4,
+  "pct": 57.8,
+  "stars": 7,
   "tag": "#VLQ0JCU"
  },
  "preparationStartTime": "20261228T202618.000Z",
