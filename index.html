@@ -1218,7 +1218,7 @@ function bonusHistory(c){
 function logList(){
   const clans = S.clan==='alle' ? S.data.clans : [S.data.clans[S.clan]];
   return clans.map(c => `<div class="card"><h2>Protokoll ${esc(c.name)}</h2>${
-    c.log.length ? `<ul class="list">${c.log.map(l=>`<li><span>${logText(l)} <span class="muted">RH${l.th??'?'}</span></span><span class="muted">${dateDE(l.time)}</span></li>`).join('')}</ul>`
+    c.log.length ? `<p class="legend">Uhrzeit = wann das Board die Änderung bemerkt hat. Es schaut etwa alle 30 Minuten nach, umgestellt wurde also bis zu einer halben Stunde früher. Vor dem 28.12.26 kann der Abstand mehrere Stunden sein.</p><ul class="list">${c.log.map(l=>`<li style="flex-wrap:nowrap"><span style="min-width:0;overflow-wrap:anywhere">${logText(l)} <span class="muted">RH${l.th??'?'}</span></span><span class="muted" style="white-space:nowrap">${dateDE(l.time)}, ${fmtT(l.time)}</span></li>`).join('')}</ul>`
     : '<span class="muted">Noch nichts.</span>'}</div>`).join('');
 }
 
