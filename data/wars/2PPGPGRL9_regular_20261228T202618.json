@@ -3,7 +3,7 @@
  "endTime": "20261230T192618.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-30T06:43:50Z",
+ "lastSeen": "2026-12-30T07:13:59Z",
  "members": [
   {
    "attacks": [
@@ -58,8 +58,23 @@
    "th": 19
   },
   {
-   "attacks": [],
-   "defenses": [],
+   "attacks": [
+    {
+     "defPos": 2,
+     "defTh": 19,
+     "order": 7,
+     "pct": 61,
+     "stars": 2
+    }
+   ],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 6,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "mini1000000",
    "pos": 2,
    "tag": "#LQ0YCGLL2",
@@ -84,8 +99,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/A3ZwallfqJJOECr11ke1pASzCVfDQfZHqhI7dUBYfC0.png",
   "name": "Markkakerho",
-  "pct": 57.8,
-  "stars": 7,
+  "pct": 77.8,
+  "stars": 10,
   "tag": "#VLQ0JCU"
  },
  "preparationStartTime": "20261228T202618.000Z",
@@ -93,9 +108,9 @@
  "state": "inWar",
  "teamSize": 5,
  "us": {
-  "attacks": 1,
-  "pct": 19.0,
-  "stars": 2
+  "attacks": 2,
+  "pct": 31.2,
+  "stars": 4
  },
  "warTag": null
 }
