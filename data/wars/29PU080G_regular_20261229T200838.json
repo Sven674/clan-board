@@ -3,7 +3,7 @@
  "endTime": "20261231T190838.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-30T22:08:29Z",
+ "lastSeen": "2026-12-30T22:38:49Z",
  "members": [
   {
    "attacks": [
@@ -108,7 +108,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 21,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "AGENT 00H",
    "pos": 3,
    "tag": "#80V9Q998",
@@ -283,7 +290,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 20,
+     "pct": 97,
+     "stars": 2
+    }
+   ],
    "name": "1000000",
    "pos": 9,
    "tag": "#V029UQCU",
@@ -308,8 +322,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/q9wU-8ZZ8UOnW-UOM9k0CS1Wltok2T5RmHfVloK6G0c.png",
   "name": "AckerLight",
-  "pct": 48.5,
-  "stars": 28,
+  "pct": 58.35,
+  "stars": 33,
   "tag": "#9QQQ9CC8"
  },
  "preparationStartTime": "20261229T200838.000Z",
