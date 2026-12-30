@@ -3,7 +3,7 @@
  "endTime": "20261231T190838.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-30T21:38:13Z",
+ "lastSeen": "2026-12-30T22:08:29Z",
  "members": [
   {
    "attacks": [
@@ -75,7 +75,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 16,
+     "defTh": 19,
+     "order": 19,
+     "pct": 60,
+     "stars": 1
+    }
+   ],
    "defenses": [],
    "name": "Schlumpfmausi",
    "pos": 14,
@@ -309,9 +317,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 8,
-  "pct": 23.0,
-  "stars": 14
+  "attacks": 9,
+  "pct": 26.0,
+  "stars": 15
  },
  "warTag": null
 }
