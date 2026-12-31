@@ -3,7 +3,7 @@
  "endTime": "20261231T190838.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-31T10:02:48Z",
+ "lastSeen": "2026-12-31T10:32:56Z",
  "members": [
   {
    "attacks": [
@@ -22,7 +22,14 @@
      "stars": 2
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 37,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "theBASTIan",
    "pos": 12,
    "tag": "#92L228UR",
@@ -107,7 +114,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 38,
+     "pct": 96,
+     "stars": 1
+    }
+   ],
    "name": "OlMcGoldi",
    "pos": 13,
    "tag": "#YR0Y90G",
@@ -434,8 +448,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/q9wU-8ZZ8UOnW-UOM9k0CS1Wltok2T5RmHfVloK6G0c.png",
   "name": "AckerLight",
-  "pct": 77.8,
-  "stars": 44,
+  "pct": 87.6,
+  "stars": 48,
   "tag": "#9QQQ9CC8"
  },
  "preparationStartTime": "20261229T200838.000Z",
