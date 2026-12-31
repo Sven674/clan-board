@@ -3,7 +3,7 @@
  "endTime": "20261231T190838.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-30T23:39:09Z",
+ "lastSeen": "2026-12-31T00:09:19Z",
  "members": [
   {
    "attacks": [
@@ -84,7 +84,14 @@
      "stars": 1
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 25,
+     "pct": 89,
+     "stars": 2
+    }
+   ],
    "name": "Schlumpfmausi",
    "pos": 14,
    "tag": "#LG09VQ8J",
@@ -344,8 +351,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/q9wU-8ZZ8UOnW-UOM9k0CS1Wltok2T5RmHfVloK6G0c.png",
   "name": "AckerLight",
-  "pct": 58.35,
-  "stars": 33,
+  "pct": 62.8,
+  "stars": 35,
   "tag": "#9QQQ9CC8"
  },
  "preparationStartTime": "20261229T200838.000Z",
