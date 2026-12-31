@@ -3,7 +3,7 @@
  "endTime": "20261231T190838.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-31T09:32:54Z",
+ "lastSeen": "2026-12-31T10:02:48Z",
  "members": [
   {
    "attacks": [
@@ -319,7 +319,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 36,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Sir COColores",
    "pos": 6,
    "tag": "#YVCLP0RJ",
@@ -427,8 +434,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/q9wU-8ZZ8UOnW-UOM9k0CS1Wltok2T5RmHfVloK6G0c.png",
   "name": "AckerLight",
-  "pct": 72.8,
-  "stars": 41,
+  "pct": 77.8,
+  "stars": 44,
   "tag": "#9QQQ9CC8"
  },
  "preparationStartTime": "20261229T200838.000Z",
