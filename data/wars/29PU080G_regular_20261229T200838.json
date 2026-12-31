@@ -3,7 +3,7 @@
  "endTime": "20261231T190838.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-31T13:33:50Z",
+ "lastSeen": "2026-12-31T14:03:56Z",
  "members": [
   {
    "attacks": [
@@ -158,7 +158,15 @@
    "th": 19
   },
   {
-   "attacks": [],
+   "attacks": [
+    {
+     "defPos": 18,
+     "defTh": 19,
+     "order": 59,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "defenses": [
     {
      "attTh": 19,
@@ -450,6 +458,12 @@
      "order": 36,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "attTh": 19,
+     "order": 58,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "name": "Sir COColores",
@@ -580,9 +594,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 26,
-  "pct": 79.55,
-  "stars": 46
+  "attacks": 27,
+  "pct": 84.55,
+  "stars": 49
  },
  "warTag": null
 }
