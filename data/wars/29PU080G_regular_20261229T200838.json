@@ -3,7 +3,7 @@
  "endTime": "20261231T190838.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-31T04:40:55Z",
+ "lastSeen": "2026-12-31T05:11:06Z",
  "members": [
   {
    "attacks": [
@@ -115,7 +115,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 28,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Klinki",
    "pos": 20,
    "tag": "#JCPRC0L0",
@@ -366,8 +373,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/q9wU-8ZZ8UOnW-UOM9k0CS1Wltok2T5RmHfVloK6G0c.png",
   "name": "AckerLight",
-  "pct": 67.8,
-  "stars": 38,
+  "pct": 72.8,
+  "stars": 41,
   "tag": "#9QQQ9CC8"
  },
  "preparationStartTime": "20261229T200838.000Z",
