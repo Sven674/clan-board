@@ -3,7 +3,7 @@
  "endTime": "20261231T190838.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-31T11:03:04Z",
+ "lastSeen": "2026-12-31T11:33:28Z",
  "members": [
   {
    "attacks": [
@@ -48,6 +48,12 @@
    "defenses": [
     {
      "attTh": 19,
+     "order": 41,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
      "order": 15,
      "pct": 96,
      "stars": 2
@@ -86,6 +92,12 @@
    "defenses": [
     {
      "attTh": 19,
+     "order": 45,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
      "order": 2,
      "pct": 74,
      "stars": 2
@@ -112,6 +124,12 @@
      "order": 25,
      "pct": 89,
      "stars": 2
+    },
+    {
+     "attTh": 18,
+     "order": 43,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "name": "Schlumpfmausi",
@@ -122,6 +140,12 @@
   {
    "attacks": [],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 42,
+     "pct": 100,
+     "stars": 3
+    },
     {
      "attTh": 19,
      "order": 38,
@@ -223,6 +247,12 @@
     {
      "attTh": 19,
      "order": 3,
+     "pct": 100,
+     "stars": 3
+    },
+    {
+     "attTh": 19,
+     "order": 46,
      "pct": 100,
      "stars": 3
     }
@@ -428,6 +458,12 @@
      "order": 20,
      "pct": 97,
      "stars": 2
+    },
+    {
+     "attTh": 19,
+     "order": 44,
+     "pct": 100,
+     "stars": 3
     }
    ],
    "name": "1000000",
@@ -462,8 +498,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/q9wU-8ZZ8UOnW-UOM9k0CS1Wltok2T5RmHfVloK6G0c.png",
   "name": "AckerLight",
-  "pct": 97.6,
-  "stars": 54,
+  "pct": 100.0,
+  "stars": 60,
   "tag": "#9QQQ9CC8"
  },
  "preparationStartTime": "20261229T200838.000Z",
