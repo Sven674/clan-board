@@ -3,7 +3,7 @@
  "endTime": "20261231T190838.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-31T11:33:28Z",
+ "lastSeen": "2026-12-31T12:03:23Z",
  "members": [
   {
    "attacks": [
@@ -72,6 +72,13 @@
      "order": 26,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "defPos": 12,
+     "defTh": 19,
+     "order": 49,
+     "pct": 69,
+     "stars": 2
     }
    ],
    "defenses": [
@@ -244,6 +251,12 @@
     }
    ],
    "defenses": [
+    {
+     "attTh": 19,
+     "order": 48,
+     "pct": 100,
+     "stars": 3
+    },
     {
      "attTh": 19,
      "order": 3,
@@ -428,6 +441,12 @@
      "order": 5,
      "pct": 100,
      "stars": 3
+    },
+    {
+     "attTh": 19,
+     "order": 47,
+     "pct": 96,
+     "stars": 2
     }
    ],
    "name": "Kim",
@@ -507,9 +526,9 @@
  "state": "inWar",
  "teamSize": 20,
  "us": {
-  "attacks": 20,
-  "pct": 60.2,
-  "stars": 34
+  "attacks": 21,
+  "pct": 63.65,
+  "stars": 36
  },
  "warTag": null
 }
