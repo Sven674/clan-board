@@ -3,7 +3,7 @@
  "endTime": "20261231T190838.000Z",
  "final": false,
  "kind": "regular",
- "lastSeen": "2026-12-31T10:32:56Z",
+ "lastSeen": "2026-12-31T11:03:04Z",
  "members": [
   {
    "attacks": [
@@ -68,7 +68,14 @@
      "stars": 3
     }
    ],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 40,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "=RS=",
    "pos": 7,
    "tag": "#GLPVGVR9",
@@ -310,7 +317,14 @@
   },
   {
    "attacks": [],
-   "defenses": [],
+   "defenses": [
+    {
+     "attTh": 19,
+     "order": 39,
+     "pct": 100,
+     "stars": 3
+    }
+   ],
    "name": "Sit_",
    "pos": 17,
    "tag": "#PCYGC82G",
@@ -448,8 +462,8 @@
  "opponent": {
   "badge": "https://api-assets.clashofclans.com/badges/70/q9wU-8ZZ8UOnW-UOM9k0CS1Wltok2T5RmHfVloK6G0c.png",
   "name": "AckerLight",
-  "pct": 87.6,
-  "stars": 48,
+  "pct": 97.6,
+  "stars": 54,
   "tag": "#9QQQ9CC8"
  },
  "preparationStartTime": "20261229T200838.000Z",
