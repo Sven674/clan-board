@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 119261,
+ "capitalTotalLoot": 164974,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -11,16 +11,16 @@
    "tag": "#92L228UR"
   },
   {
-   "attacks": 1,
-   "limit": 5,
-   "loot": 4015,
+   "attacks": 6,
+   "limit": 6,
+   "loot": 22759,
    "name": "--SVEN--674--",
    "tag": "#200PCP8QQ"
   },
   {
-   "attacks": 2,
+   "attacks": 4,
    "limit": 6,
-   "loot": 11313,
+   "loot": 23054,
    "name": "=RS=",
    "tag": "#GLPVGVR9"
   },
@@ -46,6 +46,13 @@
    "tag": "#YVCLP0RJ"
   },
   {
+   "attacks": 4,
+   "limit": 6,
+   "loot": 15228,
+   "name": "Heisenberg",
+   "tag": "#29JR2282"
+  },
+  {
    "attacks": 3,
    "limit": 6,
    "loot": 11889,
@@ -57,5 +64,5 @@
  "raidsCompleted": 2,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 28
+ "totalAttacks": 39
 }
