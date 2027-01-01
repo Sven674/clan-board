@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 132717,
+ "capitalTotalLoot": 180563,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -16,6 +16,13 @@
    "loot": 11468,
    "name": "eisbär101",
    "tag": "#9PVJVRYP"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 24777,
+   "name": "Schlumpfmausi",
+   "tag": "#LG09VQ8J"
   },
   {
    "attacks": 2,
@@ -46,6 +53,13 @@
    "tag": "#P8Q89LYQ9"
   },
   {
+   "attacks": 4,
+   "limit": 6,
+   "loot": 23069,
+   "name": "Zucker",
+   "tag": "#2CY2GL9J"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 20262,
@@ -57,5 +71,5 @@
  "raidsCompleted": 1,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 31
+ "totalAttacks": 41
 }
