@@ -1,8 +1,15 @@
 {
- "capitalTotalLoot": 20288,
+ "capitalTotalLoot": 92837,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 23739,
+   "name": "theBASTIan",
+   "tag": "#92L228UR"
+  },
   {
    "attacks": 2,
    "limit": 6,
@@ -11,16 +18,30 @@
    "tag": "#GLPVGVR9"
   },
   {
-   "attacks": 2,
-   "limit": 5,
-   "loot": 8975,
+   "attacks": 4,
+   "limit": 6,
+   "loot": 18466,
+   "name": "Filiusberlinius",
+   "tag": "#2UCJYGU0"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 27430,
    "name": "Sir COColores",
    "tag": "#YVCLP0RJ"
+  },
+  {
+   "attacks": 3,
+   "limit": 6,
+   "loot": 11889,
+   "name": "Captain Future",
+   "tag": "#8PGGGL2U8"
   }
  ],
  "offensiveReward": 0,
  "raidsCompleted": 0,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 4
+ "totalAttacks": 21
 }
