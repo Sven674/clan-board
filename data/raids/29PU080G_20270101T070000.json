@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 267556,
+ "capitalTotalLoot": 270851,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -37,6 +37,13 @@
    "loot": 9575,
    "name": "pflegephall",
    "tag": "#LQLVPQ00"
+  },
+  {
+   "attacks": 1,
+   "limit": 5,
+   "loot": 3295,
+   "name": "timo",
+   "tag": "#CC0CPG8Y"
   },
   {
    "attacks": 6,
@@ -99,5 +106,5 @@
  "raidsCompleted": 3,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 64
+ "totalAttacks": 65
 }
