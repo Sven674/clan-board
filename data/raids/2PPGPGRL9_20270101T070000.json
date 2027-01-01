@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 50103,
+ "capitalTotalLoot": 86977,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -18,6 +18,20 @@
    "tag": "#9PVJVRYP"
   },
   {
+   "attacks": 4,
+   "limit": 6,
+   "loot": 20568,
+   "name": "TaLuDa",
+   "tag": "#22UU2J8Y8"
+  },
+  {
+   "attacks": 4,
+   "limit": 6,
+   "loot": 16306,
+   "name": "LL ⭐️minimaus⭐️",
+   "tag": "#208R29C92"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 27208,
@@ -29,5 +43,5 @@
  "raidsCompleted": 0,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 11
+ "totalAttacks": 19
 }
