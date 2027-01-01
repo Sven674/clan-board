@@ -1,0 +1,146 @@
+{
+ "attacksPerMember": 1,
+ "endTime": "20270103T195022.000Z",
+ "final": false,
+ "kind": "cwl",
+ "lastSeen": "2027-01-01T19:50:49Z",
+ "members": [
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "HaraldKehl",
+   "pos": 14,
+   "tag": "#QJG9CR0Q",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Vinci",
+   "pos": 3,
+   "tag": "#VYQY8VG8",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "NobbyNobbs",
+   "pos": 16,
+   "tag": "#L08LQ8YJL",
+   "th": 17
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Schlumpfmausi",
+   "pos": 5,
+   "tag": "#LG09VQ8J",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Odin",
+   "pos": 1,
+   "tag": "#92RP8G9",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "TaLuDa",
+   "pos": 12,
+   "tag": "#22UU2J8Y8",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "der. Cool.",
+   "pos": 7,
+   "tag": "#QCJY9QPC",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "☠️Happy Day ☠️",
+   "pos": 10,
+   "tag": "#Y80LGCUPJ",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Alex12",
+   "pos": 15,
+   "tag": "#9GPR28YG",
+   "th": 17
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Sven",
+   "pos": 13,
+   "tag": "#J0UYJ09P",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "1000000",
+   "pos": 4,
+   "tag": "#V029UQCU",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "LEGENDE",
+   "pos": 18,
+   "tag": "#P8Q89LYQ9",
+   "th": 16
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Zucker",
+   "pos": 11,
+   "tag": "#2CY2GL9J",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "mini1000000",
+   "pos": 6,
+   "tag": "#LQ0YCGLL2",
+   "th": 19
+  },
+  {
+   "attacks": [],
+   "defenses": [],
+   "name": "Lonestar",
+   "pos": 2,
+   "tag": "#28CJUY0G9",
+   "th": 19
+  }
+ ],
+ "opponent": {
+  "badge": "https://api-assets.clashofclans.com/badges/70/xXro3-How4UeBogChbE8uiFRM8iCM1jAQEKbGKKGhmU.png",
+  "name": "Rebel Young",
+  "pct": 0.0,
+  "stars": 0,
+  "tag": "#RCYJRVGC"
+ },
+ "preparationStartTime": "20270101T195025.000Z",
+ "startTime": "20270102T195022.000Z",
+ "state": "preparation",
+ "teamSize": 15,
+ "us": {
+  "attacks": 0,
+  "pct": 0.0,
+  "stars": 0
+ },
+ "warTag": "#8JCCVLJ9R"
+}
