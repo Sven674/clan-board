@@ -1,11 +1,19 @@
 {
- "capitalTotalLoot": 0,
+ "capitalTotalLoot": 11313,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
- "members": [],
+ "members": [
+  {
+   "attacks": 2,
+   "limit": 6,
+   "loot": 11313,
+   "name": "=RS=",
+   "tag": "#GLPVGVR9"
+  }
+ ],
  "offensiveReward": 0,
  "raidsCompleted": 0,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 0
+ "totalAttacks": 2
 }
