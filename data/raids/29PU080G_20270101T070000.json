@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 164974,
+ "capitalTotalLoot": 169004,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -23,6 +23,13 @@
    "loot": 23054,
    "name": "=RS=",
    "tag": "#GLPVGVR9"
+  },
+  {
+   "attacks": 1,
+   "limit": 5,
+   "loot": 4030,
+   "name": "Chrisdoc",
+   "tag": "#9GR80Q9P"
   },
   {
    "attacks": 6,
@@ -64,5 +71,5 @@
  "raidsCompleted": 2,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 39
+ "totalAttacks": 40
 }
