@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 212960,
+ "capitalTotalLoot": 222685,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -46,9 +46,9 @@
    "tag": "#9RCY8U0VQ"
   },
   {
-   "attacks": 4,
+   "attacks": 6,
    "limit": 6,
-   "loot": 18466,
+   "loot": 28191,
    "name": "Filiusberlinius",
    "tag": "#2UCJYGU0"
   },
@@ -78,5 +78,5 @@
  "raidsCompleted": 3,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 51
+ "totalAttacks": 53
 }
