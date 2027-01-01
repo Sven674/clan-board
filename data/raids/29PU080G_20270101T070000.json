@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 115246,
+ "capitalTotalLoot": 119261,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -9,6 +9,13 @@
    "loot": 23739,
    "name": "theBASTIan",
    "tag": "#92L228UR"
+  },
+  {
+   "attacks": 1,
+   "limit": 5,
+   "loot": 4015,
+   "name": "--SVEN--674--",
+   "tag": "#200PCP8QQ"
   },
   {
    "attacks": 2,
@@ -47,8 +54,8 @@
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 1,
+ "raidsCompleted": 2,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 27
+ "totalAttacks": 28
 }
