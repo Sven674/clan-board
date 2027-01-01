@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 227790,
+ "capitalTotalLoot": 243166,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -32,6 +32,13 @@
    "tag": "#9GR80Q9P"
   },
   {
+   "attacks": 2,
+   "limit": 5,
+   "loot": 9575,
+   "name": "pflegephall",
+   "tag": "#LQLVPQ00"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 22409,
@@ -39,9 +46,9 @@
    "tag": "#PRRJY9G9"
   },
   {
-   "attacks": 2,
-   "limit": 5,
-   "loot": 5105,
+   "attacks": 3,
+   "limit": 6,
+   "loot": 10906,
    "name": "Despina",
    "tag": "#R8098YCU"
   },
@@ -85,5 +92,5 @@
  "raidsCompleted": 3,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 55
+ "totalAttacks": 58
 }
