@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 111939,
+ "capitalTotalLoot": 132717,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -18,6 +18,13 @@
    "tag": "#9PVJVRYP"
   },
   {
+   "attacks": 2,
+   "limit": 6,
+   "loot": 11363,
+   "name": "Odin",
+   "tag": "#92RP8G9"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 25268,
@@ -25,9 +32,9 @@
    "tag": "#22UU2J8Y8"
   },
   {
-   "attacks": 4,
+   "attacks": 6,
    "limit": 6,
-   "loot": 16306,
+   "loot": 25721,
    "name": "LL ⭐️minimaus⭐️",
    "tag": "#208R29C92"
   },
@@ -50,5 +57,5 @@
  "raidsCompleted": 1,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 27
+ "totalAttacks": 31
 }
