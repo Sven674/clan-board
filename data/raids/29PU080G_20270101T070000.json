@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 222685,
+ "capitalTotalLoot": 227790,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -37,6 +37,13 @@
    "loot": 22409,
    "name": "Ertanbabo",
    "tag": "#PRRJY9G9"
+  },
+  {
+   "attacks": 2,
+   "limit": 5,
+   "loot": 5105,
+   "name": "Despina",
+   "tag": "#R8098YCU"
   },
   {
    "attacks": 6,
@@ -78,5 +85,5 @@
  "raidsCompleted": 3,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 53
+ "totalAttacks": 55
 }
