@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 11313,
+ "capitalTotalLoot": 20288,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -9,11 +9,18 @@
    "loot": 11313,
    "name": "=RS=",
    "tag": "#GLPVGVR9"
+  },
+  {
+   "attacks": 2,
+   "limit": 5,
+   "loot": 8975,
+   "name": "Sir COColores",
+   "tag": "#YVCLP0RJ"
   }
  ],
  "offensiveReward": 0,
  "raidsCompleted": 0,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 2
+ "totalAttacks": 4
 }
