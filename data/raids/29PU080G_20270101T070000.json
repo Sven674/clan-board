@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 191800,
+ "capitalTotalLoot": 212960,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -39,6 +39,13 @@
    "tag": "#PRRJY9G9"
   },
   {
+   "attacks": 6,
+   "limit": 6,
+   "loot": 21160,
+   "name": "Legend Papa",
+   "tag": "#9RCY8U0VQ"
+  },
+  {
    "attacks": 4,
    "limit": 6,
    "loot": 18466,
@@ -68,8 +75,8 @@
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 2,
+ "raidsCompleted": 3,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 45
+ "totalAttacks": 51
 }
