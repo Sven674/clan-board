@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 220223,
+ "capitalTotalLoot": 239117,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -53,6 +53,13 @@
    "tag": "#Y80LGCUPJ"
   },
   {
+   "attacks": 2,
+   "limit": 6,
+   "loot": 9227,
+   "name": "Alex12",
+   "tag": "#9GPR28YG"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 25721,
@@ -74,9 +81,9 @@
    "tag": "#P8Q89LYQ9"
   },
   {
-   "attacks": 4,
+   "attacks": 6,
    "limit": 6,
-   "loot": 23069,
+   "loot": 32736,
    "name": "Zucker",
    "tag": "#2CY2GL9J"
   },
@@ -99,5 +106,5 @@
  "raidsCompleted": 3,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 52
+ "totalAttacks": 56
 }
