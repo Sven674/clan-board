@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 192644,
+ "capitalTotalLoot": 212705,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -55,6 +55,13 @@
   {
    "attacks": 6,
    "limit": 6,
+   "loot": 20061,
+   "name": "1000000",
+   "tag": "#V029UQCU"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
    "loot": 27208,
    "name": "LEGENDE",
    "tag": "#P8Q89LYQ9"
@@ -75,8 +82,8 @@
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 2,
+ "raidsCompleted": 3,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 44
+ "totalAttacks": 50
 }
