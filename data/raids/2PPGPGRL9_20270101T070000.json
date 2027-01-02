@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 266032,
+ "capitalTotalLoot": 279477,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -60,9 +60,9 @@
    "tag": "#9GPR28YG"
   },
   {
-   "attacks": 2,
-   "limit": 5,
-   "loot": 3070,
+   "attacks": 6,
+   "limit": 6,
+   "loot": 16515,
    "name": "Schlaubi",
    "tag": "#QRCRLYLGJ"
   },
@@ -113,5 +113,5 @@
  "raidsCompleted": 3,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 63
+ "totalAttacks": 67
 }
