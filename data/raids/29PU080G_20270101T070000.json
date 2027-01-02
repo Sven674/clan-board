@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 312480,
+ "capitalTotalLoot": 338259,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -104,14 +104,21 @@
   {
    "attacks": 6,
    "limit": 6,
+   "loot": 25779,
+   "name": "hulk",
+   "tag": "#GRJU2J92"
+  },
+  {
+   "attacks": 6,
+   "limit": 6,
    "loot": 24390,
    "name": "Sue",
    "tag": "#UR0Y8JU0"
   }
  ],
  "offensiveReward": 0,
- "raidsCompleted": 3,
+ "raidsCompleted": 4,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 76
+ "totalAttacks": 82
 }
