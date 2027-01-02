@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 212705,
+ "capitalTotalLoot": 220223,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -46,6 +46,13 @@
    "tag": "#QQCCR8RC"
   },
   {
+   "attacks": 1,
+   "limit": 6,
+   "loot": 2793,
+   "name": "☠️Happy Day ☠️",
+   "tag": "#Y80LGCUPJ"
+  },
+  {
    "attacks": 6,
    "limit": 6,
    "loot": 25721,
@@ -79,11 +86,18 @@
    "loot": 20262,
    "name": "mini1000000",
    "tag": "#LQ0YCGLL2"
+  },
+  {
+   "attacks": 1,
+   "limit": 5,
+   "loot": 4725,
+   "name": "kleiner Eisbär1",
+   "tag": "#L80QCR9UJ"
   }
  ],
  "offensiveReward": 0,
  "raidsCompleted": 3,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 50
+ "totalAttacks": 52
 }
