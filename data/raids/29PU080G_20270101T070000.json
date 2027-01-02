@@ -1,5 +1,5 @@
 {
- "capitalTotalLoot": 358251,
+ "capitalTotalLoot": 373982,
  "defensiveReward": 0,
  "endTime": "20270104T070000.000Z",
  "members": [
@@ -46,9 +46,9 @@
    "tag": "#LQLVPQ00"
   },
   {
-   "attacks": 2,
+   "attacks": 6,
    "limit": 6,
-   "loot": 9416,
+   "loot": 25147,
    "name": "timo",
    "tag": "#CC0CPG8Y"
   },
@@ -127,5 +127,5 @@
  "raidsCompleted": 4,
  "startTime": "20270101T070000.000Z",
  "state": "ongoing",
- "totalAttacks": 88
+ "totalAttacks": 92
 }
